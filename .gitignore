@@ -1,0 +1,43 @@
+# Secrets and local authentication
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.pfx
+*.p12
+.netrc
+.git-credentials
+.npmrc
+.pypirc
+credentials
+credentials.*
+*token*.json
+*api-key*
+*api_key*
+secrets/
+.secrets/
+secrets.*
+.aws/
+.ssh/
+.config/gh/
+.codex/
+.claude/
+.claude.json
+.mcp.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files and private prompt copy
+*.tmp
+*.swp
+~$*
+/prompts/01_repository_initialization.txt
