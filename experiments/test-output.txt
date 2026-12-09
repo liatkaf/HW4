@@ -1,0 +1,28 @@
+test_finite_threshold_uses_ceiling (test_experiment.BreakEvenTests.test_finite_threshold_uses_ceiling) ... ok
+test_invalid_measurement (test_experiment.BreakEvenTests.test_invalid_measurement) ... ok
+test_malformed_scope_precedes_missing_cost_or_zero_saving (test_experiment.BreakEvenTests.test_malformed_scope_precedes_missing_cost_or_zero_saving) ... ok
+test_missing_construction_cost (test_experiment.BreakEvenTests.test_missing_construction_cost) ... ok
+test_mixed_scope_rejected (test_experiment.BreakEvenTests.test_mixed_scope_rejected) ... ok
+test_zero_or_negative_saving (test_experiment.BreakEvenTests.test_zero_or_negative_saving) ... ok
+test_recalculate_from_unchanged_published_evidence (test_experiment.PublishedPreliminaryArithmeticTests.test_recalculate_from_unchanged_published_evidence) ... ok
+test_digest_mismatch_blocks_even_fixtures (test_experiment.RunnerTests.test_digest_mismatch_blocks_even_fixtures) ... ok
+test_failed_or_timed_out_runner_has_no_comparison (test_experiment.RunnerTests.test_failed_or_timed_out_runner_has_no_comparison) ... ok
+test_invalid_evidence_and_inaccurate_answer_excluded (test_experiment.RunnerTests.test_invalid_evidence_and_inaccurate_answer_excluded) ... ok
+test_missing_kg_b_and_validation_block_research (test_experiment.RunnerTests.test_missing_kg_b_and_validation_block_research) ... ok
+test_reused_session_is_excluded (test_experiment.RunnerTests.test_reused_session_is_excluded) ... ok
+test_synthetic_paired_fixture (test_experiment.RunnerTests.test_synthetic_paired_fixture) ... ok
+test_accuracy_requires_exact_values_and_provenance (test_experiment.UsageTests.test_accuracy_requires_exact_values_and_provenance) ... ok
+test_claude_usage_is_separate (test_experiment.UsageTests.test_claude_usage_is_separate) ... ok
+test_codex_launcher_uses_last_completed_agent_message (test_experiment.UsageTests.test_codex_launcher_uses_last_completed_agent_message) ... ok
+test_cyclic_and_missing_parents_rejected (test_experiment.UsageTests.test_cyclic_and_missing_parents_rejected) ... ok
+test_distinct_child_is_counted_once (test_experiment.UsageTests.test_distinct_child_is_counted_once) ... ok
+test_duplicate_session_and_inclusive_parent_rejected (test_experiment.UsageTests.test_duplicate_session_and_inclusive_parent_rejected) ... ok
+test_failed_and_multi_turn_events_rejected (test_experiment.UsageTests.test_failed_and_multi_turn_events_rejected) ... ok
+test_impossible_token_counts_rejected (test_experiment.UsageTests.test_impossible_token_counts_rejected) ... ok
+test_single_turn_launcher_rejects_delegation_and_non_json (test_experiment.UsageTests.test_single_turn_launcher_rejects_delegation_and_non_json) ... ok
+test_valid_codex_usage_does_not_charge_cache_and_reasoning_twice (test_experiment.UsageTests.test_valid_codex_usage_does_not_charge_cache_and_reasoning_twice) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.314s
+
+OK

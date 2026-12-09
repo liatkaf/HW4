@@ -1,0 +1,148 @@
+{
+  "scope": "Actual local deterministic Agent A transport; no Claude or KG-B",
+  "exchanges": [
+    {
+      "request": {
+        "protocol_version": "1.0",
+        "request_id": "integration-local-ping",
+        "operation": "ping"
+      },
+      "verified_response": {
+        "protocol_version": "1.0",
+        "request_id": "integration-local-ping",
+        "agent_id": "country-expert-a",
+        "operation": "pong",
+        "requested_country": null,
+        "canonical_country": null,
+        "entity_scope": null,
+        "status": "ok",
+        "facts": {},
+        "provenance": [],
+        "warnings": [],
+        "candidates": []
+      },
+      "exchange_log": [
+        {
+          "request_id": "integration-local-ping",
+          "status": "received",
+          "elapsed_ms": 156
+        }
+      ]
+    },
+    {
+      "request": {
+        "protocol_version": "1.0",
+        "request_id": "integration-local-batch",
+        "operation": "lookup",
+        "countries": [
+          "India",
+          "Canada"
+        ],
+        "fields": [
+          "population"
+        ]
+      },
+      "verified_response": {
+        "protocol_version": "1.0",
+        "request_id": "integration-local-batch",
+        "agent_id": "country-expert-a",
+        "operation": "lookup",
+        "requested_country": null,
+        "canonical_country": null,
+        "entity_scope": null,
+        "status": "ok",
+        "facts": {},
+        "provenance": [],
+        "warnings": [],
+        "candidates": [],
+        "results": [
+          {
+            "protocol_version": "1.0",
+            "request_id": "integration-local-batch",
+            "agent_id": "country-expert-a",
+            "operation": "lookup",
+            "requested_country": "India",
+            "canonical_country": "India",
+            "entity_scope": "country",
+            "status": "ok",
+            "facts": {
+              "population": {
+                "value": 1429404000,
+                "unit": "people",
+                "reference_date": "1 Jul 2026",
+                "source": {
+                  "graph": "kg-a/graphify-out/graph.json",
+                  "workbook": "countries.xlsx",
+                  "sheet": "Population",
+                  "row": 95,
+                  "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+                  "source_row": 2,
+                  "retrieved": "2026-12-09"
+                }
+              }
+            },
+            "provenance": [
+              {
+                "graph": "kg-a/graphify-out/graph.json",
+                "workbook": "countries.xlsx",
+                "sheet": "Population",
+                "row": 95,
+                "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+                "source_row": 2,
+                "retrieved": "2026-12-09"
+              }
+            ],
+            "warnings": [],
+            "candidates": []
+          },
+          {
+            "protocol_version": "1.0",
+            "request_id": "integration-local-batch",
+            "agent_id": "country-expert-a",
+            "operation": "lookup",
+            "requested_country": "Canada",
+            "canonical_country": "Canada",
+            "entity_scope": "country",
+            "status": "ok",
+            "facts": {
+              "population": {
+                "value": 41798407,
+                "unit": "people",
+                "reference_date": "1 Jul 2026",
+                "source": {
+                  "graph": "kg-a/graphify-out/graph.json",
+                  "workbook": "countries.xlsx",
+                  "sheet": "Population",
+                  "row": 39,
+                  "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+                  "source_row": 2,
+                  "retrieved": "2026-12-09"
+                }
+              }
+            },
+            "provenance": [
+              {
+                "graph": "kg-a/graphify-out/graph.json",
+                "workbook": "countries.xlsx",
+                "sheet": "Population",
+                "row": 39,
+                "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+                "source_row": 2,
+                "retrieved": "2026-12-09"
+              }
+            ],
+            "warnings": [],
+            "candidates": []
+          }
+        ]
+      },
+      "exchange_log": [
+        {
+          "request_id": "integration-local-batch",
+          "status": "received",
+          "elapsed_ms": 2266
+        }
+      ]
+    }
+  ]
+}

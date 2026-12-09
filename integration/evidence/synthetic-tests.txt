@@ -1,0 +1,31 @@
+Synthetic fixture suite, no actual Nobel data.
+Command-equivalent suite: py -3.11 -B -m unittest discover -s integration -v
+Exit: 0
+
+test_different_population_date_can_be_excluded (test_integration.CoordinatorTests.test_different_population_date_can_be_excluded) ... ok
+test_duplicate_canonical_country_is_not_double_counted (test_integration.CoordinatorTests.test_duplicate_canonical_country_is_not_double_counted) ... ok
+test_higher_rate_first_and_ties_share_rank (test_integration.CoordinatorTests.test_higher_rate_first_and_ties_share_rank) ... ok
+test_historical_alias_to_current_country_stays_unmatched (test_integration.CoordinatorTests.test_historical_alias_to_current_country_stays_unmatched) ... ok
+test_invalid_name_is_unmatched_without_poisoning_batch (test_integration.CoordinatorTests.test_invalid_name_is_unmatched_without_poisoning_batch) ... ok
+test_missing_artifacts_never_invoke_population (test_integration.CoordinatorTests.test_missing_artifacts_never_invoke_population) ... ok
+test_no_silent_discard_for_missing_or_unmatched (test_integration.CoordinatorTests.test_no_silent_discard_for_missing_or_unmatched) ... ok
+test_normalized_duplicate_names_never_share_agent_lookup_batch (test_integration.CoordinatorTests.test_normalized_duplicate_names_never_share_agent_lookup_batch) ... ok
+test_opt_in_policy_allocated_counts_and_territories (test_integration.CoordinatorTests.test_opt_in_policy_allocated_counts_and_territories) ... ok
+test_policy_rejects_unattributed_alias (test_integration.CoordinatorTests.test_policy_rejects_unattributed_alias) ... ok
+test_population_requests_are_batched (test_integration.CoordinatorTests.test_population_requests_are_batched) ... ok
+test_response_mismatched_correlation_fails_closed (test_integration.CoordinatorTests.test_response_mismatched_correlation_fails_closed) ... ok
+test_reviewed_scope_never_overrides_known_conflict (test_integration.CoordinatorTests.test_reviewed_scope_never_overrides_known_conflict) ... ok
+test_scopes_aliases_and_affiliations_are_explicit (test_integration.CoordinatorTests.test_scopes_aliases_and_affiliations_are_explicit) ... ok
+test_synthetic_result_cannot_be_used_as_real (test_integration.CoordinatorTests.test_synthetic_result_cannot_be_used_as_real) ... ok
+test_unknown_agent_scope_requires_reviewed_evidence (test_integration.CoordinatorTests.test_unknown_agent_scope_requires_reviewed_evidence) ... ok
+test_zero_laureates_is_a_valid_observation (test_integration.CoordinatorTests.test_zero_laureates_is_a_valid_observation) ... ok
+test_failed_correlations_and_timeouts_are_reported (test_integration.TransportTests.test_failed_correlations_and_timeouts_are_reported) ... ok
+test_malformed_duplicate_nonfinite_json_is_rejected (test_integration.TransportTests.test_malformed_duplicate_nonfinite_json_is_rejected) ... ok
+test_one_shot_correlates_json_status_and_keeps_logs_minimal (test_integration.TransportTests.test_one_shot_correlates_json_status_and_keeps_logs_minimal) ... ok
+test_oversized_response_is_rejected (test_integration.TransportTests.test_oversized_response_is_rejected) ... ok
+test_shell_wrappers_rejected (test_integration.TransportTests.test_shell_wrappers_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.270s
+
+OK
