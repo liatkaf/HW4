@@ -26,3 +26,7 @@
 ## Phase 3 — מדידת tokens ואחזור מבוקר
 
 [ה־prompt המקורי](prompts/liat/05_token_measurement_readiness.txt) נשמר עם השחרה מסומנת של נתיב המחשב. לאחר כיול זוהו אירועי השימוש של Codex. ריצות שהוראותיהן נחסמו בשלב ההרשאות הוחרגו. לאחר הגדרת כלי MCP לקריאה קבועה וסקירת הרשאות אוטומטית בוצעו שלוש חזרות תקינות בכל תנאי עם אותו prompt. תועדו גם גבולות הטלמטריה של הבנייה המקורית. [פלטים ומדידות](kg-a/TOKEN_MEASUREMENT_READINESS.md).
+
+## חלק 1 — Agent A, אינטגרציה וניסוי השוואתי
+
+[ה־prompt המקורי של חלק 1](prompts/liat/06_consolidated_agents_and_integration_readiness.txt) נשמר מתוך הרשומה המקורית עם השחרה מסומנת של נתיב המחשב. [עותק פומבי של בקשת האתחול](prompts/01_repository_initialization_public.txt) הופק מהעותק המקומי המקורי עם אותה השחרה מסומנת. תיעוד ההרצות נמצא ב־[דוח בדיקות Agent A](kg-a/agent-a/TEST_REPORT.md). [תשתית האינטגרציה](integration/README.md) ו־[תשתית הניסוי](experiments/README.md) מתארות את תנאי ההמשך.

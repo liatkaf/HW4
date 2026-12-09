@@ -50,3 +50,9 @@ Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפ�
 ## ניסוי מקדים למדידת tokens ב־KG-A
 
 שלוש ריצות ישירות ושלוש ריצות דרך Graphify החזירו אותן שלוש עובדות מדויקות ואת מיקומן בקובץ. בממוצע, הגרף צרך 53,743 tokens לעומת 52,718.67 באחזור ממוקד מ־Excel, עלייה של 1.94% בתנאי הניסוי. תועדו טלמטריית Codex לבנייה ודרישות Agent A. ההשוואה המשולבת מול KG-B עדיין פתוחה. [מדידה והכנה ל־Agent A](kg-a/TOKEN_MEASUREMENT_READINESS.md).
+
+## תשתית Agent A ואינטגרציה
+
+[Country Expert Agent A](kg-a/agent-a/README.md) משתמש ב־KG-A דרך Graphify. בקשות ותשובות מתועדות ב־[פרוטוקול JSON גרסה 1.0](kg-a/agent-a/PROTOCOL.md). [תשתית האינטגרציה](integration/README.md) מכינה את החיבור בין ספירות Nobel לאוכלוסייה, ואת [הניסוי ההשוואתי](experiments/README.md) ניתן להריץ לאחר אימות KG-B. הדירוג, ההשוואה המשולבת והדגמת התקשורת בין שתי הסביבות ממתינים לנתוני השותפה ולבדיקה משותפת.
+
+בסביבת הבדיקה הנוכחית אומתו Codex CLI 0.175.0 ו־Graphify 0.9.129 תחת PowerShell 5.1. ‏Claude Code לא הופיע ב־PATH בסביבה זו. [בדיקות Agent A](kg-a/agent-a/TEST_REPORT.md) · [הכנת אבטחה](integration/SAFETY_PREPARATION.md) · [סקירת איכות עצמאית](integration/QUALITY_REVIEW.md).

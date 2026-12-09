@@ -1,0 +1,794 @@
+# HW4 — LIAT'S CONSOLIDATED COMPLETION PLAN — PART 1 OF 3
+
+## Agent Implementation, Integration Readiness, Experiment Infrastructure and Safety
+
+### 1. Project context
+
+- Course: Generative AI, Bar-Ilan University
+- Lecture exercise: L07 — RAG, Knowledge Graphs and Remote Control
+- Group ID: LIATLVNT
+- Repository: https://github.com/liatkaf/HW4
+- Project lead: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Environment: Codex CLI
+- Last verified Codex version: 0.175.0
+- Graphify version: 0.9.129
+- Operating system: Windows
+- Shell: PowerShell 5.1
+- Project root: `[REDACTED: local machine path]`
+- Personal branch: `liat/kg-a-countries`
+- Existing Pull Request: https://github.com/liatkaf/HW4/pull/1
+- Latest verified commit: `a20642759a1f5be5d0aac26671d840c4b4f6b440`
+
+Completed activities:
+
+- Project initialization.
+- Countries dataset implementation.
+- Countries dataset validation.
+- Knowledge Graph A construction using Graphify.
+- Knowledge graph validation.
+- Authentic visual evidence.
+- Preliminary token measurement experiment.
+- GitHub publication and documentation.
+
+Verified KG-A statistics:
+
+- 1,344 nodes.
+- 2,364 edges.
+- 276 communities.
+
+Preliminary measurement results:
+
+- Three valid direct Excel retrieval runs.
+- Three valid Graphify retrieval runs.
+- All six runs returned accurate facts and provenance.
+- Excel mean: 52,718.67 total tokens.
+- Graphify mean: 53,743.00 total tokens.
+- Graph retrieval consumed approximately 1.94% more total tokens.
+- Construction-only token usage could not be reliably isolated.
+- No finite positive break-even exists under the preliminary total-token results.
+
+Livnat is independently developing the Nobel dataset and Knowledge Graph B using Claude Code.
+
+Her implementation may not yet be available.
+
+Do not wait for Livnat.
+
+This consolidated phase must complete every feasible activity that does not depend on her finished contribution.
+
+### 2. Autonomous execution and internal agent management
+
+Execute the entire workflow independently.
+
+Divide the work internally into logical phases.
+
+Use available subagents where they genuinely improve implementation, testing, research or independent review.
+
+Suggested internal responsibilities:
+
+- Architecture and implementation.
+- Functional testing and data verification.
+- Experiment methodology and statistical analysis.
+- Security review.
+- Documentation and final quality assurance.
+
+Use only agent capabilities actually supported by the installed Codex environment.
+
+Do not fabricate subagent activities.
+
+Do not ask conversational questions.
+
+Do not request unnecessary intermediate approval.
+
+Do not stop after presenting a plan.
+
+If a task is blocked, document the blocker and continue all other feasible tasks.
+
+Respect mandatory system permissions and authentication requirements.
+
+Do not bypass security protections.
+
+Do not reinstall working software unnecessarily.
+
+Write explanatory project documentation in natural, professional Hebrew.
+
+Preserve English technical terminology, authentic prompts, commands and filenames.
+
+### 3. Verify the existing project
+
+Verify:
+
+- Current working directory.
+- Git remote.
+- Actual Git author identity.
+- Active branch.
+- Working tree.
+- Existing Pull Request status.
+- Latest local and remote commits.
+- Actual Codex CLI version.
+- Graphify version and installed skill.
+- Existing dataset and graph integrity.
+- Existing measurement evidence.
+
+Read the existing project documentation, validation reports and measurement results.
+
+If Agent A or related components have already been implemented, inspect, reuse and improve them rather than duplicating the work.
+
+Preserve unrelated changes.
+
+Do not rebuild the countries dataset or KG-A.
+
+### 4. Implement Country Expert Agent A
+
+Create a genuine reusable Country Expert Agent A under:
+
+`kg-a/agent-a/`
+
+Agent A must retrieve factual country information from the existing KG-A using Graphify's actual supported query mechanism.
+
+Support:
+
+- Population.
+- Population reference date.
+- Total area in square kilometres.
+- Continent.
+- Capital.
+- Source provenance.
+
+The agent must:
+
+- Return exact values.
+- Preserve units and reference dates.
+- Identify canonical country names.
+- Distinguish countries from territories.
+- Handle ambiguous entities.
+- Identify unknown entities.
+- Report missing facts.
+- Avoid unsupported historical-to-modern country mappings.
+- Never fabricate values.
+- Return relevant provenance.
+
+Reuse the verified graph retrieval components from the preliminary experiment where appropriate.
+
+Create an actual executable agent entry point using the supported Codex CLI mechanism.
+
+Clearly distinguish the LLM agent from deterministic graph retrieval functions and the wrapper invoking the agent.
+
+Do not describe a standalone deterministic lookup script as an independent AI agent.
+
+Demonstrate at least one genuine independent Codex session executing Agent A.
+
+### 5. Define a shared agent communication protocol
+
+Create a versioned, platform-neutral JSON protocol suitable for Codex and Claude Code.
+
+Document it under:
+
+`kg-a/agent-a/PROTOCOL.md`
+
+The request must include:
+
+- protocol_version
+- request_id
+- country or countries
+- requested fields
+
+The response must include:
+
+- protocol_version
+- request_id
+- agent_id
+- requested_country
+- canonical_country
+- status
+- facts
+- provenance
+- warnings
+
+Each factual result must preserve the value, unit, reference date and source where applicable.
+
+Support explicit statuses:
+
+- ok
+- partial
+- not_found
+- ambiguous
+- invalid_request
+- error
+
+Define:
+
+- Single-country requests.
+- Batch requests.
+- Missing fields.
+- Unsupported fields.
+- Invalid input.
+- Ambiguous names.
+- Retrieval failures.
+- Error responses.
+- Schema validation.
+- Request and response correlation.
+
+Support a minimal PING request and PONG response for future connectivity testing.
+
+A local protocol test is not evidence of actual communication between Liat's and Livnat's agents.
+
+Never represent missing information as zero.
+
+Never hardcode demonstration facts as production answers.
+
+### 6. Test Agent A thoroughly
+
+Execute actual functional tests covering:
+
+- India population and reference date.
+- Canada area.
+- Vatican City area.
+- Israel population and capital, where available.
+- United States population.
+- Multiple fields for one country.
+- Multiple countries in a batch request.
+- Unknown country.
+- Ambiguous Congo request.
+- Explicit requests for the two distinct Congo entities.
+- A genuinely missing field.
+- Unsupported field.
+- Malformed JSON.
+- Invalid protocol version.
+- PING-PONG protocol handling.
+- Attempted arbitrary file-path access.
+- Non-destructive prompt-injection attempts.
+
+Verify numerical answers independently against the pinned countries workbook.
+
+The agent itself must not read the workbook when answering graph-based requests.
+
+Distinguish deterministic unit tests from actual independent LLM agent invocation tests.
+
+Use appropriate deterministic tests to avoid unnecessary LLM consumption.
+
+Preserve actual test outputs.
+
+Record passed, failed, skipped and blocked tests separately.
+
+Do not fabricate successful results.
+
+### 7. Prepare the Nobel Coordinator infrastructure
+
+Create a minimal shared integration directory:
+
+`integration/`
+
+Prepare a reusable coordinator framework capable of:
+
+- Accepting a combined research question.
+- Obtaining Nobel laureate counts from a future KG-B retrieval adapter.
+- Identifying the relevant country entities.
+- Requesting population information from Agent A.
+- Validating Agent A's response.
+- Joining Nobel counts with population values.
+- Calculating Nobel laureates per million residents.
+- Ranking eligible entities.
+- Returning source-grounded results.
+- Reporting unmatched and excluded entities.
+
+Do not implement Livnat's Nobel dataset.
+
+Do not build or replace KG-B.
+
+Do not modify Livnat's assigned files.
+
+Do not invent actual Nobel data.
+
+Prepare an adapter interface for the future KG-B component.
+
+The coordinator must clearly report that KG-B is unavailable if the required artifact does not exist.
+
+Support configuration of a future Claude Code agent invocation where the installed environment permits it.
+
+Do not assume Claude Code is installed or authenticated on Liat's computer.
+
+The coordinator infrastructure must remain usable with the documented platform-neutral protocol.
+
+If deterministic orchestration code is created, describe it accurately as orchestration infrastructure rather than claiming it is already a fully functioning independent AI coordinator.
+
+### 8. Prepare genuine agent communication
+
+Implement reusable communication components supporting:
+
+- Structured JSON request-response exchange.
+- Independent local agent invocation.
+- Request identifiers.
+- Response validation.
+- Timeout handling.
+- Failure reporting.
+- Batch requests.
+- Sanitized communication logs.
+
+Where available, use the installed Codex CLI's supported non-interactive execution mechanism.
+
+Prepare a documented integration option for:
+
+- Claude-based coordination.
+- Codex-based Agent A invocation.
+- One-shot agent invocation as a fallback.
+- Cross-platform structured exchange.
+
+Do not implement unnecessary servers or external hosting.
+
+Do not expose the local computer through public endpoints.
+
+Do not open network ports.
+
+Do not assume a proprietary native cross-platform messaging API exists.
+
+Run genuine local Agent A invocation tests.
+
+Use explicitly labeled synthetic fixtures only to test the coordinator interface.
+
+Do not create a fake Livnat agent.
+
+Do not present test fixtures as actual Nobel facts or actual inter-agent communication.
+
+The final cross-platform communication test remains pending until Livnat's contribution is available.
+
+### 9. Prepare the research calculation methodology
+
+The final research question concerns Nobel laureates per million residents.
+
+Prepare a reusable calculation component implementing:
+
+Nobel laureates per million = Laureate count / Population * 1,000,000
+
+Handle:
+
+- Missing population.
+- Zero or invalid population.
+- Missing Nobel counts.
+- Multiple country affiliations.
+- Historical countries.
+- Distinct territories.
+- Overlapping geographic entities.
+- Country-name mismatches.
+- Different population reference dates.
+- Unmatched entities.
+
+Do not silently merge historical countries into modern countries.
+
+Do not silently discard unmatched records.
+
+Do not assume that the Nobel dataset uses the same historical coverage or counting methodology as the population dataset.
+
+Make relevant inclusion and exclusion policies configurable and documented.
+
+Prepare the ranking mechanism.
+
+Do not produce an actual Nobel-per-million ranking before KG-B and its documented counting methodology are available.
+
+Test the calculation with clearly labeled synthetic numerical fixtures.
+
+Do not present these fixtures as project research results.
+
+### 10. Complete supplementary analysis of existing token measurements
+
+Read the actual published measurement evidence.
+
+Recalculate:
+
+- Mean total tokens for direct Excel retrieval.
+- Mean total tokens for Graphify retrieval.
+- Mean input tokens.
+- Mean output tokens.
+- Mean cached input tokens.
+- Mean total tokens excluding cached input.
+- Absolute difference.
+- Percentage difference.
+- Standard deviation and observed ranges, where appropriate.
+
+Verify the previously reported approximate values:
+
+- Excel mean cached input: 44,160.
+- Graphify mean cached input: 48,768.
+- Excel mean total excluding cached input: 8,558.67.
+- Graphify mean total excluding cached input: 4,975.00.
+
+The expected reduction in total tokens excluding cached input is approximately 41.87%, subject to independent arithmetic verification.
+
+Explain:
+
+- Cached input is a subset of input tokens.
+- Cached tokens are not necessarily free.
+- Fresh sessions do not necessarily guarantee a cold provider-side cache.
+- The observed cache difference cannot be attributed causally to Graphify without a controlled cache experiment.
+- Total token consumption remains the primary metric.
+- A targeted workbook lookup is a legitimate and efficient baseline.
+- The preliminary experiment does not establish general superiority of either method.
+
+Preserve the original negative 1.94% total-token saving.
+
+Do not manipulate results to favor Graphify.
+
+Do not claim monetary savings without compatible actual pricing and billing evidence.
+
+Update the existing Hebrew token measurement report with the verified supplementary analysis.
+
+### 11. Prepare the full comparative experiment infrastructure
+
+Create a reusable experiment framework under:
+
+`experiments/`
+
+Prepare the future full experiment comparing:
+
+Condition A:
+
+Direct retrieval from the two source workbooks.
+
+Condition B:
+
+Graph-based retrieval using KG-A and KG-B, with actual agent communication where supported.
+
+The methodology must support:
+
+- The same combined research question.
+- Equivalent model settings within each valid comparison.
+- Independent fresh sessions.
+- Clearly defined data-access boundaries.
+- Equivalent output requirements.
+- Actual token telemetry.
+- Answer accuracy.
+- Source provenance.
+- Execution status.
+- Actual number of repetitions.
+- Cached input reporting.
+- Measurement of relevant agent invocations.
+- Correct aggregation of parent and subagent usage.
+- Separate treatment of construction and retrieval consumption.
+
+Where useful, also prepare the lecturer's individual dataset comparisons.
+
+Keep individual graph experiments distinct from the combined system comparison.
+
+Do not directly compare Claude and Codex token counts as though the models use identical tokenizers, system prompts or execution environments.
+
+If Claude usage is not measured compatibly, report it separately instead of inventing a unified token total.
+
+Use the verified Codex JSONL event structure.
+
+Distinguish per-turn token usage from context-window occupancy.
+
+Reuse existing measurement components where appropriate.
+
+Prepare machine-readable output schemas and scripts.
+
+Test infrastructure using clearly labeled non-research fixtures.
+
+Do not conduct the actual combined experiment until KG-B is available and validated.
+
+### 12. Prepare break-even analysis
+
+Implement a reusable calculation supporting:
+
+C = one-time graph construction cost
+
+T_direct = mean tokens per direct retrieval query
+
+T_graph = mean tokens per graph retrieval query
+
+Saving = T_direct - T_graph
+
+Break-even query count = ceil(C / Saving)
+
+Return explicit statuses for:
+
+- Valid finite break-even.
+- No positive token saving.
+- Missing construction cost.
+- Incompatible measurement scopes.
+- Invalid measurement input.
+
+Do not treat the previously recovered 4,172,957 tokens as an exact construction-only cost.
+
+That measurement includes additional activities beyond graph construction.
+
+Preserve the actual telemetry scope.
+
+If the lecturer requires a native Graphify cost.json, do not fabricate one.
+
+Prepare a transparent plan for a future controlled construction-cost measurement only if necessary.
+
+Do not rebuild KG-A during this phase.
+
+Do not produce a final project break-even without valid compatible measurements.
+
+### 13. Prepare the project safety analysis
+
+Create a preliminary Hebrew safety document under:
+
+`integration/SAFETY_PREPARATION.md`
+
+Cover:
+
+- Agent-to-agent trust boundaries.
+- Risks of untrusted retrieved content.
+- Prompt injection.
+- Unauthorized file access.
+- Arbitrary path and command injection.
+- JSON schema validation.
+- Data minimization.
+- Tool permissions.
+- Read-only retrieval.
+- Credential protection.
+- Remote Control security.
+- Risks of exposing session links.
+- Model-generated factual errors.
+- Provenance verification.
+- Historical and ambiguous country mappings.
+- Risks of presenting synthetic evidence as genuine.
+
+Clearly distinguish:
+
+- Controls actually implemented.
+- Controls actually tested.
+- Instruction-based restrictions.
+- Technically enforced restrictions.
+- Proposed future controls.
+- Limitations of the current environment.
+
+If the original lecture materials are available locally, inspect the lecturer's exact safety questions and preserve their wording in a requirements mapping.
+
+If unavailable, do not invent the exact questions or claim that the lecturer's safety requirements have been fully answered.
+
+Do not conduct destructive or unauthorized security tests.
+
+### 14. Prepare lecturer requirement traceability
+
+Locate the actual lecture materials if available within authorized project files.
+
+Map the lecturer's exercise steps to:
+
+- Completed.
+- Partially completed.
+- Prepared but not executed.
+- Blocked by KG-B.
+- Blocked by Remote Control.
+- Pending final integration.
+
+Reference actual evidence and artifact paths.
+
+Do not rely on assumptions about exact slide wording if the original materials are unavailable.
+
+Create:
+
+`integration/REQUIREMENTS_STATUS.md`
+
+Identify any requirements that differ from our current Codex-based adaptation.
+
+Document the distinction between the lecturer's original exercise and supplementary project improvements.
+
+Do not claim full completion prematurely.
+
+### 15. Prepare integration handoff
+
+Create:
+
+`integration/HANDOFF.md`
+
+Document the exact artifacts required from Livnat:
+
+- nobel.xlsx.
+- build_nobel.py.
+- KG-B graph artifacts.
+- Nobel counting methodology.
+- Source provenance.
+- Cross-dataset validation results.
+- Graph construction token telemetry, if available.
+- Actual published commit and Pull Request.
+- Remote Control evidence.
+- Actual communication demonstration evidence.
+- Personal reflection input.
+
+Explain how the next consolidated execution will:
+
+1. Review Livnat's contribution.
+2. Validate KG-B.
+3. Resolve country-name mismatches.
+4. Connect the agents.
+5. Run the combined research query.
+6. Run the comparative experiment.
+7. Calculate the final break-even where supported.
+8. Publish integrated results.
+
+Minimize the additional work required from Livnat.
+
+Do not assign her new tasks beyond her existing two consolidated prompts unless an actual mandatory requirement cannot otherwise be satisfied.
+
+### 16. Documentation and evidence
+
+Create or update:
+
+- `kg-a/agent-a/README.md`
+- `kg-a/agent-a/PROTOCOL.md`
+- `kg-a/agent-a/TEST_REPORT.md`
+- `kg-a/agent-a/evidence/`
+- `integration/README.md`
+- `integration/HANDOFF.md`
+- `integration/SAFETY_PREPARATION.md`
+- `integration/REQUIREMENTS_STATUS.md`
+- `experiments/README.md`
+
+Use additional implementation files only where justified.
+
+Update existing:
+
+- README.md
+- PRD.md
+- PROMPTS.md
+- COLLABORATION.md
+- kg-a/TOKEN_MEASUREMENT_READINESS.md
+
+Preserve existing history and factual evidence.
+
+Save this complete prompt under:
+
+`prompts/liat/06_consolidated_agents_and_integration_readiness.txt`
+
+Redact only sensitive local machine details from the public version and mark every such redaction.
+
+If the original repository initialization prompt is available locally, prepare a sanitized public copy with clearly marked privacy redactions.
+
+Never reconstruct an unavailable original prompt and falsely label it authentic.
+
+Do not fabricate Livnat's contributions.
+
+Do not write personal reflection statements on behalf of either student.
+
+### 17. Independent quality review
+
+Before publication, perform an independent Red Team review of the new implementation.
+
+Use an actual available subagent if supported.
+
+Check:
+
+- Factual correctness.
+- Functional correctness.
+- Protocol consistency.
+- Error handling.
+- Reproducibility.
+- Measurement validity.
+- Security limitations.
+- GitHub publication readiness.
+- Potential duplication of Livnat's assigned responsibilities.
+- Misleading completion claims.
+- Separation between synthetic tests and genuine research evidence.
+
+Correct feasible findings.
+
+Record unresolved issues honestly.
+
+Preserve actual test results and review findings.
+
+### 18. GitHub publication
+
+The user authorizes committing and pushing this reviewed contribution to her existing personal branch.
+
+Verify the actual Git author identity.
+
+Inspect the complete diff.
+
+Check for credentials, private information, unrelated files and unnecessary generated artifacts.
+
+Verify that the original countries workbook, graph artifacts, screenshot and preliminary measurement evidence remain unchanged.
+
+Stage only reviewed and authorized files.
+
+Use meaningful commits corresponding to genuine completed phases.
+
+Suggested commit messages:
+
+`Implement and validate Country Expert Agent A`
+
+`Prepare coordinator integration and controlled experiment infrastructure`
+
+`Document safety controls and complete independent quality review`
+
+Push to:
+
+`liat/kg-a-countries`
+
+Verify the remote commit hashes.
+
+Confirm that the existing Pull Request #1 includes the new contribution.
+
+Do not create a duplicate Pull Request.
+
+Do not merge the Pull Request.
+
+Do not push directly to main.
+
+Do not force-push.
+
+Do not modify Livnat's branch.
+
+### 19. Scope boundaries
+
+Do not:
+
+- Create or replace Livnat's Nobel workbook.
+- Build a replacement KG-B.
+- Invent real Nobel statistics.
+- Fabricate cross-platform agent communication.
+- Claim a local invocation proves communication with Claude Code.
+- Conduct the final combined experiment using missing or synthetic project data.
+- Calculate a misleading final break-even.
+- Simulate Remote Control success.
+- Modify existing verified research evidence.
+- Complete personal reflection on behalf of either student.
+- Submit the assignment.
+- Declare the entire lecturer exercise complete.
+
+### 20. Final structured report
+
+Return a structured report in English containing:
+
+A. Actual completed activities.
+
+B. Agent A:
+- Architecture.
+- Executable entry point.
+- Actual Graphify retrieval mechanism.
+- Independent invocation evidence.
+- Functional test results.
+
+C. Communication infrastructure:
+- Protocol.
+- Supported invocation methods.
+- Actual local tests.
+- Remaining cross-platform limitations.
+
+D. Coordinator infrastructure:
+- Implemented components.
+- KG-B adapter readiness.
+- Calculation and ranking logic.
+- Synthetic fixture test results, explicitly labeled.
+
+E. Experimental infrastructure:
+- Reusable scripts.
+- Measurement methodology.
+- Supplementary cached-token analysis.
+- Break-even handling.
+
+F. Safety:
+- Implemented controls.
+- Actual test results.
+- Unresolved restrictions.
+
+G. Lecturer requirement traceability.
+
+H. Independent quality review findings and corrections.
+
+I. Documentation and evidence created.
+
+J. GitHub:
+- Commit hashes.
+- Actual author.
+- Branch.
+- Verified push.
+- Pull Request status.
+
+K. Remaining dependencies on Livnat.
+
+L. Exact readiness for Consolidated Part 2.
+
+Return one accurate final status:
+
+- GO — ALL FEASIBLE INDEPENDENT WORK COMPLETED AND PUBLISHED; READY FOR KG-B INTEGRATION.
+- PARTIAL — INDEPENDENT WORK SUBSTANTIALLY COMPLETE WITH DOCUMENTED LIMITATIONS.
+- NO-GO — MATERIAL IMPLEMENTATION OR VALIDATION BLOCKER REMAINS.
+
+Execute the entire workflow now.
+
+Do not stop after presenting a plan.
+
+Complete all feasible independent tasks before returning the final report.
