@@ -37,3 +37,16 @@
 - תוצרים מתוכננים כוללים `kg-a/countries.xlsx`, `kg-a/build_countries.py`, `kg-a/graphify-out/`, `kg-b/nobel.xlsx`, `kg-b/build_nobel.py`, `kg-b/graphify-out/`, `kg-b/combined-answer.md`, `measure.md`, `tokens.md` ו־`reflection.md`.
 
 העבודה תנוהל בענפים אישיים ובסקירה הדדית לפי `COLLABORATION.md`. נושאים פתוחים כוללים זמינות Remote Control, מנגנון תיאום בין הסביבות, שיטת ספירה ושנת אוכלוסייה, תנאי שימוש במקורות, ומידת הפירוט של נתוני tokens בכל כלי.
+
+## Step 2 — דרישת המרצה שאומתה ובוצעה
+
+הנחיית המרצה שנמסרה לשלב זה קובעת את המבנה המדויק הבא:
+
+| גיליון | עמודות | שם טבלת Excel | מספר שורות שנבדק |
+|---|---|---|---:|
+| Population | Country, Population, Date | tblPopulation | 239 |
+| Area | Country, Area_km2 | tblArea | 275 |
+| Info | Country, Continent, Capital | tblInfo | 296 |
+| Sources | Sheet, URL, Retrieved | tblSources | 4 |
+
+בוצעו אחזור עם Python ו־User-Agent, שמירת תאריכי הייחוס, התאמת שמות ללא השלמת ערכים חסרים והדפסת מספר השורות. תנאי הקבלה של הצוות לשלב זה, פתיחה מחדש, טבלאות תקינות, יותר מ־150 שורות בכל גיליון נתונים, וסוגים מספריים תקינים, אומתו. שלוש דגימות הושוו ישירות למקורות. שיטת ספירת זוכי Nobel, דרישות הגרפים, המדידות וההגשה עדיין ממתינות לאימות או לביצוע. [תיעוד הנתונים](kg-a/DATA_NOTES.md).

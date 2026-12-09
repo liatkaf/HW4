@@ -1,0 +1,276 @@
+# HW4 — L07 — Step 2: Countries Dataset Implementation
+
+## 1. Project context
+
+- Course: Generative AI
+- Group ID: LIATLVNT
+- Shared repository: https://github.com/liatkaf/HW4
+- Contributor: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Current agent: Codex CLI
+- Personal branch: `liat/kg-a-countries`
+- Target branch: `main`
+- Project root: `[REDACTED: local machine path]`
+
+The repository initialization has been completed.
+
+Python, uv, Graphify, the Graphify skill, and workspace write permissions have been verified.
+
+Liat owns KG-A and the countries dataset.
+
+Livnat owns KG-B and the Nobel laureates dataset and works independently using Claude Code.
+
+## 2. Objective
+
+Execute Step 2 of the lecturer's exercise.
+
+Create the countries Excel dataset using actual Wikipedia data, validate it, document the implementation, and publish Liat's contribution to her personal GitHub branch.
+
+The resulting country names will serve as the reference for Livnat's Nobel dataset.
+
+## 3. Lecturer's original instructions
+
+Build the Excel file countries.xlsx in this folder from Wikipedia.
+
+Download tables with Python:
+
+`uv run --with pandas --with lxml --with openpyxl --with requests`
+
+Send a User-Agent header.
+
+Sources:
+
+- List_of_countries_and_dependencies_by_population
+- List_of_countries_and_dependencies_by_area
+- A Wikipedia list of countries by continent (find the page)
+
+Sheets, each formatted as a named Excel Table:
+
+1. Population (Country, Population, Date) -> tblPopulation
+2. Area (Country, Area_km2) -> tblArea
+3. Info (Country, Continent, Capital) -> tblInfo
+4. Sources (Sheet, URL, Retrieved) -> tblSources
+
+Use the same English country name in every sheet.
+
+Never invent numbers: leave a missing value empty.
+
+At the end print the row count of each sheet.
+
+## 4. Initial verification
+
+Before implementation:
+
+- Verify the working directory.
+- Verify the Git remote.
+- Verify the current branch.
+- Verify Liat's Git author identity.
+- Check the working tree.
+- Record the baseline commit.
+- Fetch remote metadata if necessary using supported permissions.
+
+Preserve any unrelated changes.
+
+## 5. Implementation
+
+Work inside `kg-a/`.
+
+Create:
+
+- `kg-a/build_countries.py`
+- `kg-a/countries.xlsx`
+
+Retrieve the required data programmatically using Python.
+
+Use the following Wikipedia sources:
+
+- https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
+- https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+
+Locate suitable English Wikipedia sources for continent and capital information.
+
+Record every source actually used.
+
+Requirements:
+
+- Use actual retrieved data, not model memory.
+- Send a descriptive User-Agent header.
+- Use uv with pandas, lxml, openpyxl and requests.
+- Adapt commands to Windows PowerShell 5.1.
+- Preserve the actual population reference dates.
+- Record actual retrieval dates.
+- Store population and area as numeric values.
+- Remove citation and formatting artifacts without changing the factual values.
+- Normalize country names consistently across all sheets.
+- Preserve distinct countries and territories.
+- Never silently merge historical states with present-day countries.
+- Leave unavailable values empty.
+- Document meaningful normalization decisions and unresolved gaps.
+
+If network access requires authorization, use the supported scoped permission-request mechanism.
+
+Do not fabricate data if retrieval fails.
+
+## 6. Excel validation
+
+Reopen the workbook programmatically with openpyxl.
+
+Verify:
+
+- Exactly four worksheets.
+- All required worksheet names.
+- All required named Excel Tables.
+- Exact required column names.
+- More than 150 data rows in Population, Area and Info.
+- Correct numeric data types.
+- Consistent country-name normalization.
+- Actual source URLs and retrieval dates.
+- No fabricated or placeholder values.
+
+Report the actual row count of every worksheet.
+
+Identify three numerical values from the workbook and provide the precise Wikipedia sources needed for student verification.
+
+Where feasible, compare those values directly against the retrieved source tables.
+
+Clearly distinguish automated source verification from the student's later visual inspection in Excel.
+
+## 7. Integration handoff for Livnat
+
+Create `kg-a/DATA_NOTES.md` in Hebrew.
+
+Include:
+
+- Actual Wikipedia sources.
+- Actual retrieval dates.
+- Workbook structure.
+- Row counts.
+- Country-name normalization decisions.
+- Missing values.
+- Unresolved ambiguities.
+- Instructions for using the Info sheet as the canonical country-name reference.
+
+Explain that Livnat must read the Info sheet when constructing nobel.xlsx.
+
+Historical states that cannot be matched to current countries must be retained and reported rather than silently reassigned.
+
+Do not create or modify Livnat's Nobel dataset.
+
+## 8. Project documentation
+
+Update the existing Hebrew documentation:
+
+### README.md
+
+Document Step 2 implementation, actual results, files, data sources and validation status.
+
+### PRD.md
+
+Confirm the exact lecturer-required countries workbook schema.
+
+Update the acceptance criteria and verification status.
+
+Distinguish completed requirements from future work.
+
+### PROMPTS.md
+
+Record the actual prompt, implementation actions, results, and encountered issues.
+
+Save this prompt in a uniquely named file under `prompts/liat/`.
+
+If a local machine path is removed from the public copy, clearly label that specific redaction. Do not otherwise alter the original prompt.
+
+### COLLABORATION.md
+
+Record Liat's actual contribution.
+
+Record the dependency between countries.xlsx and Livnat's future nobel.xlsx.
+
+Do not claim that Livnat has completed work or accepted the invitation unless verified.
+
+Preserve existing documentation and earlier history.
+
+## 9. GitHub publication
+
+The user explicitly authorizes committing and pushing the completed countries dataset and associated documentation to her personal branch.
+
+Inspect the complete diff.
+
+Verify that no credentials or private information will be published.
+
+Check that .gitignore does not exclude the required Excel workbook or public prompt documentation.
+
+Stage only relevant reviewed files.
+
+Commit under Liat's actual Git identity.
+
+Suggested commit message:
+
+`Implement and validate countries dataset for KG-A`
+
+Push to:
+
+`liat/kg-a-countries`
+
+Verify the remote commit hash.
+
+Open a Pull Request into main using an available authenticated mechanism.
+
+Suggested title:
+
+`HW4 Step 2 — Countries Dataset and Validation`
+
+Request review from greenlivnat where supported.
+
+If an existing appropriate Pull Request exists, update it rather than creating a duplicate.
+
+If authenticated PR creation is unavailable, provide the verified comparison URL and exact PR description.
+
+Do not push directly to main.
+
+Do not merge the Pull Request.
+
+Do not force-push.
+
+## 10. Constraints
+
+- Do not implement KG-B.
+- Do not create nobel.xlsx.
+- Do not generate knowledge graphs yet.
+- Do not measure tokens yet.
+- Do not modify previous assignments.
+- Do not reinstall working software.
+- Do not bypass security restrictions.
+- Do not fabricate validation results or GitHub actions.
+- Do not ask conversational questions.
+- Complete all feasible authorized tasks autonomously.
+
+## 11. Final report
+
+Provide:
+
+A. Files created and modified.
+
+B. Actual Wikipedia sources.
+
+C. Worksheet names, table names, and row counts.
+
+D. Data quality and normalization findings.
+
+E. Three verified numerical examples and their sources.
+
+F. Validation results.
+
+G. GitHub commit, author, branch, push status and Pull Request URL.
+
+H. Instructions for Livnat to obtain the exact verified countries workbook.
+
+I. Remaining blockers.
+
+Return one accurate final decision:
+
+- GO — COUNTRIES DATASET VERIFIED AND PUBLISHED FOR PEER REVIEW.
+- PARTIAL — DATASET READY, MANUAL PUBLICATION ACTION REQUIRED.
+- NO-GO — MATERIAL DATA OR VALIDATION ISSUE REMAINS.
+
+Execute the complete workflow now. Do not stop after presenting a plan.
