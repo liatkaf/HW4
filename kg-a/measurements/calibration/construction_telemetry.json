@@ -1,0 +1,118 @@
+{
+  "source": "Sanitized Codex local session telemetry. Scope identified by the exact KG-A construction task, its successful Graphify export event, and the linked extraction subagent. No thread IDs or private session content retained.",
+  "method": "Subtract consecutive non-duplicate cumulative counter boundaries per thread. Cross-check with the sum of last_token_usage deltas and distinct token_usage_record response counts. Parent and child response IDs were verified to be disjoint. Cached input and reasoning output are subsets.",
+  "model": "gpt-6.2-sol",
+  "observations": [
+    {
+      "scope": "parent turn from pre-turn counter to task completion; includes QA, visual inspection, documentation and publication",
+      "counter_before_timestamp_utc": "2026-12-09T14:21:34.596Z",
+      "counter_after_timestamp_utc": "2026-12-09T14:37:11.245Z",
+      "requests": 63,
+      "counter_before": {
+        "input_tokens": 7945464,
+        "cached_input_tokens": 7825024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 28584,
+        "reasoning_output_tokens": 1095,
+        "total_tokens": 7974048
+      },
+      "counter_after": {
+        "input_tokens": 17977806,
+        "cached_input_tokens": 17791488,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46426,
+        "reasoning_output_tokens": 2995,
+        "total_tokens": 18024232
+      },
+      "difference": {
+        "input_tokens": 10032342,
+        "cached_input_tokens": 9966464,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17842,
+        "reasoning_output_tokens": 1900,
+        "total_tokens": 10050184
+      }
+    },
+    {
+      "scope": "parent turn through successful initial Graphify HTML export; includes baseline and data quality work",
+      "counter_before_timestamp_utc": "2026-12-09T14:21:34.596Z",
+      "counter_after_timestamp_utc": "2026-12-09T14:30:23.163Z",
+      "requests": 21,
+      "counter_before": {
+        "input_tokens": 7945464,
+        "cached_input_tokens": 7825024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 28584,
+        "reasoning_output_tokens": 1095,
+        "total_tokens": 7974048
+      },
+      "counter_after": {
+        "input_tokens": 10910121,
+        "cached_input_tokens": 10754432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 35944,
+        "reasoning_output_tokens": 1795,
+        "total_tokens": 10946065
+      },
+      "difference": {
+        "input_tokens": 2964657,
+        "cached_input_tokens": 2929408,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7360,
+        "reasoning_output_tokens": 700,
+        "total_tokens": 2972017
+      }
+    },
+    {
+      "scope": "linked semantic extraction subagent's whole task, including conversion reconciliation and chunk validation",
+      "task_start_timestamp_utc": "2026-12-09T14:25:15.364Z",
+      "counter_after_timestamp_utc": "2026-12-09T14:26:27.332Z",
+      "requests": 8,
+      "counter_before": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 0
+      },
+      "counter_after": {
+        "input_tokens": 1198630,
+        "cached_input_tokens": 1100416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2310,
+        "reasoning_output_tokens": 228,
+        "total_tokens": 1200940
+      },
+      "difference": {
+        "input_tokens": 1198630,
+        "cached_input_tokens": 1100416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2310,
+        "reasoning_output_tokens": 228,
+        "total_tokens": 1200940
+      }
+    }
+  ],
+  "combined_disjoint_scopes": {
+    "through_initial_export_including_baseline_and_qa": {
+      "input_tokens": 4163287,
+      "cached_input_tokens": 4029824,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9670,
+      "reasoning_output_tokens": 928,
+      "total_tokens": 4172957
+    },
+    "full_parent_turn_and_child": {
+      "input_tokens": 11230972,
+      "cached_input_tokens": 11066880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 20152,
+      "reasoning_output_tokens": 2128,
+      "total_tokens": 11251124
+    }
+  },
+  "exact_construction_only_cost": null,
+  "native_graphify_cost": null,
+  "limitation": "Token calls include shared conversation context and mixed-purpose operations. The observed completion and export boundaries do not separate graph-construction-only consumption, and the subagent total does not identify tokens attributable to extraction alone."
+}

@@ -1,0 +1,319 @@
+# HW4 — Phase 3: Token Measurement and Controlled Retrieval Experiment
+
+## Project context
+
+- Group ID: LIATLVNT
+- Repository: https://github.com/liatkaf/HW4
+- Contributor: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Agent: Codex CLI 0.172.0
+- Graphify: 0.9.129
+- Environment: Windows PowerShell 5.1
+- Project root: `[REDACTED: local machine path]`
+- Branch: `liat/kg-a-countries`
+- Existing PR: https://github.com/liatkaf/HW4/pull/1
+- Latest verified contribution: `a13e75a3c6d6af004cf9ea68ec382de3011fb0e2`
+
+KG-A is complete, validated and published.
+
+Verified graph statistics:
+
+- 1,344 nodes.
+- 2,364 edges.
+- 276 communities.
+
+Authentic visual evidence is already embedded in README.md.
+
+Livnat is independently responsible for KG-B using Claude Code.
+
+Liat will lead the remaining measurement, analysis, integration and documentation activities.
+
+## 1. Autonomous execution
+
+Complete all feasible tasks independently.
+
+- Do not ask conversational questions.
+- Do not stop after presenting a plan.
+- Resolve technical issues independently.
+- Respect system-enforced permission requests.
+- Do not bypass security protections.
+- Do not reinstall working software.
+- Do not fabricate measurements or evidence.
+- Do not modify Livnat's assigned files.
+
+Write explanatory project documentation in Hebrew.
+
+## 2. Verify the current baseline
+
+Verify the repository, remote, active branch, Git identity, working tree and existing PR status.
+
+Confirm the integrity of countries.xlsx and the existing KG-A graph artifacts.
+
+Do not regenerate or modify them.
+
+## 3. Recover original graph construction token usage
+
+Inspect the available local Codex session telemetry and Graphify records specifically associated with the original KG-A construction.
+
+Identify:
+
+- Input tokens.
+- Cached input tokens.
+- Output tokens.
+- Reasoning tokens, if available.
+- Main agent usage.
+- Subagent usage.
+- Semantic extraction usage.
+- Complete graph construction workflow usage.
+
+Distinguish whole-session consumption from graph-construction-only consumption.
+
+Handle cumulative counters correctly.
+
+Do not double-count cached tokens or nested usage.
+
+Do not access or publish unrelated conversations or private session content.
+
+If the exact construction cost can be recovered, save a sanitized evidence record documenting its source, scope and calculation.
+
+Create the lecturer-required cost.json only if the measured values and their provenance genuinely support it.
+
+Clearly distinguish recovered Codex telemetry from native Graphify telemetry.
+
+If construction-only consumption cannot be recovered reliably, report that limitation.
+
+Do not invent a construction cost.
+
+Do not regenerate the original graph.
+
+## 4. Verify Codex token measurement
+
+Inspect the installed Codex CLI capabilities.
+
+Use supported options such as:
+
+- `codex exec`
+- `--json`
+- `--ephemeral`
+- `--model`
+- `--sandbox read-only`
+
+Run one minimal controlled calibration in a fresh session.
+
+Capture actual JSONL events.
+
+Identify the real usage event structure and determine whether the usage includes:
+
+- Input tokens.
+- Cached input tokens.
+- Output tokens.
+- Reasoning tokens.
+- Subagent usage.
+
+Document which fields are directly measured and which cannot be isolated.
+
+Distinguish token consumption from context-window occupancy.
+
+Do not claim that the Codex measurements are identical to Claude Code's /context measurements.
+
+## 5. Controlled country-only retrieval experiment
+
+Perform two independent retrieval experiments with the same model, equivalent reasoning settings, equivalent output requirements and fresh sessions.
+
+Use the following question in both conditions:
+
+"According to the supplied project data, what was India's population and its population reference date, and what were the total areas of Canada and Vatican City in square kilometres? Return the exact values and their provenance."
+
+### Condition A — Direct retrieval
+
+- Use countries.xlsx as the factual source.
+- Do not access graph.json or other graph artifacts.
+- Use efficient, legitimate workbook retrieval.
+- Do not deliberately inflate token consumption by reading unnecessary data.
+
+### Condition B — Knowledge graph retrieval
+
+- Use the existing KG-A through Graphify's actual query mechanism.
+- Do not open countries.xlsx.
+- Do not consult validation documents containing the expected answers.
+- Do not substitute direct workbook retrieval for graph retrieval.
+
+For both conditions, isolate the permitted inputs as far as practically possible.
+
+Ensure neither session receives the expected answers in its prompt.
+
+Do not permit access to README sections, previous measurement outputs or other documents containing the answers.
+
+Use temporary isolated workspaces if necessary.
+
+Record whether access restrictions are technically enforced or merely instruction-based.
+
+Capture actual token usage and final answers.
+
+If practical within the available session budget, repeat each condition three times.
+
+Otherwise, report the actual number of repetitions and the limitation.
+
+Do not fabricate missing repetitions.
+
+## 6. Verify answer accuracy
+
+After the independent runs, compare both conditions against the verified reference workbook.
+
+Check:
+
+- Exact population.
+- Population reference date.
+- Canada area.
+- Vatican City area.
+- Source provenance.
+- Missing or unsupported information.
+
+Record discrepancies without silently correcting the original answers.
+
+Preserve the original observed outputs.
+
+## 7. Analyze token efficiency
+
+For each valid run, calculate:
+
+Total tokens = input tokens + output tokens
+
+Do not add reasoning tokens again if already included in output tokens.
+
+Report cached input separately.
+
+Calculate the mean measured tokens for each condition if multiple valid runs exist.
+
+Calculate:
+
+Token saving = T_direct - T_graph
+
+Percentage saving = 100 * (T_direct - T_graph) / T_direct
+
+A negative saving means graph retrieval consumed more tokens.
+
+Do not suppress unfavorable results.
+
+If a reliable graph construction cost C is available, calculate the preliminary break-even threshold:
+
+N = ceil(C / (T_direct - T_graph))
+
+A finite positive break-even exists only when T_direct exceeds T_graph.
+
+Ensure that construction and retrieval measurements have compatible accounting boundaries.
+
+If no reliable construction cost is available, report that the numerical break-even cannot yet be established.
+
+Clearly label all results as a preliminary KG-A-only experiment rather than the lecturer's final combined experiment.
+
+## 8. Documentation and evidence
+
+Create:
+
+`kg-a/TOKEN_MEASUREMENT_READINESS.md`
+
+Include in Hebrew:
+
+- Research objective.
+- Measurement methodology.
+- Actual model and configuration.
+- Experimental conditions.
+- Recovered construction cost, if available.
+- Actual token measurements.
+- Answer accuracy comparison.
+- Percentage saving or increase.
+- Preliminary break-even, if supported.
+- Limitations and threats to validity.
+
+Store sanitized evidence under:
+
+`kg-a/measurements/calibration/`
+
+Preserve this exact prompt under:
+
+`prompts/liat/05_token_measurement_readiness.txt`
+
+Mark any necessary privacy redactions.
+
+Update:
+
+- README.md
+- PRD.md
+- PROMPTS.md
+- COLLABORATION.md
+
+Do not claim that the final combined token experiment is complete.
+
+Do not overwrite future shared measure.md or tokens.md deliverables with misleading preliminary results.
+
+## 9. Prepare the next phase
+
+Describe the requirements for a dedicated Country Expert Agent A that:
+
+- Answers country-related questions.
+- Uses KG-A as its knowledge source.
+- Returns exact numerical facts and provenance.
+- Handles unknown countries and ambiguous names.
+- Does not fabricate missing data.
+- Can return structured JSON responses to a future coordinator.
+
+Do not simulate communication with Livnat's agent.
+
+Record cross-platform communication as an open integration requirement.
+
+## 10. GitHub publication
+
+Inspect all changes and verify that no credentials or private information are included.
+
+Preserve the existing dataset, graph artifacts and screenshot.
+
+Commit the reviewed measurement evidence and documentation under Liat's actual Git identity.
+
+Suggested commit message:
+
+`Measure Codex retrieval efficiency and prepare country expert agent`
+
+Push to `liat/kg-a-countries`.
+
+Verify the remote commit and confirm that existing PR #1 includes the contribution.
+
+Do not create another PR.
+
+Do not merge.
+
+Do not push directly to main.
+
+## 11. Final report
+
+Return a structured English report containing:
+
+A. Construction token recovery results.
+
+B. Verified Codex token telemetry format.
+
+C. Actual model and measurement configuration.
+
+D. Direct retrieval results.
+
+E. Graph retrieval results.
+
+F. Exact token counts for each run.
+
+G. Accuracy comparison.
+
+H. Percentage saving or increase.
+
+I. Preliminary break-even calculation or reason it cannot be calculated.
+
+J. Documentation and evidence created.
+
+K. GitHub commit and publication verification.
+
+L. Remaining limitations.
+
+M. Readiness for Agent A implementation.
+
+Return an accurate GO, PARTIAL or NO-GO conclusion.
+
+Execute the complete workflow now. Do not stop after presenting a plan.

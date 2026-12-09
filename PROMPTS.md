@@ -22,3 +22,7 @@
 ## תיעוד חזותי של KG-A
 
 [ה־prompt המקורי](prompts/liat/04_kg_a_visual_evidence.txt) נשמר עם השחרה מסומנת של נתיב המחשב. התצוגה הקיימת נפתחה ב־Chrome, הותאמה למסגרת ונלכדה באמצעות `Capture screenshot` של DevTools. הקובץ השמור נבדק חזותית ותועד ב־README. [צילום המסך](screenshots/liat/01_kg_a_graph.png).
+
+## Phase 3 — מדידת tokens ואחזור מבוקר
+
+[ה־prompt המקורי](prompts/liat/05_token_measurement_readiness.txt) נשמר עם השחרה מסומנת של נתיב המחשב. לאחר כיול זוהו אירועי השימוש של Codex. ריצות שהוראותיהן נחסמו בשלב ההרשאות הוחרגו. לאחר הגדרת כלי MCP לקריאה קבועה וסקירת הרשאות אוטומטית בוצעו שלוש חזרות תקינות בכל תנאי עם אותו prompt. תועדו גם גבולות הטלמטריה של הבנייה המקורית. [פלטים ומדידות](kg-a/TOKEN_MEASUREMENT_READINESS.md).
