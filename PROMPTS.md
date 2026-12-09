@@ -18,3 +18,7 @@
 ## חלק המדינות בשלבים 4 ו־7
 
 [ה־prompt המקורי](prompts/liat/03_kg_a_generation_and_validation.txt) נשמר עם השחרה מסומנת אחת של נתיב המחשב. ה־commit שנמסר נבדק מול מזהה הקובץ המקומי, ללא אחזור חוזר של Wikipedia. Graphify הופעל על עותק מבודד, ו־Codex הפעיל agent אחד לחילוץ. פעולות האשכול והיצוא בוצעו ב־Graphify. שלוש שאילתות מקומיות אומתו מול התאים ונתוני עלות הבנייה נשארו לא זמינים. [בדיקת איכות](kg-a/DATA_VALIDATION.md) · [אימות הגרף](kg-a/GRAPH_VALIDATION.md).
+
+## תיעוד חזותי של KG-A
+
+[ה־prompt המקורי](prompts/liat/04_kg_a_visual_evidence.txt) נשמר עם השחרה מסומנת של נתיב המחשב. התצוגה הקיימת נפתחה ב־Chrome, הותאמה למסגרת ונלכדה באמצעות `Capture screenshot` של DevTools. הקובץ השמור נבדק חזותית ותועד ב־README. [צילום המסך](screenshots/liat/01_kg_a_graph.png).
