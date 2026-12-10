@@ -17,7 +17,7 @@
 | פרסום | הענף הועלה ל־GitHub ונפתח [PR #2](https://github.com/liatkaf/HW4/pull/2) עם בקשת סקירה מ־liatkaf | — |
 | סקירת עמיתה | נבדקו `countries.xlsx` ו־KG-A מול צורכי השאלה המשולבת, כולל ניסיון אחזור. התגובה [פורסמה על PR #1](https://github.com/liatkaf/HW4/pull/1#issuecomment-7562042307) מהחשבון `greenlivnat` | `evidence/peer_review_comment.md` |
 | תקשורת בין agents | ‏Agent B ‏(KG-B) פנה ל־Agent A ‏(KG-A) דרך תהליך `claude -p` נפרד. התקבל `PONG` ל־`PING`, ולבקשת India הוחזר JSON עם 1,429,404,000 תושבים (1 Jul 2026, ‏Population!95). אחרי שני ניסיונות שנחסמו | `REMOTE_CONTROL_AND_AGENTS.md`, ‏`evidence/agent-communication/`, ‏`screenshots/livnat/03_agent_communication.png` |
-| Remote Control | הופעל ל־session של Claude Code Desktop. השאלה שנשלחה מ־Chrome עדיין לא הגיעה ל־session | `REMOTE_CONTROL_AND_AGENTS.md` |
+| Remote Control | הופעל ל־session של Claude Code Desktop. השאלה על Canada נשלחה מ־claude.ai/code ב־Chrome, והתשובה 9,984,670 km² ‏(Area!49) התקבלה מ־`graphify query` על KG-A | `REMOTE_CONTROL_AND_AGENTS.md`, ‏`evidence/remote_control_canada_query.txt`, ‏`screenshots/livnat/02_remote_control.png` |
 
 ## החלטות טכניות
 
@@ -28,7 +28,7 @@
 
 ## מגבלות פתוחות
 
-- הדגמת Remote Control טרם הושלמה. אין עדיין תשובה מרחוק לשאלת Canada ואין `02_remote_control.png`.
+- Remote Control עדיין פעיל ב־session של Claude Code Desktop. מומלץ לכבות אותו בסיום.
 - התקשורת בין ה־agents השתמשה במנגנון החלופי `claude -p`, ולא ב־ListAgents ו־SendMessage. שני ה־agents רצים תחת אותו משתמש מערכת.
 - טרם בוצעה בדיקה חזותית של `nobel.xlsx` ב־Excel.
 - ‏`graphify install` יצר את הקובץ הגלובלי `~/.claude/CLAUDE.md`, מחוץ למאגר.

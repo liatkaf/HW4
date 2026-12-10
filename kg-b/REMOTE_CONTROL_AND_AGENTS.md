@@ -1,6 +1,6 @@
 # Remote Control ותקשורת בין agents — KG-B
 
-> **סטטוס:** תקשורת בין agents **הודגמה בהרצה אמיתית** (PING/PONG ובקשת האוכלוסייה של India). ‏Remote Control **הופעל** ב־session של Claude Code Desktop, אבל השאלה שנשלחה מ־Chrome עדיין לא הגיעה ל־session, ולכן אין עדיין תשובה מרחוק ואין צילום `02_remote_control.png`. כל התמלילים והצילומים כאן נלקחו מהרצה אמיתית בלבד.
+> **סטטוס:** תקשורת בין agents **הודגמה בהרצה אמיתית** (PING/PONG ובקשת האוכלוסייה של India). גם Remote Control **הודגם**: שאלת Canada נשלחה מ־claude.ai/code ב־Chrome וקיבלה תשובה מ־KG-A. כל התמלילים והצילומים כאן נלקחו מהרצה אמיתית בלבד.
 
 ## סביבה וגרסאות
 
@@ -51,10 +51,19 @@
 
 ## Remote Control
 
-- 9.12.2026: הניסיון הראשון נכשל, כי ה־CLI לא היה מחובר ולא היה דפדפן מחובר.
-- אחרי ההתחברות, Remote Control הופעל ל־session של Claude Code Desktop (מתג Remote Control). המצב שדווח: `remoteControlState: "on"`.
-- השאלה על השטח של Canada נשלחה, לדברי Livnat, מ־claude.ai/code ב־Chrome, אבל היא **לא הגיעה ל־session**. ההודעה היחידה שהתקבלה הייתה אישור טקסטואלי. לכן אין עדיין תשובה מרחוק ואין `02_remote_control.png`.
-- הערך הצפוי ב־KG-A, מבדיקת הכנה שאינה תשובה מרחוק: `Canada — total area: 9984670 km²` ‏(Area!49).
+1. **9.12.2026:** הניסיון הראשון נכשל, כי ה־CLI לא היה מחובר ולא היה דפדפן מחובר.
+2. **אחרי ההתחברות:** Remote Control הופעל ל־session של Claude Code Desktop (מתג Remote Control). המצב שדווח: `remoteControlState: "on"`.
+3. **השליחה הראשונה מ־Chrome** לא הגיעה ל־session, כנראה כי נשלחה לשיחה אחרת ב־claude.ai/code.
+4. **השליחה השנייה, ב־10.12.2026,** הגיעה. ההודעה הייתה `What is Canada's total area according to KG-A? Answer using graphify query on Agent A's graph.`
+5. **ה־session המקומי הריץ את השאילתה** בתיקייה של Agent A (‏`HW4-agents/agent-a-country`) ב־2026-12-10T11:09:23Z:
+   `graphify query "What is Canada's total area?" --seed "Canada" --depth 1 --budget 20000`
+   - התוצאה: `Canada — total area: 9984670 km²` ‏(`countries.xlsx`, ‏Area!49).
+   - הפלט המלא נשמר ב־[`evidence/remote_control_canada_query.txt`](evidence/remote_control_canada_query.txt).
+6. **התשובה הוצגה ב־Chrome.** הצילום [`screenshots/livnat/02_remote_control.png`](../screenshots/livnat/02_remote_control.png) צולם על ידי Livnat ב־Chrome. הוא מראה את השאלה ואת התשובה, בלי שורת הכתובת ובלי שם החשבון.
+
+**הבהרות:**
+- את השאלה מרחוק ענה ה־session המתאם, שהריץ `graphify query` על הגרף של Agent A. היא לא נשלחה לתהליך Agent A נפרד.
+- הצילום לא כולל את מסגרת הדפדפן, ולכן זה שהוא צולם ב־Chrome מבוסס על הדיווח של Livnat.
 
 ## ממצאי אבטחה
 
