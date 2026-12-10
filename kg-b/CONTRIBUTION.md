@@ -14,8 +14,10 @@
 | telemetry | נמדדו 227,146 tokens בסך הכול לשלושת ה־subagents, ו־85,657 tokens להרצה הראשונה שנפסלה. לא התקבל פיצול לקלט ולפלט | `cost.json`, ‏`GRAPH_VALIDATION.md` |
 | אחזור מספרי | ‏`graphify query` החזיר את Israel ‏14, ‏United States ‏426, ‏Canada ‏30 ו־India ‏13, כולם תואמים ל־workbook. בנוסף, השוואה מלאה של הגרף מול ה־workbook ללא פערים | `validate_graph.py`, ‏`evidence/graphify_query_output.txt`, ‏`evidence/graph_validation_output.txt` |
 | צילום מסך | `graph.html` צולם ב־Chrome במצב headless ונבדק חזותית | `screenshots/livnat/01_kg_b_graph.png` |
-| סקירת עמיתה | נבדקו `countries.xlsx` ו־KG-A מול צורכי השאלה המשולבת, וכולל ניסיון אחזור. **התגובה לא פורסמה**, ראו מגבלות | `evidence/peer_review_comment.md` |
-| Remote Control ו־agents | הוכנו שתי תיקיות עבודה עם הוראות תפקיד, ונוסו שני מנגנונים. שניהם נחסמו, ולא התקיימה תקשורת | `REMOTE_CONTROL_AND_AGENTS.md`, ‏`evidence/agent-communication/` |
+| פרסום | הענף הועלה ל־GitHub ונפתח [PR #2](https://github.com/liatkaf/HW4/pull/2) עם בקשת סקירה מ־liatkaf | — |
+| סקירת עמיתה | נבדקו `countries.xlsx` ו־KG-A מול צורכי השאלה המשולבת, כולל ניסיון אחזור. התגובה [פורסמה על PR #1](https://github.com/liatkaf/HW4/pull/1#issuecomment-7562042307) מהחשבון `greenlivnat` | `evidence/peer_review_comment.md` |
+| תקשורת בין agents | ‏Agent B ‏(KG-B) פנה ל־Agent A ‏(KG-A) דרך תהליך `claude -p` נפרד. התקבל `PONG` ל־`PING`, ולבקשת India הוחזר JSON עם 1,429,404,000 תושבים (1 Jul 2026, ‏Population!95). אחרי שני ניסיונות שנחסמו | `REMOTE_CONTROL_AND_AGENTS.md`, ‏`evidence/agent-communication/`, ‏`screenshots/livnat/03_agent_communication.png` |
+| Remote Control | הופעל ל־session של Claude Code Desktop. השאלה שנשלחה מ־Chrome עדיין לא הגיעה ל־session | `REMOTE_CONTROL_AND_AGENTS.md` |
 
 ## החלטות טכניות
 
@@ -26,7 +28,7 @@
 
 ## מגבלות פתוחות
 
-- ‏`git push` נדחה בשגיאה ‎403‎, כי `greenlivnat` עדיין אינה collaborator עם הרשאת כתיבה. לכן לא נפתח Pull Request ולא פורסמה תגובת הסקירה. ‏GitHub CLI לא מותקן, ולא היה דפדפן מחובר ל־GitHub.
-- ה־CLI של Claude Code אינו מחובר (OAuth פג), ותיקיות ה־agents לא אושרו כ־workspace מהימן. לכן לא הודגמו Remote Control, ‏PING/PONG והבקשה העובדתית.
+- הדגמת Remote Control טרם הושלמה. אין עדיין תשובה מרחוק לשאלת Canada ואין `02_remote_control.png`.
+- התקשורת בין ה־agents השתמשה במנגנון החלופי `claude -p`, ולא ב־ListAgents ו־SendMessage. שני ה־agents רצים תחת אותו משתמש מערכת.
 - טרם בוצעה בדיקה חזותית של `nobel.xlsx` ב־Excel.
 - ‏`graphify install` יצר את הקובץ הגלובלי `~/.claude/CLAUDE.md`, מחוץ למאגר.

@@ -1,55 +1,75 @@
 # Remote Control ותקשורת בין agents — KG-B
 
-> **סטטוס: הוכן, לא הודגם.** ההדגמות החיות לא בוצעו בסבב הזה. לא נוצרה תקשורת אמיתית בין agents, ולא התקבלה תשובה מרחוק. המסמך מתעד מה הוכן, מה נוסה בפועל ומה חסם. כל תמליל או צילום מסך שיתווספו בהמשך יהיו מהרצה אמיתית בלבד.
+> **סטטוס:** תקשורת בין agents **הודגמה בהרצה אמיתית** (PING/PONG ובקשת האוכלוסייה של India). ‏Remote Control **הופעל** ב־session של Claude Code Desktop, אבל השאלה שנשלחה מ־Chrome עדיין לא הגיעה ל־session, ולכן אין עדיין תשובה מרחוק ואין צילום `02_remote_control.png`. כל התמלילים והצילומים כאן נלקחו מהרצה אמיתית בלבד.
 
 ## סביבה וגרסאות
 
 | רכיב | ערך |
 |---|---|
-| Claude Code (CLI) | `2.1.333 (Claude Code)`, מתוך `claude --version` |
+| Claude Code (CLI) | `2.1.333 (Claude Code)`, מחובר בחשבון claude.ai (`claude auth status`) |
+| מודל ה־agents | `claude-opus-5-5`, לפי אירוע ה־init של Agent B |
 | Graphify | `0.9.129` |
 | KG-A | `kg-a/graphify-out/graph.json` מה־commit ‏`f3a3b14` (ענף `liat/kg-a-countries`), עותק לקריאה בלבד. SHA-256 ‏`6a93986b…7b193a4`. 1,344 צמתים |
 | KG-B | `kg-b/graphify-out/graph.json` מהענף `livnat/kg-b-nobel`. SHA-256 ‏`3f0b8cc7…7eadc7b`. 548 צמתים |
 
-## ארכיטקטורה שהוכנה
+## ארכיטקטורה
 
-| Agent | תיקיית עבודה | מקור ידע | הגבלות |
+| Agent | תיקיית עבודה | מקור ידע | הרשאות בהרצה |
 |---|---|---|---|
-| Agent A — Country Expert | `HW4-agents/agent-a-country/` | עותק של KG-A בלבד | `CLAUDE.md` מחייב אחזור רק ב־`graphify query`, מחזיר ערך ו־`loc` כ־provenance, אוסר קריאת נתוני Nobel, ומגדיר תשובת `PONG` ל־`PING` ותשובת JSON מובנית |
-| Agent B — Nobel Expert ו־Coordinator | `HW4-agents/agent-b-nobel/` | עותק של KG-B בלבד | אסור לקרוא את התיקייה של A, את `countries.xlsx` או את KG-A. פונה ל־A רק בתהליך נפרד |
+| Agent A — Country Expert | `HW4-agents/agent-a-country/` | עותק של KG-A בלבד | `--allowedTools "Bash(graphify query:*)"` |
+| Agent B — Nobel Expert ו־Coordinator | `HW4-agents/agent-b-nobel/` | עותק של KG-B בלבד | `--allowedTools "Bash(bash ./ask_agent_a.sh:*)" "Bash(graphify query:*)"` |
 
-תיקיות העבודה מחוץ למאגר. אין בהן נתוני Nobel ל־A ואין בהן נתוני מדינות ל־B. **ההפרדה לפי תיקייה אינה בידוד טכני.** כלי הקבצים של Claude Code יכולים לגשת לנתיבים מחוץ לתיקייה בכפוף להרשאות, ולכן "אל תקרא" הוא הגבלה מבוססת הוראות. הגבלה שנאכפת בפועל היא `--allowedTools` בהרצת `claude -p`. היא מתירה ל־A רק את `Bash(graphify query:*)`, ול־B רק את `Bash(cd:*)`, ‏`Bash(claude -p:*)` ו־`Bash(graphify query:*)`. ההגבלה הזאת לא נבדקה בהרצה, בגלל החסימה שמתוארת בהמשך.
+- כל agent מקבל את תפקידו מקובץ `CLAUDE.md` בתיקייה שלו.
+- Agent A מחזיר `PONG` ל־`PING`, ועונה על בקשת JSON באובייקט JSON יחיד עם `request_id`, ‏`value`, ‏`unit`, ‏`reference_date`, ‏`source`, ‏`retrieval_status` ו־`retrieved_via`.
+- Agent B פונה ל־Agent A רק דרך סקריפט התיווך [`ask_agent_a.sh`](evidence/agent-communication/ask_agent_a.sh). הסקריפט מפעיל את Agent A כתהליך `claude -p` עצמאי בתיקייה של A, ומחזיר ל־B רק את הטקסט של התשובה.
+- המנגנון הוא החלופה של שלב 16 (`claude -p`). ‏ListAgents ו־SendMessage לא שימשו, כי לא נפתחו sessions מתמשכים בתיקיות ה־agents.
 
-פורמט הבקשה: `{"request_id":"LIVNAT-B-001","sender":"agent-b-nobel","message_type":"request","country":"India","field":"population",...}`. התשובה המתוכננת כוללת את השדות `request_id`, ‏`country`, ‏`field`, ‏`value`, ‏`unit`, ‏`reference_date`, ‏`source`, ‏`retrieval_status` ו־`retrieved_via`.
+## הרצות
 
-## ניסיונות בפועל ותוצאות
+| הרצה | זמן (UTC) | תוצאה | ראיה |
+|---|---|---|---|
+| 1 | ‏16:20:44–16:20:48, ‏9.12.2026 | נכשלה: `OAuth session expired`. לא נשלחה הודעה | `attempt1_agent_b_run.json` |
+| 2 | ‏18:46:02–18:46:44, ‏9.12.2026 | Agent B ניסה `cd` לתיקייה של A, ו־Claude Code **חסם** זאת. `graphify` לא היה ב־PATH של bash. לא נשלחה הודעה ל־A | `run2_agent_b_summary.txt` |
+| 3 | ‏18:47:11–18:47:52, ‏9.12.2026 | **הצליחה.** PING, ‏PONG, בקשת India ותשובה | `run3_agent_b_summary.txt`, ‏`agent_a_session_*_extract.txt` |
 
-1. **Sessions מתמשכים (מנגנון ראשי: ListAgents ו־SendMessage).** הופעל `start_session` של Claude Code Desktop לפתיחת Agent A בתיקייה `agent-a-country`. הפעולה נדחתה: התיקייה עדיין לא אושרה כ־workspace מהימן, ואיש לא ענה בזמן לבקשת האישור. לא נפתח session, ולכן גם לא נשלח `PING` ב־SendMessage.
-2. **מנגנון חלופי (שלב 16, `claude -p`).** Agent B הופעל כתהליך one-shot מתוך `agent-b-nobel`, עם `--allowedTools` ו־`--output-format json`, בין ‎2026-12-09T16:20:44Z‎ ל־‎16:20:48Z‎. התוצאה: `"is_error":true`, ‏`"result":"Failed to authenticate: OAuth session expired and could not be refreshed"`. ‏`claude auth status` מחזיר `"loggedIn": false`. Agent B לא הריץ אף פקודה, ולא נשלחה הודעה ל־Agent A. הפלט המלא נשמר ב־[`evidence/agent-communication/agent_b_run.json`](evidence/agent-communication/agent_b_run.json).
-3. **Remote Control (שלב 12).** `/remote-control` לא הופעל. הוא דורש שה־CLI יהיה מחובר לחשבון, אישור שלך בממשק, ופתיחת claude.ai/code בדפדפן מחובר. התוסף Claude in Chrome לא היה מחובר, והדפדפן המובנה לא היה מחובר לחשבון. לכן אין צילום `02_remote_control.png` ואין צילום `03_agent_communication.png`.
-4. **אימות הנתונים לבקשה המתוכננת.** ב־KG-A קיים צומת `India — population: 1429404000 people (1 Jul 2026)`, תואם לבדיקה של Liat ב־`DATA_NOTES.md`. לגבי Canada, הבדיקה הישירה מתיקיית A החזירה `Canada — total area: 9984670 km²` (‏Area!49). זו בדיקת הכנה שהרצתי בעצמי, ולא תשובה של agent.
+בין הרצה 2 להרצה 3 שונו שני דברים בלבד: נוסף סקריפט התיווך (והשורה המתאימה ב־`CLAUDE.md` של B ובקובץ המשימה [`agent_b_task.txt`](evidence/agent-communication/agent_b_task.txt)), ו־`graphify` נוסף ל־PATH של התהליך. הגרפים לא שונו.
 
-## השלמה
+### תמליל הרצה 3 (מתוך הראיות, ללא עריכה)
 
-לאחר שתבצעי את הצעדים הבאים, אפשר להריץ את ההדגמה כפי שהוכנה, בלי לשנות את הגרפים:
+1. **PING.** ‏Agent B הריץ `bash ./ask_agent_a.sh 'PING'`. ב־session של Agent A ‏(`e530c2f6…`, ‏cwd ‏`agent-a-country`) נרשם `INCOMING MESSAGE: PING` ב־18:47:22.067Z, ו־`REPLY: PONG` ב־18:47:23.041Z.
+2. **בקשת India.** ‏Agent B שלח:
+   `{"request_id":"B-2026-12-09-001","from":"Agent B (Nobel Expert)","to":"Agent A (Country Expert)","country":"India","field":"population","question":"What is the population of India and its reference date in KG-A?"}`
+   ב־session של Agent A ‏(`058a90c6…`) ניסיון ראשון דרך PowerShell נדחה כי לא הותר ב־`--allowedTools`. אחר כך A הריץ ב־Bash את `graphify query ... --seed "India" --depth 1 --budget 20000` וקיבל את הצומת `India — population: 1429404000 people (1 Jul 2026)` ‏(`loc=Population!95`). התשובה:
+   `{"request_id":"B-2026-12-09-001","country":"India","field":"population","value":1429404000,"unit":"people","reference_date":"1 Jul 2026","source":{"node_label":"India — population: 1429404000 people (1 Jul 2026)","file":"countries.xlsx","loc":"Population!95"},"retrieval_status":"ok","retrieved_via":"graphify query"}`
+   ה־`request_id` תואם, והערך זהה לבדיקה של Liat ב־`DATA_NOTES.md`.
+3. **KG-B.** ‏Agent B הריץ `graphify query` על הגרף שלו וקיבל `India: 13 Nobel laureates (ByCountry, 1901 to source update)` ‏(ByCountry שורה 19).
+4. **מדידה.** הרצה 3 של Agent B: ‏4 turns, ‏36,990 ms, עלות מדווחת 0.2305$. ה־usage המלא מופיע בשורת `RESULT_META` בסיכום. העלות של שני תהליכי Agent A לא נמדדה בנפרד.
 
-1. להתחבר מחדש ל־Claude Code CLI: `claude auth login`.
-2. לפתוח פעם אחת session חדש מכל אחת מהתיקיות `agent-a-country` ו־`agent-b-nobel` ולאשר אותן כ־workspace מהימן. זה נדרש למנגנון ListAgents ו־SendMessage.
-3. להפעיל `/remote-control` ב־session של Agent A, לאשר, לפתוח את הקישור ב־Chrome המחובר ולשאול: "What is the total area of Canada in square kilometres according to the countries knowledge graph?". לפני שמירת צילום המסך יש להסתיר את הקישור ואת פרטי החשבון.
+צילום מסך: [`screenshots/livnat/03_agent_communication.png`](../screenshots/livnat/03_agent_communication.png). **זו תמונה של קובצי הראיות** (סיכום Agent B ותמציות ה־sessions של A), שהוצגו כ־HTML וצולמו ב־Chrome במצב headless. זה לא צילום של חלון טרמינל.
+
+**פרטיות:** הלוגים הגולמיים (`stream-json` של Agent B ו־transcripts של A) כוללים שם משתמש מקומי ורשימות תוספים, ולכן לא נכנסו למאגר. במאגר נשמרו רק תמציות של הודעות, קריאות כלים ותוצאות.
+
+## Remote Control
+
+- 9.12.2026: הניסיון הראשון נכשל, כי ה־CLI לא היה מחובר ולא היה דפדפן מחובר.
+- אחרי ההתחברות, Remote Control הופעל ל־session של Claude Code Desktop (מתג Remote Control). המצב שדווח: `remoteControlState: "on"`.
+- השאלה על השטח של Canada נשלחה, לדברי Livnat, מ־claude.ai/code ב־Chrome, אבל היא **לא הגיעה ל־session**. ההודעה היחידה שהתקבלה הייתה אישור טקסטואלי. לכן אין עדיין תשובה מרחוק ואין `02_remote_control.png`.
+- הערך הצפוי ב־KG-A, מבדיקת הכנה שאינה תשובה מרחוק: `Canada — total area: 9984670 km²` ‏(Area!49).
 
 ## ממצאי אבטחה
 
-**נבדק או נצפה בפועל:**
-- **בקרת אמון של workspace נאכפת.** Claude Code סירב לפתוח session בתיקייה שלא אושרה, וזו בקרה טכנית, לא הוראה. היא חסמה גם את ההדגמה.
-- **אימות נאכף.** `claude -p` נכשל בלי session OAuth תקף. ‏GitHub החזיר `403 Permission ... denied to greenlivnat` לניסיון push, כי המשתמשת עדיין אינה collaborator.
-- **התקנת כלי משנה הוראות גלובליות.** ‏`graphify install` יצר את הקובץ `~/.claude/CLAUDE.md` עם הוראה שחלה על כל session של Claude Code במחשב. זה ערוץ שבו כלי צד שלישי מכניס הוראות קבועות ל־agent. הקובץ נבדק ותוכנו תקין, אבל צריך לשים לב לכך בכל התקנה.
-- **תוכן מאוחזר הוא קלט לא מהימן.** ב־KG-B יש שדות `rationale` ותוויות שנגזרו מ־Wikipedia, וה־agent קורא אותם ישירות. בבנייה נדחתה גם תוצאת חילוץ של subagent, כי היה צורך לאמת את תוצר ה־agent מול המקור. אכן, השוואה מלאה מול ה־workbook היא שאיתרה כיסוי חסר.
-- **הפרדת קורפוס.** ‏`.graphifyignore` מנע אינדוקס של קוד, מסמכים, נתוני מדינות ופלטים קודמים. Graphify דיווח על קובץ יחיד ועל אפס קבצים רגישים שדולגו.
+**נצפה בפועל:**
+- **הגבלת תיקיות נאכפת.** בהרצה 2 Claude Code חסם `cd` של Agent B לתיקייה של A: ‏"may only change directories to the allowed working directories for this session". זו בקרה טכנית, לא הוראה. הפתרון לא היה להרחיב את ההרשאה (`--add-dir`), אלא סקריפט תיווך שמפעיל תהליך נפרד, כך ש־B לא קיבל גישת קבצים לתיקייה של A.
+- **‏`--allowedTools` נאכף.** ‏Agent A ניסה להשתמש בכלי PowerShell והבקשה נדחתה. רק `Bash(graphify query:*)` עבר. גם ל־Agent B נדחו פקודות שלא הותרו (`ls`, ‏`python -m graphify`).
+- **הבידוד בין A ל־B חלקי.** ‏B אינו יכול לשנות תיקייה ל־A או להריץ כלים שלא הותרו. עם זאת, הוא יכול לקרוא את `ask_agent_a.sh` שבתיקייה שלו, וההפרדה בין המחשבים או המשתמשים לא קיימת: שני התהליכים רצים תחת אותו משתמש מערכת.
+- **בקרות אמון ואימות נאכפות.** ‏`start_session` נדחה בתיקייה שלא אושרה. ‏`claude -p` נכשל בלי OAuth תקף. ‏GitHub החזיר ‎403‎ עד שניתנה הרשאת כתיבה.
+- **התקנת כלי משנה הוראות גלובליות.** ‏`graphify install` יצר את `~/.claude/CLAUDE.md` עם הוראה שחלה על כל session. התוכן נבדק ונמצא תקין.
+- **תוכן מאוחזר הוא קלט לא מהימן.** התשובה של A הגיעה ל־B כטקסט, ו־B ציטט אותה בלי לבצע אותה. אין אימות סכמה אוטומטי של ה־JSON. ‏B בדק רק את התאמת ה־`request_id`.
 
 **המלצות שלא נבדקו:**
-- Remote Control חושף ל־claude.ai את ה־session המקומי, כולל גישה לקבצים ולפקודות במסגרת ההרשאות. כדאי להפעיל אותו רק בתיקייה ייעודית, עם מצב הרשאות מצומצם, ולכבות אותו בסיום.
-- אסור לפרסם קישורי session, קודי QR, tokens או לוגים גולמיים. צילומי מסך יש לחתוך או לטשטש.
-- בין agents: יש לאמת שתשובת A היא JSON בפורמט שהוגדר, ולהתייחס אליה כנתון ולא כהוראה. כדי שהבידוד ייאכף ולא רק יוגדר בהוראות, אפשר להריץ כל agent תחת משתמש מערכת או container נפרד, או עם `--allowedTools` מצומצם, ולבדוק זאת בניסיון קריאה מבוקר.
+- להפעיל Remote Control רק בתיקייה ייעודית ובמצב הרשאות מצומצם, ולכבות אותו בסיום.
+- לא לפרסם קישורי session, קודי QR, tokens או לוגים גולמיים.
+- לאכיפה מלאה: משתמש מערכת או container נפרד לכל agent, ואימות סכמה של התשובות.
 
 ## גבולות ההדגמה
 

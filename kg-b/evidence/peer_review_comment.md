@@ -1,4 +1,4 @@
-<!-- Proposed review comment for https://github.com/liatkaf/HW4/pull/1. NOT yet published: greenlivnat has no write access to the repository and no authenticated GitHub CLI or browser session was available. -->
+<!-- Published on 2026-12-09 as https://github.com/liatkaf/HW4/pull/1#issuecomment-7562042307 (author greenlivnat). -->
 
 סקירה של Livnat (באמצעות Claude Code) ל־KG-A ולנתוני המדינות, מנקודת המבט של שאלת המחקר המשולבת. הבדיקה בוצעה בקריאה בלבד על `countries.xlsx` מה־commit ‏`9c202e8` (SHA-256 ‏`617ce14a…6f57f15`) ועל `kg-a/graphify-out/graph.json` מה־commit ‏`f3a3b14`.
 
