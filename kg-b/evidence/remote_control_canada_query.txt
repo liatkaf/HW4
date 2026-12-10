@@ -1,0 +1,11 @@
+Graph: graphify-out/graph.json (1344 nodes) | Traversal: BFS depth=1 | Start (given): ['Canada'] | 5 nodes found
+
+NODE Canada [src=countries.xlsx loc=Info!51 (converted lines 575) community=North America country records]
+NODE Canada — continent: North America [src=countries.xlsx loc=Info!51 (converted lines 575) community=North America country records]
+NODE Canada — total area: 9984670 km² [src=countries.xlsx loc=Area!49 (converted lines 295) community=North America country records]
+NODE Canada — capital: Ottawa [src=countries.xlsx loc=Info!51 (converted lines 575) community=North America country records]
+NODE Canada — population: 41798407 people (1 Jul 2026) [src=countries.xlsx loc=Population!39 (converted lines 43) community=North America country records]
+EDGE Canada --shares_data_with [EXTRACTED]--> Canada — total area: 9984670 km² at=countries.xlsx:Area!49 (converted lines 295)
+EDGE Canada --shares_data_with [EXTRACTED]--> Canada — capital: Ottawa at=countries.xlsx:Info!51 (converted lines 575)
+EDGE Canada --shares_data_with [EXTRACTED]--> Canada — continent: North America at=countries.xlsx:Info!51 (converted lines 575)
+EDGE Canada --shares_data_with [EXTRACTED]--> Canada — population: 41798407 people (1 Jul 2026) at=countries.xlsx:Population!39 (converted lines 43)

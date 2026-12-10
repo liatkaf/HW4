@@ -1,0 +1,482 @@
+[Saved verbatim by Claude Code on 2026-12-09. No redactions were required: the prompt contains no local machine paths, credentials or personal details.]
+
+# HW4 — LIVNAT'S CONTRIBUTION — PART 1 OF 2
+
+## Nobel Dataset, Knowledge Graph B and GitHub Publication
+
+### 1. Project context
+
+You are assisting Livnat Benson in the Generative AI course at Bar-Ilan University.
+
+- Assignment repository: https://github.com/liatkaf/HW4
+- Lecture exercise: L07 — RAG, Knowledge Graphs and Remote Control
+- Group ID: LIATLVNT
+- Contributor: Livnat Benson (greenlivnat)
+- Partner: Liat Kafezider (liatkaf)
+- AI environment: Claude Code
+- Personal branch: `livnat/kg-b-nobel`
+- Target branch: `main`
+
+Liat has independently implemented the countries dataset and Countries Knowledge Graph (KG-A) using Codex.
+
+Her contribution is available in:
+
+https://github.com/liatkaf/HW4/pull/1
+
+The verified countries workbook is available at the pinned commit:
+
+`9c202e8e9ec326cd5e002b91e2e8af06778f419c`
+
+https://github.com/liatkaf/HW4/blob/9c202e8e9ec326cd5e002b91e2e8af06778f419c/kg-a/countries.xlsx
+
+Livnat is responsible for the Nobel dataset and Knowledge Graph B.
+
+Liat will lead the formal token comparison, break-even analysis, combined research answer, integration, and final project documentation.
+
+This is the first of two consolidated prompts assigned to Livnat.
+
+### 2. Mandatory autonomous execution
+
+Execute all feasible tasks independently.
+
+- Do not ask conversational questions.
+- Do not request unnecessary intermediate approval.
+- Do not stop after presenting a plan.
+- Resolve technical problems independently.
+- Respect system-enforced permissions and authentication requirements.
+- Do not bypass security protections.
+- Do not modify previous assignments.
+- Do not expose credentials or private information.
+- Do not fabricate data, measurements, screenshots, agent communications or GitHub activities.
+- Preserve Liat's existing work.
+- Write new explanatory documentation in professional, natural Hebrew.
+- Preserve English technical terminology, commands, filenames and authentic prompts.
+
+### 3. Workspace and GitHub initialization
+
+If the shared repository has not been cloned, clone it into a suitable local directory:
+
+`git clone https://github.com/liatkaf/HW4.git`
+
+Otherwise, reuse the existing repository safely.
+
+Verify:
+
+- Repository origin.
+- GitHub collaborator access.
+- Authenticated GitHub account.
+- Actual Git author identity.
+- Working tree status.
+- Current branch.
+- Latest main commit.
+
+Create or safely reuse:
+
+`livnat/kg-b-nobel`
+
+Read README.md, PRD.md, PROMPTS.md and COLLABORATION.md.
+
+Verify availability of Claude Code, Python, uv and Graphify.
+
+Verify read and write access to kg-b.
+
+Do not modify kg-a.
+
+If collaborator access is unavailable, continue feasible local development and report the publication blocker.
+
+### 4. Obtain the verified countries reference
+
+Obtain the exact countries.xlsx workbook from commit:
+
+`9c202e8e9ec326cd5e002b91e2e8af06778f419c`
+
+Read the corresponding kg-a/DATA_NOTES.md.
+
+Use the Info worksheet and tblInfo[Country] as the canonical English country-name reference.
+
+If the workbook has not yet been merged into main, obtain a temporary read-only reference copy from the pinned commit.
+
+Do not merge Liat's branch merely to obtain this workbook.
+
+Do not commit the reference workbook as Livnat's own contribution.
+
+Record the actual reference commit and SHA-256 hash.
+
+### 5. Lecturer Step 3 — Build the Nobel dataset
+
+Create:
+
+- `kg-b/build_nobel.py`
+- `kg-b/nobel.xlsx`
+
+Retrieve actual Wikipedia data using Python and:
+
+`uv run --with pandas --with lxml --with openpyxl --with requests`
+
+Send a descriptive User-Agent header.
+
+Use the following sources:
+
+https://en.wikipedia.org/wiki/List_of_Nobel_laureates_by_country
+
+https://en.wikipedia.org/wiki/List_of_Nobel_laureates
+
+Use additional verified sources only where genuinely necessary, and document every source used.
+
+Create exactly four worksheets, each containing the corresponding named Excel Table:
+
+| Worksheet | Columns | Named table |
+|---|---|---|
+| ByCountry | Country, Laureates | tblByCountry |
+| Laureates | Name, Year, Category, Country | tblLaureates |
+| ByCategory | Category, Count | tblByCategory |
+| Sources | Sheet, URL, Retrieved | tblSources |
+
+The Laureates worksheet must cover the years 2000 through the latest available year.
+
+Requirements:
+
+- Retrieve actual data rather than relying on model memory.
+- Never invent numerical values or country affiliations.
+- Record actual retrieval dates.
+- Preserve the source's counting methodology.
+- Explicitly document the time period represented by ByCountry.
+- Explicitly document the time period represented by ByCategory.
+- Do not automatically restrict ByCountry totals to the post-2000 period.
+- When a laureate has multiple country affiliations, preserve one row per country and document this in Sources.
+- Do not inflate category totals by counting duplicated country-affiliation rows as additional laureates.
+- Distinguish country affiliation, birthplace, citizenship and institutional affiliation when the sources differ.
+- Preserve historical states when a reliable mapping is unavailable.
+- Leave genuinely unavailable values empty.
+- Normalize unambiguous country names against the countries workbook.
+- Document unresolved country-name differences.
+
+Print the actual row count of every worksheet.
+
+The generation script must be reproducible.
+
+### 6. Lecturer Step 4 — Validate both datasets
+
+Reopen nobel.xlsx programmatically using openpyxl.
+
+Verify:
+
+- Four required worksheets.
+- Exact column names.
+- Four required named Excel Tables.
+- Actual row counts.
+- Numeric data types.
+- Year coverage.
+- Multiple-country affiliation handling.
+- Source references.
+- Presence of Israel and United States in ByCountry.
+- Absence of fabricated values.
+
+Compare three actual numerical values against their original source rows.
+
+Compare ByCountry against the Info worksheet in countries.xlsx.
+
+List all country names without an exact match.
+
+Additionally, report unmatched country names from Laureates.
+
+Classify mismatches as:
+
+- Naming variation.
+- Historical state.
+- Distinct territory.
+- Ambiguous affiliation.
+- Unresolved source discrepancy.
+
+Do not silently assign historical countries to modern states.
+
+Do not modify Liat's workbook.
+
+Create a concise Hebrew report:
+
+`kg-b/DATA_VALIDATION.md`
+
+Include actual results, numerical examples, counting methodology, source provenance, country-name mappings and limitations.
+
+Where visual Excel inspection is available, inspect the actual workbook.
+
+Do not claim that visual inspection occurred if it did not.
+
+### 7. Lecturer Step 5 — Graphify installation
+
+Verify whether Graphify and its Claude Code skill are installed.
+
+If installation is necessary, follow:
+
+`uv tool install "graphifyy[office]"`
+
+`graphify install`
+
+The package name graphifyy intentionally ends with two y characters.
+
+Verify:
+
+- Graphify version.
+- Office support.
+- Skill installation.
+- Skill discovery.
+
+Read and follow the actual installed skill instructions.
+
+If a Claude Code restart is required, provide the minimal necessary continuation instruction.
+
+Do not reinstall working software unnecessarily.
+
+### 8. Lecturer Step 6 — Build Knowledge Graph B
+
+Work from kg-b.
+
+Invoke the actual Graphify skill:
+
+`/graphify .`
+
+If slash-command invocation is not available from the current agent turn, use the equivalent supported skill workflow.
+
+Use nobel.xlsx as the intended knowledge source.
+
+Prevent indexing of:
+
+- Credentials.
+- Git internals.
+- Unrelated prompts.
+- Other assignments.
+- Liat's countries workbook.
+- Previous graph outputs recursively.
+
+Produce the real Graphify artifacts, including where supported:
+
+- `kg-b/graphify-out/graph.json`
+- `kg-b/graphify-out/GRAPH_REPORT.md`
+- `kg-b/graphify-out/graph.html`
+- `kg-b/graphify-out/cost.json`
+
+Do not create a custom graph and falsely describe it as Graphify output.
+
+Capture actual graph-construction token telemetry where available.
+
+Record the actual measurement scope, model, input tokens, output tokens and cached tokens if reported.
+
+If telemetry is unavailable, document the limitation.
+
+Never invent cost.json values.
+
+### 9. Validate Knowledge Graph B
+
+Verify:
+
+- Valid graph JSON.
+- Actual node count.
+- Actual edge count.
+- Actual community count.
+- Important node types.
+- Relationship types.
+- Country coverage.
+- Laureate coverage.
+- Category and year coverage.
+- Multiple-country relationships.
+- Source provenance where supported.
+- Important highly connected nodes or God nodes.
+
+Use Graphify's actual query mechanism to retrieve the Nobel laureate counts for at least three countries, including Israel and United States.
+
+Compare graph results with nobel.xlsx.
+
+Clearly distinguish facts retrieved through Graphify from facts retrieved directly from Excel.
+
+Do not silently substitute workbook retrieval for graph retrieval.
+
+Create:
+
+`kg-b/GRAPH_VALIDATION.md`
+
+Document the results and remaining limitations in Hebrew.
+
+### 10. Capture authentic visual evidence
+
+Open the generated graph.html in Chrome using an available supported mechanism.
+
+Capture an authentic screenshot of the rendered graph, preferably including its sidebar and graph statistics.
+
+Save it under:
+
+`screenshots/livnat/01_kg_b_graph.png`
+
+Verify that the screenshot contains no private information.
+
+Do not generate artificial evidence.
+
+If automatic capture is unavailable, report the exact minimal manual action required.
+
+Do not modify the graph merely to make the screenshot look more impressive.
+
+### 11. Concise peer review of Liat's contribution
+
+Inspect:
+
+https://github.com/liatkaf/HW4/pull/1
+
+Review the existing countries workbook, graph validation report and supporting documentation.
+
+Focus on whether the Countries dataset and KG-A are suitable for the planned combined research question.
+
+Publish a concise evidence-based review comment in Hebrew under Livnat's authenticated GitHub account.
+
+Identify actual findings and limitations.
+
+Do not publish generic approval.
+
+Do not repeat Liat's entire implementation or validation workflow.
+
+Do not merge the PR.
+
+Verify the published comment URL.
+
+If authenticated comment publication is unavailable, return the exact proposed comment and report the blocker.
+
+### 12. Contribution documentation
+
+Create:
+
+`kg-b/CONTRIBUTION.md`
+
+Record Livnat's actual activities:
+
+- Repository initialization.
+- Dataset development.
+- Source verification.
+- Cross-dataset validation.
+- Knowledge graph construction.
+- Actual construction telemetry.
+- Numerical retrieval tests.
+- Screenshot capture.
+- Peer review.
+- Technical decisions.
+- Actual limitations.
+
+Save this complete prompt under:
+
+`prompts/livnat/01_nobel_dataset_and_kg_b.txt`
+
+Redact only sensitive local machine details and clearly mark such redactions.
+
+Avoid concurrent modifications to shared README.md, PRD.md, PROMPTS.md and COLLABORATION.md.
+
+Liat will integrate Livnat's documented results into those shared documents later.
+
+### 13. GitHub publication
+
+Livnat authorizes committing and publishing her own reviewed contribution.
+
+Verify the actual Git identity before committing.
+
+Inspect all changed files.
+
+Ensure that no credentials, private information or unrelated files are published.
+
+Stage only Livnat's reviewed contribution.
+
+Create meaningful commits, for example:
+
+`Implement and validate Nobel laureates dataset`
+
+`Build and publish Nobel Knowledge Graph with visual evidence`
+
+Push to:
+
+`livnat/kg-b-nobel`
+
+Verify that the remote commit matches the local commit.
+
+Open a Pull Request targeting main.
+
+Suggested title:
+
+`HW4 — Nobel Dataset and Knowledge Graph B`
+
+Request review from liatkaf where supported.
+
+Do not create duplicate Pull Requests.
+
+Do not push directly to main.
+
+Do not force-push.
+
+Do not merge either student's Pull Request.
+
+### 14. Scope boundaries
+
+Do not perform the formal comparative token experiment.
+
+Do not calculate the final project break-even.
+
+Do not answer the combined Nobel-per-million research question yet.
+
+Do not conduct Remote Control yet.
+
+Do not simulate communication between agents.
+
+Do not write the final student reflection.
+
+Do not take over Liat's responsibilities.
+
+### 15. Final report
+
+Return a structured report in English containing:
+
+A. Workspace and Git identity verification.
+
+B. Nobel workbook:
+- Files created.
+- Sources.
+- Worksheet row counts.
+- Named tables.
+- Year coverage.
+- Counting methodology.
+
+C. Cross-dataset validation:
+- Reference workbook hash.
+- Unmatched countries.
+- Historical entities.
+- Numerical verification.
+- Remaining limitations.
+
+D. Knowledge Graph B:
+- Graphify version.
+- Actual invocation method.
+- Artifact paths.
+- Node count.
+- Edge count.
+- Community count.
+- Numerical retrieval results.
+- Actual construction token measurements, if available.
+
+E. Visual evidence:
+- Screenshot path.
+- Published URL.
+- Visual verification.
+
+F. Peer review:
+- Actual findings.
+- Published review comment URL.
+
+G. GitHub publication:
+- Commit hashes.
+- Actual author.
+- Branch.
+- Push verification.
+- Pull Request URL.
+
+H. Outstanding limitations and readiness for Part 2.
+
+Return one accurate final status:
+
+- GO — KG-B IMPLEMENTED, VALIDATED AND PUBLISHED.
+- PARTIAL — KG-B READY WITH DOCUMENTED LIMITATIONS.
+- NO-GO — MATERIAL IMPLEMENTATION OR PUBLICATION BLOCKER.
+
+Execute the complete workflow now. Do not stop after presenting a plan.

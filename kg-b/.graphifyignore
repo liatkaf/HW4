@@ -1,0 +1,8 @@
+# Graphify corpus for KG-B = nobel.xlsx only
+*.py
+*.md
+*.txt
+*.json
+evidence/
+graphify-out/
+__pycache__/
