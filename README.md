@@ -1,6 +1,6 @@
 # Lesson 8 — RAG, Knowledge Graphs and Remote Control
 
-**קבוצה LIATLVNT** · אוניברסיטת בר־אילן · תרגיל L07 בקורס Generative AI
+**קבוצה LIATLVNT** · אוניברסיטת בר־אילן · תרגול Lesson 8 בקורס Generative AI (מצגת המקור מסומנת L07)
 
 **משתתפות** — Liat Kafezider (`liatkaf`, Codex CLI) ו־Livnat Benson (`greenlivnat`, Claude Code).
 
@@ -75,6 +75,89 @@ Excel 16.0 פתח את שתי חוברות המקור לקריאה בלבד וש
 - [ממסר חי של 25 מועמדות](integration/LIVE_RELAY_VALIDATION.md): 24 תשובות אוכלוסייה והחרגת ישות היסטורית.
 - [אימות שמונה טבלאות ב־Excel](integration/EXCEL_FINAL_VALIDATION.md): פתיחה לקריאה בלבד ובדיקת מאפייני הטבלאות דרך COM.
 
-לשלוש בדיקות אלה קיימות ראיות ביצוע מתועדות, אך לא נמצאו צילומי מסך נפרדים במאגר. ארבע התמונות המוטמעות לעיל הן הראיות החזותיות הקיימות. צילום Chrome של סשן A לפי השאלה המדויקת בשקף 35 עדיין חסר. לא נערכו הדגמות או מדידות חדשות לצורך סגירת התיעוד.
+ב־11 בדצמבר 2026 נוספו 16 צילומי מסך אותנטיים שסיפקה Liat, בנוסף לארבע התמונות המקוריות. צילום Chrome של סשן A לפי השאלה המדויקת בשקף 35 עדיין חסר. לא נערכו ניסויים או מדידות חדשות לצורך סגירת התיעוד.
 
 [הרפלקציה המשותפת](reflection.md) · [הנחיות שחזור](integration/README.md) · [רשימת בדיקה להגשה](SUBMISSION_CHECKLIST.md).
+
+## צילומי מסך לפי נקודות הבקרה של המרצה
+
+### נקודת בקרה 1 — אימות Excel (שלב 4, שקף 26)
+
+Liat פתחה את שתי החוברות ב־Excel ותיעדה את שמונת שמות הטבלאות בלשונית עיצוב טבלה. התמונות משלימות את בדיקות COM והבדיקות המספריות הקודמות; הן אינן בדיקה חזותית של חלון Resize Table או של כל שורות הנתונים. [אימות החוברות](integration/EXCEL_FINAL_VALIDATION.md) · [התאמת ישויות](integration/COUNTRY_RECONCILIATION.md).
+
+**countries.xlsx — tblPopulation: מדינה, אוכלוסייה ותאריך ייחוס**
+
+![countries.xlsx — tblPopulation: מדינה, אוכלוסייה ותאריך ייחוס](screenshots/checkpoint_01_countries_population.png)
+
+**countries.xlsx — tblArea: מדינה ושטח בקמ״ר**
+
+![countries.xlsx — tblArea: מדינה ושטח בקמ״ר](screenshots/checkpoint_01_countries_area.png)
+
+**countries.xlsx — tblInfo: מדינה, יבשת ובירה**
+
+![countries.xlsx — tblInfo: מדינה, יבשת ובירה](screenshots/checkpoint_01_countries_info.png)
+
+**countries.xlsx — tblSources: ארבעה מקורות ותאריכי אחזור**
+
+![countries.xlsx — tblSources: ארבעה מקורות ותאריכי אחזור](screenshots/checkpoint_01_countries_sources.png)
+
+**nobel.xlsx — tblByCountry: ספירת זוכים לפי מדינה; כותרת Laureates חתוכה מעט בתצוגה**
+
+![nobel.xlsx — tblByCountry: ספירת זוכים לפי מדינה; כותרת Laureates חתוכה מעט בתצוגה](screenshots/checkpoint_01_nobel_by_country.png)
+
+**nobel.xlsx — tblLaureates: שמות הזוכים, שנים, קטגוריות ומדינות**
+
+![nobel.xlsx — tblLaureates: שמות הזוכים, שנים, קטגוריות ומדינות](screenshots/checkpoint_01_nobel_laureates.png)
+
+**nobel.xlsx — tblByCategory: שש קטגוריות וספירות המקור**
+
+![nobel.xlsx — tblByCategory: שש קטגוריות וספירות המקור](screenshots/checkpoint_01_nobel_by_category.png)
+
+**nobel.xlsx — tblSources: מקורות, גרסאות Wikipedia והערות שיטת הספירה**
+
+![nobel.xlsx — tblSources: מקורות, גרסאות Wikipedia והערות שיטת הספירה](screenshots/checkpoint_01_nobel_sources.png)
+
+### נקודת בקרה 2 — גרפי ידע (שלב 7, שקף 29)
+
+נפתחה מחדש התצוגה האינטראקטיבית של KG-A ובוצעה בחירה של Israel. התמונות המקוריות של שני הגרפים נשמרו גם בסעיפים הקודמים. אין בתצלום סטטי תיעוד של כל פעולות הגרירה.
+
+**תצוגת KG-A: 1,344 צמתים, 2,364 קשרים ו־276 קהילות**
+
+![תצוגת KG-A: 1,344 צמתים, 2,364 קשרים ו־276 קהילות](screenshots/checkpoint_02_kg_a_overview.png)
+
+**Israel נבחר בגרף: ארבעה שכנים — שטח, בירה, יבשת ואוכלוסייה; מקור countries.xlsx**
+
+![Israel נבחר בגרף: ארבעה שכנים — שטח, בירה, יבשת ואוכלוסייה; מקור countries.xlsx](screenshots/checkpoint_02_kg_a_israel.png)
+
+### נקודת בקרה 3 — מדידות ונקודת איזון (שלב 11, שקף 34)
+
+הצילומים הבאים הם צילומי מסך של דוחות התוצאות הקיימים ב־GitHub, ולא של מסופי ההרצות המקוריות. לא הורצו מדידות חדשות. [מדידה](measure.md) · [ניתוח](tokens.md) · [ראיה גולמית למדידת ההקשר](experiments/results/context-window-pair-refined.json).
+
+**צריכת תור Codex: 36,923 ישירות מול 36,847 דרך הגרפים; חיסכון 76 טוקנים**
+
+![צריכת תור Codex: 36,923 ישירות מול 36,847 דרך הגרפים; חיסכון 76 טוקנים](screenshots/checkpoint_03_historical_token_usage.png)
+
+**תוספת תפוסת הקשר: 1,115 ב־Excel מול 1,129 ב־Graphify; זוג תקין אחד**
+
+![תוספת תפוסת הקשר: 1,115 ב־Excel מול 1,129 ב־Graphify; זוג תקין אחד](screenshots/checkpoint_03_context_window.png)
+
+**השוואת כלל הזוגות התקינים ומצב שלמות התשובה**
+
+![השוואת כלל הזוגות התקינים ומצב שלמות התשובה](screenshots/checkpoint_03_token_comparison.png)
+
+**נוסחת נקודת האיזון והסבר מדוע אין עלות בנייה תואמת לחישוב מספרי**
+
+![נוסחת נקודת האיזון והסבר מדוע אין עלות בנייה תואמת לחישוב מספרי](screenshots/checkpoint_03_break_even.png)
+
+### נקודת בקרה 4 — ממסר סוכנים ודירוג (שלב 15, שקף 38)
+
+אלה צילומי דוחות קיימים, לא צילומי מסופים חיים. הממסר המקורי בוצע באמצעות סשני Codex עצמאיים, עם 24 אוכלוסיות והחרגה אחת מתוך 25 המועמדות. [דוח הממסר](integration/LIVE_RELAY_VALIDATION.md) · [ראיה גולמית](integration/evidence/final-live-codex-relay.json) · [התשובה המשולבת](kg-b/combined-answer.md).
+
+**תיעוד PING/PONG, India, רשימת 25 המועמדות ואימות הדירוג**
+
+![תיעוד PING/PONG, India, רשימת 25 המועמדות ואימות הדירוג](screenshots/checkpoint_04_live_relay_report.png)
+
+**עשר המדינות המובילות מתוך רשימת המועמדות, כולל תאריכי ייחוס ואסמכתאות לתאי Excel; Sweden ראשונה**
+
+![עשר המדינות המובילות מתוך רשימת המועמדות, כולל תאריכי ייחוס ואסמכתאות לתאי Excel; Sweden ראשונה](screenshots/checkpoint_04_top10_ranking.png)
+
