@@ -1,4 +1,4 @@
-# היסטוריית prompts
+# היסטוריית prompts — Lesson 8
 
 ## פעולות קודמות — סיכום עובדתי
 
@@ -42,3 +42,7 @@
 ## סגירת הפערים הסופית
 
 [ההנחיה המקורית, קובץ 09](prompts/liat/09_final_independent_gap_closure.txt) ו[מעקב הביצוע](integration/FINAL_GAP_CLOSURE_PROGRESS.md).
+
+## סגירת תיעוד — Lesson 8
+
+Liat אישרה את נוסח הרפלקציה ואת בקשת הסגירה בשיחת ChatGPT, ולאחר מכן ביקשה לבצע את הפעולה ישירות מכאן כדי לחסוך במכסת Codex. בוצעה בדיקה של התיעוד והראיות הקיימות בענף האינטגרציה. [תיעוד ההנחיה](prompts/liat/10_lesson8_final_documentation.txt). לא בוצעו ניסויים חדשים.

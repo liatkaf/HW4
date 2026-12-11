@@ -1,4 +1,4 @@
-# HW4 — RAG, Knowledge Graphs and Cross-Agent Collaboration
+# Lesson 8 — RAG, Knowledge Graphs and Remote Control
 
 **קבוצה LIATLVNT** · אוניברסיטת בר־אילן · תרגיל L07 בקורס Generative AI
 
@@ -16,7 +16,7 @@
 
 [רשימת הגשה](SUBMISSION_CHECKLIST.md) · [כל 18 השלבים](integration/FINAL_REQUIREMENTS_MATRIX.md) · [שלוש שאלות בטיחות](integration/SAFETY_PREPARATION.md) · [רפלקציה](reflection.md) · [סקירת איכות סופית](integration/FINAL_QUALITY_REVIEW.md) · [בדיקת פרטיות](integration/PRIVACY_REVIEW.md).
 
-בזוג המדידה המשולבת התקין נצפה חיסכון של 0.21% בצריכת תור Codex. בזוג תפוסה נפרד לשאלת המצגת, העלייה הייתה 1,115 ישירות ו־1,129 דרך הגרפים לפי מונה Codex. מדד Claude /context ועלות בנייה תואמת אינם זמינים; אין נקודת איזון מספרית מבוססת. נדרש קלט רפלקציה אישי. הדגמות התקשורת וה־Remote Control הקיימות מתועדות עם הבדלי ההיקף מול המצגת. [מדידות](measure.md) · [ניתוח](tokens.md).
+בזוג המדידה המשולבת התקין נצפה חיסכון של 0.21% בצריכת תור Codex. בזוג תפוסה נפרד לשאלת המצגת, העלייה הייתה 1,115 ישירות ו־1,129 דרך הגרפים לפי מונה Codex. מדד Claude /context ועלות בנייה תואמת אינם זמינים; אין נקודת איזון מספרית מבוססת. הרפלקציה המשותפת נוסחה ואושרה על ידי Liat; אישור נפרד של Livnat טרם אומת. הדגמות התקשורת וה־Remote Control הקיימות מתועדות עם הבדלי ההיקף מול המצגת. [מדידות](measure.md) · [ניתוח](tokens.md).
 
 ## Step 2 — מערך נתוני המדינות
 
@@ -53,6 +53,8 @@ Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפ�
 
 Livnat בנתה את הגרף מנתוני Nobel. בגרף 548 צמתים, 1,552 קשתות ו־49 קהילות. בדיקת האינטגרציה אימתה 83 ספירות ומסלולי מקור. [בדיקת KG-B](kg-b/GRAPH_VALIDATION.md) · [מתודולוגיית נתונים](kg-b/DATA_VALIDATION.md).
 
+צילום המסך מציג את KG-B כפי שתועד בתרומתה של Livnat.
+
 ![גרף הידע KG-B](screenshots/livnat/01_kg_b_graph.png)
 
 ## ראיות הדגמה מושחרות
@@ -66,3 +68,13 @@ Chrome שימש לשליחת שאלת Canada לסשן Claude Desktop. בדריש
 ## אימות לקראת הגשה
 
 Excel 16.0 פתח את שתי חוברות המקור לקריאה בלבד ושמות, טווחי וכותרות הטבלאות אומתו מתוך Excel. [אימות החוברות](integration/EXCEL_FINAL_VALIDATION.md). בדיקת Remote Control מצאה תמיכה בחיבור Windows עם לקוח ChatGPT מזווג. לא בוצעה הדגמת Codex מרחוק. [מעקב](integration/FINAL_GAP_CLOSURE_PROGRESS.md) · [רשימת הגשה](SUBMISSION_CHECKLIST.md).
+
+## ראיות נוספות והשלמת ההגשה
+
+- [מדידת תפוסת ההקשר לפני ואחרי](experiments/results/context-window-pair-refined.json): 1,115 טוקנים במסלול Excel ו־1,129 במסלול Graphify.
+- [ממסר חי של 25 מועמדות](integration/LIVE_RELAY_VALIDATION.md): 24 תשובות אוכלוסייה והחרגת ישות היסטורית.
+- [אימות שמונה טבלאות ב־Excel](integration/EXCEL_FINAL_VALIDATION.md): פתיחה לקריאה בלבד ובדיקת מאפייני הטבלאות דרך COM.
+
+לשלוש בדיקות אלה קיימות ראיות ביצוע מתועדות, אך לא נמצאו צילומי מסך נפרדים במאגר. ארבע התמונות המוטמעות לעיל הן הראיות החזותיות הקיימות. צילום Chrome של סשן A לפי השאלה המדויקת בשקף 35 עדיין חסר. לא נערכו הדגמות או מדידות חדשות לצורך סגירת התיעוד.
+
+[הרפלקציה המשותפת](reflection.md) · [הנחיות שחזור](integration/README.md) · [רשימת בדיקה להגשה](SUBMISSION_CHECKLIST.md).
