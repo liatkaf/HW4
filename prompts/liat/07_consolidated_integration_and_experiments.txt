@@ -1,0 +1,924 @@
+# HW4 — LIAT'S CONSOLIDATED COMPLETION PLAN — PART 2 OF 3
+
+## GitHub Audit, Peer Review, Real Integration, Comparative Experiments and Research Results
+
+### 1. Project context
+
+- Course: Generative AI, Bar-Ilan University
+- Lecture exercise: L07 — RAG, Knowledge Graphs and Remote Control
+- Group ID: LIATLVNT
+- Repository: https://github.com/liatkaf/HW4
+- Project lead: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Local environment: Codex CLI on Windows
+- Shell: PowerShell 5.1
+- Project root: `[REDACTED: local machine path]`
+- Liat's original branch: `liat/kg-a-countries`
+- Liat's original PR: https://github.com/liatkaf/HW4/pull/1
+- Expected Livnat branch: `livnat/kg-b-nobel`
+- Possible additional Livnat branch: `livnat/remote-control-agent-demo`
+
+Latest previously verified Liat commit:
+
+`f3a3b14bf2ba0b5eab8e2931bc39b4dde017560b`
+
+Livnat has informed Liat that she has completed her assigned work.
+
+The actual contents and publication status of Livnat's contribution have not yet been independently inspected in this conversation.
+
+GitHub must therefore be treated as the authoritative source for discovering the current project state.
+
+Do not assume that any planned Livnat activity was completed until verified.
+
+### 2. Autonomous execution and internal team management
+
+Execute the entire workflow autonomously.
+
+Organize the work into logical internal phases and use genuine available subagents where they improve execution.
+
+Suggested responsibilities:
+
+- GitHub contribution auditor.
+- Data quality and KG-B reviewer.
+- Integration engineer.
+- Experiment and measurement specialist.
+- Research analyst.
+- Independent Red Team reviewer.
+- Documentation and publication specialist.
+
+Use only agent capabilities actually available in the installed Codex environment.
+
+Do not fabricate subagent activities.
+
+Do not stop after presenting a plan.
+
+Do not ask unnecessary conversational questions.
+
+Do not ask Liat or Livnat to manually transfer files already published to GitHub.
+
+If a task is blocked, document the exact blocker and continue all other feasible activities.
+
+Respect mandatory system permissions and authentication.
+
+Do not bypass security controls.
+
+Do not reinstall working software unnecessarily.
+
+Write explanatory project documentation in professional, natural Hebrew.
+
+Preserve authentic prompts, technical terminology, commands, filenames, measurements and provenance.
+
+### 3. Discover the actual GitHub state
+
+Before modifying the project:
+
+- Verify repository origin.
+- Verify authenticated GitHub identity.
+- Verify actual Git author identity.
+- Check the local working tree.
+- Fetch all relevant remote branches and commit references.
+- Inspect current main.
+- Inspect Liat's branch and PR.
+- Discover all branches authored or published by Livnat.
+- Discover all relevant open and merged Pull Requests.
+- Inspect actual commit authors, timestamps and changed files.
+- Inspect actual review comments.
+- Identify whether either original PR has already been merged.
+
+Do not assume that the expected branch names are necessarily correct.
+
+Use GitHub's actual branch and PR state.
+
+Preserve any unrelated local changes.
+
+Do not automatically merge or overwrite branches.
+
+Create an isolated integration worktree or an appropriate integration branch if necessary.
+
+### 4. Audit Livnat's actual contribution
+
+Inspect the files published by Livnat.
+
+Look for, but do not assume the existence of:
+
+- `kg-b/nobel.xlsx`
+- `kg-b/build_nobel.py`
+- `kg-b/DATA_VALIDATION.md`
+- `kg-b/GRAPH_VALIDATION.md`
+- `kg-b/CONTRIBUTION.md`
+- `kg-b/graphify-out/graph.json`
+- `kg-b/graphify-out/GRAPH_REPORT.md`
+- `kg-b/graphify-out/graph.html`
+- `kg-b/graphify-out/cost.json`
+- `kg-b/REMOTE_CONTROL_AND_AGENTS.md`
+- `kg-b/evidence/`
+- `prompts/livnat/`
+- `screenshots/livnat/`
+
+Discover equivalent files if Livnat used different paths.
+
+Verify:
+
+- Actual files and file sizes.
+- Actual commit hashes.
+- Actual authorship.
+- Published branches.
+- Pull Request status.
+- Workbook structure.
+- Graph artifacts.
+- Construction token measurements, if available.
+- Remote Control evidence, if available.
+- Actual agent communication evidence, if available.
+- Authentic prompt history.
+- Actual personal reflection input, if available.
+- Documented limitations.
+
+Create:
+
+`integration/LIVNAT_CONTRIBUTION_AUDIT.md`
+
+Write the report in Hebrew.
+
+Separate:
+
+1. Verified completed activities.
+2. Partially completed activities.
+3. Missing deliverables.
+4. Unsupported completion claims.
+5. Technical limitations.
+6. Remaining dependencies.
+
+Do not assign Livnat additional work when the issue can legitimately be resolved by Liat.
+
+Do not impersonate Livnat or create evidence under her identity.
+
+### 5. Perform genuine peer review
+
+Review Livnat's actual contribution.
+
+Evaluate:
+
+- Nobel dataset correctness.
+- Data provenance.
+- Reproducibility.
+- Excel worksheet and table structure.
+- Nobel counting methodology.
+- Country-name consistency.
+- Knowledge graph integrity.
+- Numerical retrieval accuracy.
+- Documentation quality.
+- Visual evidence.
+- Construction telemetry.
+- Security and privacy.
+- Suitability for the final combined research question.
+
+Publish a concise, evidence-based Hebrew peer-review comment on Livnat's actual Pull Request under Liat's authenticated GitHub identity.
+
+The user authorizes publishing this review.
+
+Do not publish generic approval.
+
+Do not approve unresolved material issues merely to complete the assignment.
+
+If Livnat has already addressed a finding, record the actual correction.
+
+If authenticated review publication is unavailable, provide the exact review text and explain the blocker.
+
+Verify the review comment URL.
+
+### 6. Validate the Nobel workbook
+
+Obtain the exact published Nobel workbook and identify its source commit.
+
+Reopen it programmatically with openpyxl.
+
+Verify the expected worksheets and named tables:
+
+- ByCountry — tblByCountry.
+- Laureates — tblLaureates.
+- ByCategory — tblByCategory.
+- Sources — tblSources.
+
+Verify actual columns against the preserved lecturer requirements.
+
+Check:
+
+- Row counts.
+- Numeric data types.
+- Laureate year coverage.
+- Source URLs.
+- Retrieval dates.
+- Duplicate rows.
+- Missing values.
+- Multiple-country affiliations.
+- Country-name normalization.
+- Presence of Israel and United States.
+- Treatment of individuals and organizations.
+- Historical state handling.
+- Counting methodology.
+
+Verify actual numerical examples against the source evidence where possible.
+
+Do not silently correct or replace Livnat's original workbook.
+
+If corrections are necessary, preserve the original artifact and document Liat's integration-stage changes separately.
+
+### 7. Validate Knowledge Graph B
+
+Inspect Livnat's actual graph artifacts.
+
+Verify:
+
+- Graph JSON integrity.
+- Node count.
+- Edge count.
+- Community count.
+- Duplicate identifiers.
+- Dangling relationships.
+- Country coverage.
+- Nobel count coverage.
+- Laureate coverage.
+- Category and year coverage.
+- Provenance.
+- Actual Graphify generation evidence.
+
+Use the actual supported Graphify retrieval mechanism.
+
+Retrieve Nobel laureate counts from KG-B for several countries.
+
+Independently compare the results with the published Nobel workbook.
+
+Do not silently substitute direct Excel retrieval for graph retrieval.
+
+Verify whether KG-B supports complete country-count enumeration for the combined research question.
+
+If only partial retrieval is supported, document the limitation and implement a transparent graph-based adapter where feasible.
+
+Do not rebuild KG-B unnecessarily.
+
+Do not fabricate missing graph facts.
+
+### 8. Reconcile the two datasets
+
+Use the pinned, validated Countries dataset and the actual published Nobel dataset.
+
+Compare Nobel country entities against:
+
+- Countries Info.
+- Population coverage.
+- Canonical country names.
+- Geographic entity definitions.
+
+Classify all mismatches.
+
+Handle:
+
+- Simple naming variations.
+- Historical states.
+- Dependent territories.
+- Overlapping geographical entities.
+- Missing population.
+- Missing Nobel counts.
+- Ambiguous affiliations.
+- Different population reference dates.
+
+Create a documented mapping and eligibility policy.
+
+Every nontrivial mapping must have a factual justification.
+
+Do not silently map historical countries to current countries.
+
+Do not combine geographically overlapping records in a way that creates misleading results.
+
+Distinguish sovereign countries from territories and other entities.
+
+If multiple reasonable inclusion policies exist, report the primary policy and an appropriate sensitivity analysis.
+
+Do not selectively exclude entities merely to obtain a preferred ranking.
+
+Create:
+
+`integration/COUNTRY_RECONCILIATION.md`
+
+And a machine-readable country mapping or exclusion file.
+
+### 9. Complete the production integration
+
+Read the previously implemented Agent A and coordinator components.
+
+Relevant paths include:
+
+- `kg-a/agent-a/agent.py`
+- `kg-a/agent-a/PROTOCOL.md`
+- `integration/README.md`
+- `integration/HANDOFF.md`
+- `experiments/README.md`
+
+Reuse the existing implementation.
+
+Do not duplicate working components.
+
+Implement the production KG-B adapter using Livnat's actual graph.
+
+Connect the coordinator to Agent A through the documented JSON protocol.
+
+Ensure that:
+
+- Agent A retrieves population facts through KG-A.
+- Agent B or its coordinator obtains Nobel counts through KG-B.
+- The coordinator requests country information through the Agent A interface.
+- Responses are schema-validated.
+- Request identifiers are correlated.
+- Provenance is preserved.
+- Missing and ambiguous information is explicitly reported.
+- Batch requests are handled reliably.
+
+Investigate the previously observed live Agent A batch timeout.
+
+Implement reasonable batching, timeout handling or bounded retries where necessary.
+
+Do not conceal failures.
+
+Distinguish deterministic retrieval tools, orchestration components and genuine LLM agents.
+
+Do not describe deterministic orchestration alone as independent agent communication.
+
+### 10. Verify actual agent communication
+
+First inspect whether Livnat has already demonstrated genuine agent communication.
+
+Read the original observed evidence.
+
+If available, verify:
+
+- Actual sending agent.
+- Actual receiving agent.
+- Actual communication mechanism.
+- PING request.
+- PONG response.
+- Factual request and response.
+- Graph retrieval evidence.
+- Session identifiers in sanitized form.
+- Access boundaries.
+
+Distinguish:
+
+- Claude-to-Claude communication.
+- Codex-to-Codex communication.
+- Actual Claude-to-Codex communication.
+- One-shot independent agent invocation.
+- Deterministic local JSON transport.
+
+Do not describe one of these mechanisms as another.
+
+Use the strongest legitimate communication architecture actually supported by the available environments.
+
+Claude Code was previously absent from PATH on Liat's computer.
+
+Recheck actual availability without installing or authenticating Claude on Liat's behalf.
+
+If genuine cross-platform invocation is available, perform and document it.
+
+If not, use the lecturer's supported fallback where available and clearly document the adaptation.
+
+A valid fallback may involve genuine independent agent processes with structured request-response exchange.
+
+Do not simulate an unavailable Claude agent.
+
+Do not fabricate cross-platform communication.
+
+Do not expose the computer through public endpoints.
+
+Do not open network ports.
+
+Do not expose credentials or remote-session links.
+
+Preserve actual observed communication evidence.
+
+### 11. Answer the combined research question
+
+Execute the real combined research query using the validated project datasets:
+
+"Which countries have the highest number of Nobel laureates per million residents?"
+
+First confirm the actual Nobel counting methodology.
+
+Document:
+
+- Time period represented by Nobel counts.
+- Population reference dates.
+- Country eligibility policy.
+- Treatment of multiple affiliations.
+- Treatment of historical states.
+- Treatment of territories.
+- Excluded and unmatched entities.
+
+Calculate:
+
+Nobel laureates per million = Nobel laureate count / Population × 1,000,000
+
+Produce a reproducible ranking.
+
+Include:
+
+- Rank.
+- Canonical country name.
+- Nobel laureate count.
+- Population.
+- Population reference date.
+- Laureates per million residents.
+- Nobel source provenance.
+- Population source provenance.
+
+Report at least the top 10 eligible countries where supported by the data.
+
+Also provide the complete machine-readable ranking.
+
+Do not treat cumulative historical Nobel affiliations divided by a current population as a historical winning probability.
+
+Explain the interpretation and limitations of the ratio.
+
+Independently verify the complete ranking using deterministic calculations.
+
+Compare the graph-derived results with a direct-workbook reference calculation.
+
+Do not silently replace the graph-derived answer with the direct-workbook answer.
+
+If the graph retrieval cannot produce a complete or accurate ranking, report the discrepancy and correct the adapter where justified.
+
+Create the lecturer's expected combined answer artifact:
+
+`kg-b/combined-answer.md`
+
+Write the research answer in Hebrew, unless the actual lecturer instructions require otherwise.
+
+Save supporting calculations and provenance under:
+
+`integration/results/`
+
+### 12. Execute the formal token experiments
+
+Reuse the previously implemented measurement framework.
+
+Read the existing preliminary KG-A measurement evidence.
+
+Preserve the original results:
+
+- Direct Excel mean: 52,718.67 total tokens.
+- Graphify mean: 53,743.00 total tokens.
+- Graphify total-token increase: 1.94%.
+- Uncontrolled cached-input differences.
+- Construction-only cost unavailable.
+
+Locate the original lecture files if available.
+
+Follow the lecturer's actual required individual and combined comparisons.
+
+If the lecture files remain unavailable, use the preserved exercise instructions and clearly mark any unverified requirement.
+
+Perform the applicable formal comparisons using actual validated project data.
+
+Include individual KG-B retrieval comparison where required and feasible.
+
+For the combined comparison:
+
+Condition A:
+
+Direct retrieval from the source workbooks.
+
+Condition B:
+
+Graph-based retrieval using KG-A and KG-B.
+
+Where possible, measure the agent-mediated graph workflow separately so orchestration overhead is transparent.
+
+Use:
+
+- Identical research questions.
+- Equivalent output requirements.
+- Same model and reasoning settings within each valid comparison.
+- Independent fresh sessions.
+- Equivalent measurement boundaries.
+- Legitimate efficient retrieval methods.
+- Actual JSONL usage events.
+- Source-access restrictions.
+- Independent answer verification.
+
+Perform three valid paired repetitions where practical.
+
+If fewer repetitions can be completed, document the actual number.
+
+Do not fabricate measurements.
+
+Do not artificially inflate direct-workbook retrieval by forcing unnecessary full-file output into model context.
+
+Do not artificially reduce graph retrieval measurements by excluding relevant agent calls.
+
+Record:
+
+- Input tokens.
+- Cached input tokens.
+- Output tokens.
+- Reasoning tokens, where available.
+- Total tokens.
+- Actual model.
+- Actual execution settings.
+- Agent invocation scope.
+- Accuracy.
+- Provenance.
+- Runtime, where reliably measured.
+- Failed or blocked attempts.
+
+Include parent and subagent measurements only when compatible and without double counting.
+
+Keep Claude and Codex measurements separate unless their comparison is methodologically justified.
+
+Distinguish token consumption from context-window occupancy.
+
+Do not claim that Codex token telemetry reproduces Claude's `/context` measurement.
+
+If required Claude-specific measurements are present in Livnat's contribution, preserve and analyze them separately.
+
+### 13. Analyze the experimental results
+
+Calculate for each valid comparable experiment:
+
+- Mean input tokens.
+- Mean output tokens.
+- Mean total tokens.
+- Mean cached input.
+- Mean total excluding cached input.
+- Standard deviation.
+- Observed ranges.
+- Absolute token difference.
+- Percentage token difference.
+- Answer accuracy.
+- Provenance completeness.
+
+Use:
+
+Saving = T_direct - T_graph
+
+Percentage saving = 100 × Saving / T_direct
+
+Report negative savings honestly.
+
+Do not assume Graphify is necessarily superior.
+
+Do not attribute differences in provider-side caching causally to Graphify without controlled evidence.
+
+Do not treat cached tokens as free.
+
+Do not claim monetary savings without compatible billing evidence.
+
+Explain when knowledge graphs may improve semantic retrieval, provenance or inter-agent cooperation even if the measured total token count does not decrease.
+
+### 14. Resolve construction-cost and break-even requirements
+
+Inspect the actual construction telemetry from both contributors.
+
+Previously recovered KG-A telemetry included additional work and did not isolate construction-only consumption.
+
+Do not use 4,172,957 tokens as an exact construction-only cost.
+
+Determine whether compatible construction measurements are now available.
+
+If necessary for lecturer compliance, and only if practical, perform an explicitly controlled supplementary graph-construction measurement in an isolated temporary workspace.
+
+Do not overwrite either original graph.
+
+Do not present supplementary construction results as historical measurements of the original construction.
+
+Record the exact model, input files, construction scope and measurement limitations.
+
+Do not incur unnecessary repeated construction runs.
+
+Do not fabricate native Graphify cost.json artifacts.
+
+Calculate break-even using:
+
+N = ceil(C / (T_direct - T_graph))
+
+A finite positive break-even requires:
+
+- Positive per-query token saving.
+- Reliable construction cost.
+- Compatible accounting boundaries.
+
+If savings are nonpositive, report that no finite positive break-even exists under the measured setup.
+
+If construction cost is unavailable or incompatible, report that numerical break-even cannot be established.
+
+Where the two graph construction costs use incompatible model tokenizers, do not silently add them into a misleading combined token total.
+
+### 15. Create the lecturer's measurement artifacts
+
+Create or update the expected root-level deliverables:
+
+- `measure.md`
+- `tokens.md`
+
+Use actual lecturer requirements where available.
+
+Include:
+
+- Original question sets.
+- Experimental conditions.
+- Actual measurements.
+- Measurement methods.
+- Results.
+- Comparisons.
+- Construction-cost evidence.
+- Break-even analysis.
+- Accuracy checks.
+- Limitations.
+
+Preserve all preliminary and final experimental evidence separately.
+
+Store sanitized machine-readable evidence under:
+
+`experiments/results/`
+
+Do not overwrite or reinterpret previous observations.
+
+### 16. Integrate Livnat's Remote Control evidence
+
+If Livnat has already published Remote Control evidence:
+
+- Verify the actual evidence.
+- Inspect the published screenshot.
+- Verify its correspondence to the documented demonstration.
+- Confirm the actual question and response.
+- Identify the actual Claude session mechanism.
+- Check that private session links and credentials are not exposed.
+
+Reference the existing evidence in the shared project documentation.
+
+Do not repeat a successful demonstration unnecessarily.
+
+If evidence is missing or incomplete, document the precise remaining requirement.
+
+Do not fabricate Remote Control evidence.
+
+Do not claim that a local CLI invocation is a remote browser session.
+
+### 17. Update safety findings
+
+Review the previously prepared safety document.
+
+Integrate actual findings from:
+
+- Agent A.
+- Agent B.
+- Inter-agent communication.
+- Remote Control, if available.
+- Source retrieval.
+- Schema validation.
+- File-access boundaries.
+- Timeout handling.
+- Prompt-injection resistance.
+
+Distinguish implemented controls, tested controls, prompt-based restrictions and technically enforced restrictions.
+
+If the original lecture contains specific safety questions, map the actual findings to those questions.
+
+Do not invent missing lecturer questions.
+
+Do not claim that the safety section is fully compliant without verifying the original requirements.
+
+Reserve final student reflections for the final consolidation phase.
+
+### 18. Manage integration and GitHub safely
+
+Determine the correct integration strategy from the actual repository state.
+
+Preserve both contributors' original branches and commit histories.
+
+Review before merging.
+
+If Livnat's contribution has already been merged into main, integrate the current main safely.
+
+If both contributions remain on separate branches, create a dedicated integration branch or worktree incorporating the reviewed commits without destroying their provenance.
+
+Suggested branch:
+
+`liat/final-integration`
+
+Use an integration strategy that preserves original authorship.
+
+Resolve conflicts carefully.
+
+Do not recreate Livnat's contributions under Liat's identity.
+
+Do not squash away meaningful collaboration evidence unnecessarily.
+
+Do not force-push.
+
+Do not overwrite Livnat's branch.
+
+Do not finalize or merge all project contributions into main during this phase unless an already-approved workflow explicitly requires it.
+
+Keep final publication and main-branch consolidation reviewable.
+
+### 19. Documentation and authentic prompt history
+
+Create or update:
+
+- `integration/LIVNAT_CONTRIBUTION_AUDIT.md`
+- `integration/COUNTRY_RECONCILIATION.md`
+- `integration/README.md`
+- `integration/HANDOFF.md`
+- `integration/REQUIREMENTS_STATUS.md`
+- `integration/SAFETY_PREPARATION.md`
+- `integration/results/`
+- `experiments/README.md`
+- `experiments/results/`
+- `measure.md`
+- `tokens.md`
+- `kg-b/combined-answer.md`
+
+Update the shared Hebrew:
+
+- README.md
+- PRD.md
+- PROMPTS.md
+- COLLABORATION.md
+
+Reference Livnat's authentic published prompts and screenshots.
+
+Do not reconstruct unavailable prompts and falsely label them original.
+
+Preserve this exact prompt under:
+
+`prompts/liat/07_consolidated_integration_and_experiments.txt`
+
+Mark any necessary local-path redactions.
+
+Record actual authorship accurately.
+
+Do not write personal reflections or learning experiences on behalf of either student.
+
+### 20. Independent Red Team review
+
+Perform an independent review using an actual available subagent where supported.
+
+Check:
+
+- Data validity.
+- Country reconciliation.
+- Nobel counting methodology.
+- Completeness of the ranking.
+- Numerical correctness.
+- Graph provenance.
+- Actual communication evidence.
+- Experimental fairness.
+- Token accounting.
+- Break-even logic.
+- Security limitations.
+- GitHub collaboration evidence.
+- Lecturer requirement coverage.
+- Reproducibility.
+- Misleading claims.
+
+Independently reproduce important calculations.
+
+Correct feasible issues.
+
+Document actual findings, corrections and unresolved limitations.
+
+Do not hide negative research results.
+
+### 21. Publication
+
+The user authorizes publication of Liat's reviewed integration, research and measurement contribution.
+
+Verify the actual Git identity.
+
+Inspect the complete diff.
+
+Check for credentials, private information, unrelated files and excessive generated artifacts.
+
+Preserve both students' original datasets, graphs and authentic evidence.
+
+Create meaningful commits reflecting actual work.
+
+Suggested commit messages:
+
+`Audit Nobel dataset and complete cross-dataset reconciliation`
+
+`Integrate country and Nobel knowledge graph retrieval`
+
+`Execute comparative experiments and publish research results`
+
+`Document independent review and integration findings`
+
+Push the correct integration branch.
+
+Update an existing suitable Pull Request or create an integration Pull Request where necessary.
+
+Avoid duplicate Pull Requests.
+
+Verify all remote commit hashes and publication status.
+
+Do not claim publication succeeded until verified.
+
+Do not merge the final integration PR prematurely.
+
+### 22. Prepare Consolidated Part 3
+
+Create a precise final handoff.
+
+Identify only the remaining activities required before submission.
+
+Include:
+
+- Exact lecturer requirements still unverified.
+- Missing Remote Control evidence, if any.
+- Missing communication evidence, if any.
+- Missing construction-cost measurements, if any.
+- Personal reflection inputs required from each student.
+- Final safety questions.
+- Documentation gaps.
+- Final quality assurance.
+- Pending GitHub reviews and merges.
+- Required submission artifacts.
+
+Minimize additional work assigned to Livnat.
+
+Do not require her to repeat successfully completed activities.
+
+If all her assigned work is already complete, explicitly state that no additional technical work is required from her.
+
+### 23. Scope boundaries
+
+Do not:
+
+- Invent missing data.
+- Fabricate agent communication.
+- Fabricate Remote Control evidence.
+- Fabricate token measurements.
+- Hide failed experiments.
+- Impersonate Livnat.
+- Rewrite collaboration history.
+- Modify original evidence without documenting the change.
+- Claim exact lecturer compliance without access to the requirements.
+- Submit the assignment.
+- Declare all activities complete while material requirements remain unresolved.
+
+### 24. Final structured report
+
+Return a structured report in English containing:
+
+A. Actual GitHub state and discovered Livnat contributions.
+
+B. Livnat's verified completed work and remaining limitations.
+
+C. Peer-review findings and actual review URL.
+
+D. Nobel workbook and KG-B validation.
+
+E. Country reconciliation and eligibility policy.
+
+F. Production integration architecture.
+
+G. Actual agent communication evidence and mechanism.
+
+H. Combined research answer and top 10 ranking.
+
+I. Independent numerical verification.
+
+J. Formal token experiment measurements.
+
+K. Construction-cost and break-even findings.
+
+L. Remote Control evidence status.
+
+M. Safety findings.
+
+N. Independent Red Team review.
+
+O. Documentation and artifacts created.
+
+P. Actual commits, authorship, branch and PR URLs.
+
+Q. Exact remaining work for Consolidated Part 3.
+
+R. Whether Livnat needs any further technical activity.
+
+Return one accurate final decision:
+
+- GO — INTEGRATION AND FORMAL EXPERIMENTS COMPLETED AND PUBLISHED; READY FOR FINAL CONSOLIDATION.
+
+- PARTIAL — INTEGRATION SUBSTANTIALLY COMPLETE WITH DOCUMENTED REMAINING REQUIREMENTS.
+
+- NO-GO — MATERIAL DATA, COMMUNICATION OR EXPERIMENTAL BLOCKER REMAINS.
+
+Execute the entire workflow now.
+
+Begin by inspecting the actual GitHub state.
+
+Adapt the subsequent activities to Livnat's verified contributions.
+
+Do not stop after presenting a plan.
+
+Complete all feasible work before returning the final report.

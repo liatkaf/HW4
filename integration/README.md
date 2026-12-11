@@ -42,3 +42,7 @@ py -3.11 -B -m unittest discover -s integration -v
 ## בדיקות
 
 כל 22 בדיקות התשתית עברו. בדיקות החישוב משתמשות בנתונים שמסומנים במפורש `SYNTHETIC`. בנפרד, `OneShot` הפעיל את ממשק Agent A הדטרמיניסטי בפועל. נבדקו PING/PONG ואצווה אמיתית מהגרף עבור India ו־Canada דרך אותו מאמת פרוטוקול של התזמור. בדיקת התהליך המקומי אינה LLM invocation ואינה תקשורת עם Livnat. [פלט הבדיקות](evidence/synthetic-tests.txt) · [בדיקת KG-B חסר](evidence/kg-b-unavailable.json) · [הפעלת Agent A מקומית](evidence/local-agent-a-transport.json).
+
+## שילוב התוצרים שפורסמו
+
+דוח הביקורת מזהה את גרסאות המקור ואת מגבלות הנתונים. מדיניות ההתאמה ושקיפות הדירוג מתוארות בקובצי התוצאות. הפרוטוקול הקיים בודק קורלציה וזהות ושומר אסמכתאות. ראיות Livnat מתעדות את החלופה המקומית `claude -p` בין שני תהליכים עצמאיים של Claude. תאימות בזמן ריצה בין Claude ל־Codex נשארת פתוחה. [ביקורת](LIVNAT_CONTRIBUTION_AUDIT.md) · [התאמה](COUNTRY_RECONCILIATION.md) · [תוצאה](../kg-b/combined-answer.md).

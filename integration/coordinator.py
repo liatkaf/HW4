@@ -155,12 +155,12 @@ def select_candidates(records: list[dict], policy: RankingPolicy, excluded: list
 
 def populate(
     candidates: list[tuple[dict, str]], population_request: Callable[[dict], dict],
-    country_validator: Callable[[dict, dict], dict],
+    country_validator: Callable[[dict, dict], dict], batch_size: int,
 ) -> dict[str, dict]:
     requested = list(dict.fromkeys(key for _, key in candidates))
     resolved = {}
-    for index in range(0, len(requested), BATCH_SIZE):
-        batch = requested[index:index + BATCH_SIZE]
+    for index in range(0, len(requested), batch_size):
+        batch = requested[index:index + batch_size]
         request = {
             "protocol_version": VERSION, "request_id": uuid4().hex, "operation": "lookup",
             "countries": batch, "fields": ["population"],
@@ -220,12 +220,13 @@ def coordinate(
     country_validator: Callable[[dict, dict], dict], policy: RankingPolicy = RankingPolicy(),
     *, synthetic: bool = False, log: list[dict] | None = None,
     country_name_validator: Callable[[str], bool] = text_value,
+    batch_size: int = BATCH_SIZE,
 ) -> dict:
     exchanges = log if log is not None else []
     request_id = uuid4().hex
     base = {"protocol_version": VERSION, "request_id": request_id, "synthetic": synthetic,
             "ranking": [], "excluded": [], "unmatched": [], "warnings": []}
-    if not text_value(question, 1000):
+    if not text_value(question, 1000) or type(batch_size) is not int or not 1 <= batch_size <= BATCH_SIZE:
         return {**base, "status": "invalid_request"}
     try:
         counts = adapter.counts(question, request_id, exchanges)
@@ -247,7 +248,7 @@ def coordinate(
                 base["unmatched"].append({"entity": record["entity"], "reason": "invalid_country_lookup_name"})
             else:
                 candidates.append((record, requested))
-        resolved = populate(candidates, population_request, country_validator)
+        resolved = populate(candidates, population_request, country_validator, batch_size)
     except (TransportError, OSError, ValueError):
         return {**base, "status": "error", "error": "invalid_or_failed_agent_a_response"}
 
@@ -309,6 +310,7 @@ def main() -> int:
     parser.add_argument("--kg-b-command", help="Trusted command argv as a JSON array")
     parser.add_argument("--agent-a-command", help="Optional trusted command argv as a JSON array")
     parser.add_argument("--timeout", type=float, default=180)
+    parser.add_argument("--batch-size", type=int, default=8)
     args = parser.parse_args()
     project = Path(__file__).resolve().parent.parent
 
@@ -330,6 +332,7 @@ def main() -> int:
             args.question, adapter, lambda request: country.request(request, audit),
             lambda reply, request: load_country_validator(project)(reply, request), policy, log=audit,
             country_name_validator=lambda name: load_country_protocol(project).is_country_name(name),
+            batch_size=args.batch_size,
         )
     except (OSError, ValueError):
         output = {"status": "invalid_configuration"}

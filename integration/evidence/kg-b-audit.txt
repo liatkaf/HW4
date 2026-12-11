@@ -1,0 +1,26 @@
+Liat-side review of pinned KG-B contribution
+Reviewed head c8f9829919e29195bc223b115f9d80aac8458988
+WORKBOOK SHA256 0b8c8df93aceb652a861e9495df065d0fe0458bb159c0dbd8bb05dbe4584be72
+GRAPH SHA256 3f0b8cc77449741ef64d30a7ed5ef16041d41e465f7924f483a4ff60c7eadc7b
+ByCountry tblByCountry A1:B84 83
+Laureates tblLaureates A1:D378 377
+ByCategory tblByCategory A1:B7 6
+Sources tblSources A1:C9 8
+LAUREATE AWARDS 330 MULTI COUNTRY 44 BLANK 10
+BYCATEGORY [('Physics', 231), ('Chemistry', 202), ('Physiology or Medicine', 235), ('Literature', 123), ('Peace', 144), ('Economic Sciences', 101)] SUM 1036
+NO POPULATION ['Russia/USSR', 'Tibet', 'Yugoslavia'] NO INFO AWARDS ['China, Republic of', 'Russia/USSR']
+GRAPH 548 1552 49 CONNECTED
+COUNT MISMATCH []
+CATEGORY MISMATCH []
+GRAPH COUNTRY AND CATEGORY EXACT KEYS+VALUES 83 6
+SAMPLE {'India': 13, 'Israel': 14, 'United States': 426, 'Canada': 30, 'Taiwan': None, 'Yugoslavia': 1, 'Russia/USSR': 30}
+AWARD GRAPH MULTISET & SOURCES VERIFIED 377 8
+LIVE KG-B: NODE India: 13 Nobel laureates (ByCountry, 1901 to source update) [src=graphify-out/converted/nobel_622da880.md loc=ByCountry row 19 community=Peace laureates and small countries]
+
+Selected validate_nobel.py rerun output
+PASS ByCountry equals pinned source table (all rows)
+     source row 'Israel': '14' -> workbook 14
+     source row 'United States': '426 (429)' -> workbook 426
+     source row 'Germany': '116' -> workbook 116
+PASS countries.xlsx unchanged, SHA-256 617ce14ab2a6714a7b947a50df25ec2da2125070547306b86b21cefbb6f57f15
+RESULT: ALL CHECKS PASSED

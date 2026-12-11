@@ -30,3 +30,7 @@
 ## חלק 1 — Agent A, אינטגרציה וניסוי השוואתי
 
 [ה־prompt המקורי של חלק 1](prompts/liat/06_consolidated_agents_and_integration_readiness.txt) נשמר מתוך הרשומה המקורית עם השחרה מסומנת של נתיב המחשב. [עותק פומבי של בקשת האתחול](prompts/01_repository_initialization_public.txt) הופק מהעותק המקומי המקורי עם אותה השחרה מסומנת. תיעוד ההרצות נמצא ב־[דוח בדיקות Agent A](kg-a/agent-a/TEST_REPORT.md). [תשתית האינטגרציה](integration/README.md) ו־[תשתית הניסוי](experiments/README.md) מתארות את תנאי ההמשך.
+
+## חלק 2 — ביקורת ושילוב
+
+[ה־prompt המקורי של חלק 2](prompts/liat/07_consolidated_integration_and_experiments.txt) נשמר עם השחרה מסומנת אחת של נתיב המחשב. Livnat פרסמה את [בקשת יצירת מערך Nobel ו־KG-B](prompts/livnat/01_nobel_dataset_and_kg_b.txt) ואת [בקשת Remote Control וה־agents](prompts/livnat/02_remote_control_and_agents.txt) בתרומה המקורית. תוצאות ההרצות וההסתייגויות נשמרו לצד המדידות והאימות, ללא שחזור prompts חסרים. [ממצאי האימות](integration/LIVNAT_CONTRIBUTION_AUDIT.md).

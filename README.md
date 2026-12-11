@@ -56,3 +56,9 @@ Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפ�
 [Country Expert Agent A](kg-a/agent-a/README.md) משתמש ב־KG-A דרך Graphify. בקשות ותשובות מתועדות ב־[פרוטוקול JSON גרסה 1.0](kg-a/agent-a/PROTOCOL.md). [תשתית האינטגרציה](integration/README.md) מכינה את החיבור בין ספירות Nobel לאוכלוסייה, ואת [הניסוי ההשוואתי](experiments/README.md) ניתן להריץ לאחר אימות KG-B. הדירוג, ההשוואה המשולבת והדגמת התקשורת בין שתי הסביבות ממתינים לנתוני השותפה ולבדיקה משותפת.
 
 בסביבת הבדיקה הנוכחית אומתו Codex CLI 0.175.0 ו־Graphify 0.9.129 תחת PowerShell 5.1. ‏Claude Code לא הופיע ב־PATH בסביבה זו. [בדיקות Agent A](kg-a/agent-a/TEST_REPORT.md) · [הכנת אבטחה](integration/SAFETY_PREPARATION.md) · [סקירת איכות עצמאית](integration/QUALITY_REVIEW.md).
+
+## חלק 2 — שילוב KG-A ו־KG-B
+
+העבודה המשולבת נעשתה בענף `liat/final-integration`, על בסיס התרומה ש־Livnat פרסמה ב־PR #2, עם שימור היסטוריית שתי המשתתפות. דירוג המחקר מדווח על ספירת Nobel מצטברת מול אוכלוסייה בתאריך הייחוס של כל מדינה. הדירוג, ההחרגות ובדיקת השחזור מתועדים בתוצר המשולב. [תשובת המחקר](kg-b/combined-answer.md) · [התאמת ישויות](integration/COUNTRY_RECONCILIATION.md).
+
+בקשת India ו־PING/PONG נצפו בין שני תהליכי Claude. הדגמת Remote Control שנבדקה הייתה שאילתת השטח של Canada. אלה שתי פעולות נפרדות. הראיות וההסתייגויות מתוארות בדוח התרומה. [ביקורת התרומה](integration/LIVNAT_CONTRIBUTION_AUDIT.md) · [מדידות](measure.md) · [ניתוח tokens](tokens.md).
