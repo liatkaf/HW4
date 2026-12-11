@@ -1,0 +1,163 @@
+{
+  "baseline": "0a72673c914ba1405dff84317ee9fef7aee78432",
+  "reader": "openpyxl + zipfile",
+  "workbooks": {
+    "kg-a/countries.xlsx": {
+      "sha256": "617ce14ab2a6714a7b947a50df25ec2da2125070547306b86b21cefbb6f57f15",
+      "byte_match_baseline": true,
+      "zip_crc_integrity": true,
+      "tables": {
+        "Population": {
+          "name": "tblPopulation",
+          "range": "A1:C240",
+          "headers": [
+            "Country",
+            "Population",
+            "Date"
+          ],
+          "rows": 239,
+          "numeric_columns": {
+            "Population": {
+              "int": 239
+            }
+          }
+        },
+        "Area": {
+          "name": "tblArea",
+          "range": "A1:B276",
+          "headers": [
+            "Country",
+            "Area_km2"
+          ],
+          "rows": 275,
+          "numeric_columns": {
+            "Area_km2": {
+              "int": 273,
+              "float": 2
+            }
+          }
+        },
+        "Info": {
+          "name": "tblInfo",
+          "range": "A1:C297",
+          "headers": [
+            "Country",
+            "Continent",
+            "Capital"
+          ],
+          "rows": 296
+        },
+        "Sources": {
+          "name": "tblSources",
+          "range": "A1:C5",
+          "headers": [
+            "Sheet",
+            "URL",
+            "Retrieved"
+          ],
+          "rows": 4
+        }
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+        "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "https://en.wikipedia.org/wiki/List_of_national_capitals",
+        "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_by_continent"
+      ],
+      "source_date": "2026-12-09",
+      "examples": {
+        "India": {
+          "population": [
+            1429404000,
+            "1 Jul 2026"
+          ]
+        },
+        "Canada": {
+          "area_km2": 9984670
+        },
+        "Vatican City": {
+          "area_km2": 0.44
+        }
+      }
+    },
+    "kg-b/nobel.xlsx": {
+      "sha256": "0b8c8df93aceb652a861e9495df065d0fe0458bb159c0dbd8bb05dbe4584be72",
+      "byte_match_baseline": true,
+      "zip_crc_integrity": true,
+      "tables": {
+        "ByCountry": {
+          "name": "tblByCountry",
+          "range": "A1:B84",
+          "headers": [
+            "Country",
+            "Laureates"
+          ],
+          "rows": 83,
+          "numeric_columns": {
+            "Laureates": {
+              "int": 82,
+              "blank": 1
+            }
+          }
+        },
+        "Laureates": {
+          "name": "tblLaureates",
+          "range": "A1:D378",
+          "headers": [
+            "Name",
+            "Year",
+            "Category",
+            "Country"
+          ],
+          "rows": 377,
+          "numeric_columns": {
+            "Year": {
+              "int": 377
+            }
+          }
+        },
+        "ByCategory": {
+          "name": "tblByCategory",
+          "range": "A1:B7",
+          "headers": [
+            "Category",
+            "Count"
+          ],
+          "rows": 6,
+          "numeric_columns": {
+            "Count": {
+              "int": 6
+            }
+          }
+        },
+        "Sources": {
+          "name": "tblSources",
+          "range": "A1:C9",
+          "headers": [
+            "Sheet",
+            "URL",
+            "Retrieved"
+          ],
+          "rows": 8
+        }
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates&oldid=1388750816",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary"
+      ],
+      "source_date": "2026-12-09",
+      "examples": {
+        "Israel": {
+          "laureates": 14
+        },
+        "United States": {
+          "laureates": 426
+        },
+        "Germany": {
+          "laureates": 116
+        }
+      }
+    }
+  }
+}

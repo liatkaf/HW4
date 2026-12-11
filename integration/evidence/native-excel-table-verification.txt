@@ -1,0 +1,11 @@
+Microsoft Excel 16.0 COM read-only verification. The transcript contains relative paths only.
+Opened in Excel 16.0 (ReadOnly=True)
+kg-a/countries.xlsx Population tblPopulation $A$1:$C$240 239 Country, Population, Date
+kg-a/countries.xlsx Area tblArea $A$1:$B$276 275 Country, Area_km2
+kg-a/countries.xlsx Info tblInfo $A$1:$C$297 296 Country, Continent, Capital
+kg-a/countries.xlsx Sources tblSources $A$1:$C$5 4 Sheet, URL, Retrieved
+Opened in Excel 16.0 (ReadOnly=True)
+kg-b/nobel.xlsx ByCountry tblByCountry $A$1:$B$84 83 Country, Laureates
+kg-b/nobel.xlsx Laureates tblLaureates $A$1:$D$378 377 Name, Year, Category, Country
+kg-b/nobel.xlsx ByCategory tblByCategory $A$1:$B$7 6 Category, Count
+kg-b/nobel.xlsx Sources tblSources $A$1:$C$9 8 Sheet, URL, Retrieved

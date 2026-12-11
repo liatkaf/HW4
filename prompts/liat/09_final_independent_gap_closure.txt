@@ -1,0 +1,431 @@
+# HW4 — Final Independent Completion and Lecturer Gap Closure
+
+## 1. Context
+
+- Repository: https://github.com/liatkaf/HW4
+- Group ID: LIATLVNT
+- Contributor: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Environment: Codex CLI on Windows
+- Integration branch: `liat/final-integration`
+- Latest verified commit: `0a72673c914ba1405dff84317ee9fef7aee78432`
+- Integration PR: https://github.com/liatkaf/HW4/pull/3
+
+Consolidated Parts 1, 2 and 3 have been executed.
+
+Livnat has completed her assigned technical contribution. Her original five commits, datasets, knowledge graph, prompts, screenshots and genuine demonstrations must be preserved.
+
+Liat has decided to personally complete all remaining feasible technical requirements using Codex.
+
+Do not assign additional technical tasks to Livnat.
+
+## 2. Execution principles
+
+Execute all feasible tasks autonomously.
+
+Use actual available subagents where useful.
+
+Do not stop after presenting a plan.
+
+Do not repeat successful experiments unnecessarily.
+
+Prioritize mandatory lecturer requirements over optional project enhancements.
+
+Use tokens efficiently.
+
+Respect system-enforced permissions.
+
+Do not install or authenticate Claude Code on behalf of either student.
+
+Do not fabricate evidence, measurements, personal reflections or lecturer approval.
+
+If a literal Claude-specific requirement cannot be reproduced using Codex, document the precise limitation and implement the closest genuine alternative where feasible.
+
+Do not describe an alternative as equivalent without supporting evidence.
+
+Write explanatory documentation in Hebrew.
+
+## 3. Recover the project state
+
+Locate the actual integration worktree.
+
+Read:
+
+- `integration/PART3_PROGRESS.md`
+- `integration/FINAL_REQUIREMENTS_MATRIX.md`
+- `integration/FINAL_QUALITY_REVIEW.md`
+- `integration/PRIVACY_REVIEW.md`
+- `integration/SAFETY_PREPARATION.md`
+- `SUBMISSION_CHECKLIST.md`
+- `measure.md`
+- `tokens.md`
+- `reflection.md`
+- `kg-b/combined-answer.md`
+
+Inspect the actual original L07 lecture slides previously located.
+
+Verify the current GitHub branch, PR status, working tree, Codex version, model and available capabilities.
+
+Create a persistent checkpoint:
+
+`integration/FINAL_GAP_CLOSURE_PROGRESS.md`
+
+Update it after every major milestone.
+
+## 4. Close the context measurement gap
+
+Inspect the current Codex CLI's actual supported context measurement capabilities.
+
+Investigate:
+
+- `/status`
+- Context-window occupancy information.
+- Session telemetry.
+- Context-window size.
+- Actual context usage counters.
+- Before-and-after context measurements.
+- Supported non-interactive telemetry.
+
+Verify the lecturer's exact measurement requirements and question wording from the original slides.
+
+Where technically supported, perform the required direct-workbook and graph-based comparisons using genuine before-and-after context occupancy measurements.
+
+Use:
+
+- Identical questions.
+- Equivalent model settings.
+- Fresh independent sessions.
+- Comparable source-access boundaries.
+- Actual observed context counters.
+- Verified answers.
+
+Distinguish context occupancy from cumulative input and output token consumption.
+
+Do not infer context occupancy from cumulative token consumption.
+
+If Codex does not expose a reliable equivalent measurement, preserve the existing experiments and explain the limitation precisely.
+
+Do not repeat expensive measurements that cannot close the actual requirement.
+
+Save sanitized measurement evidence.
+
+## 5. Complete the full live agent relay
+
+Reuse the existing Agent A, KG-A, KG-B, coordinator and JSON protocol.
+
+Implement or configure a genuine independent Codex Agent B acting as the Nobel expert and coordinator.
+
+Agent A must obtain country information through KG-A.
+
+Agent B must obtain Nobel information through KG-B.
+
+Agent B must not directly retrieve population facts from the countries workbook or KG-A.
+
+Demonstrate actual communication between independent agent sessions or independent agent processes.
+
+Use a supported native mechanism if available.
+
+Otherwise, implement the lecturer's one-shot fallback concept using actual independent `codex exec` invocations and the existing structured request-response protocol.
+
+Clearly document the adaptation from `claude -p` to Codex.
+
+Perform:
+
+1. A genuine PING/PONG exchange.
+2. A genuine factual country-information request.
+3. The lecturer's full top-25-by-count candidate relay.
+4. Population retrieval from Agent A.
+5. Validated response delivery to Agent B.
+6. Calculation of Nobel laureates per million.
+7. Comparison with the existing validated shortlist.
+
+The live relay must cover all 25 candidates, including explicit reporting of any ineligible or unmatched entity.
+
+Use bounded batches where appropriate to avoid the previously observed timeout.
+
+Distinguish:
+
+- Actual independent LLM agent invocations.
+- Deterministic Graphify retrieval.
+- JSON transport.
+- Orchestration logic.
+
+Do not present deterministic lookup alone as live independent agent communication.
+
+Preserve genuine requests, responses, commands, invocation outcomes and available telemetry.
+
+Capture authentic visual evidence where supported.
+
+Do not claim Claude-to-Codex communication.
+
+## 6. Investigate and demonstrate Remote Control
+
+Read the lecturer's exact Remote Control instructions.
+
+Investigate actual supported Codex capabilities using official documentation and installed CLI help.
+
+Determine whether the current environment supports an authentic remote interface that can:
+
+- Connect to the intended local Codex session.
+- Submit a question from a separate supported interface.
+- Execute retrieval in the local project environment.
+- Return the actual result.
+- Demonstrate that the same intended local session processed the request.
+
+If a supported mechanism is available, demonstrate the lecturer's exact question using KG-A.
+
+Capture genuine visual evidence.
+
+Do not confuse:
+
+- A local terminal command.
+- A new cloud session.
+- A browser displaying generated HTML.
+- An existing remote app-server connection.
+- An actual remotely controlled local agent session.
+
+Do not expose public network endpoints.
+
+Do not open network ports.
+
+Do not expose credentials or private session links.
+
+If an authentic Codex Remote Control equivalent is unavailable, retain Livnat's genuine Chrome-to-Claude Desktop demonstration and document the remaining difference from the lecturer's literal requirement.
+
+Do not fabricate a successful demonstration.
+
+## 7. Resolve construction cost measurements
+
+Inspect both original graph construction telemetry records.
+
+Do not treat the recovered 4,172,957 KG-A tokens as an exact construction-only cost.
+
+Do not treat KG-B's 227,146 extraction-subagent tokens as complete construction usage.
+
+If an additional construction measurement is necessary and technically feasible:
+
+- Create an isolated temporary workspace.
+- Preserve both original graph artifacts.
+- Use the pinned original input workbook.
+- Use actual Graphify.
+- Define the exact construction measurement boundary before execution.
+- Record the model and configuration.
+- Capture actual input, cached input and output tokens.
+- Account for genuine subagent usage without double counting.
+- Exclude unrelated publication and documentation work.
+- Perform only the minimum necessary measured reconstruction.
+
+Before starting any expensive reconstruction, determine whether it can actually produce the missing reliable construction measurement.
+
+Do not repeatedly rebuild graphs if telemetry cannot be measured.
+
+Distinguish newly measured construction costs from original historical costs.
+
+Do not fabricate native Graphify cost.json files.
+
+If a native cost.json is unavailable, publish clearly labeled measured-cost evidence only where supported by genuine telemetry.
+
+Recalculate break-even only for compatible construction and retrieval measurement boundaries.
+
+Report unavailable or nonpositive break-even outcomes honestly.
+
+## 8. Complete Excel validation
+
+Verify both original workbooks programmatically.
+
+Check:
+
+- Exact worksheet names.
+- Named Excel Tables.
+- Column names.
+- Table ranges.
+- Numeric types.
+- Row counts.
+- Source records.
+- Required country entries.
+- Workbook integrity.
+
+If Microsoft Excel automation is available and authorized, open both workbooks in Excel and inspect the actual Table Design properties.
+
+Capture genuine evidence where supported.
+
+Do not claim visual Excel inspection if only openpyxl validation was performed.
+
+If interactive Excel inspection is required, provide Liat with the exact minimal manual steps.
+
+Do not modify either original workbook.
+
+## 9. Reflection
+
+Read the lecturer's exact reflection requirements.
+
+Preserve the existing factual account of both students' contributions.
+
+Prepare concise prompts for Liat's own personal reflection based on actual project events, including:
+
+- The unexpected token measurement results.
+- The advantages and limitations of knowledge graphs.
+- Managing autonomous agents.
+- Cross-platform compatibility.
+- Technical verification and source provenance.
+- Collaboration through GitHub.
+
+Do not invent Liat's personal opinions.
+
+Do not invent Livnat's personal opinions or first-person statements.
+
+Use Livnat's authentic existing reflection input if available.
+
+If individual reflection from Livnat is explicitly mandatory and unavailable, identify this as a remaining nontechnical requirement.
+
+Do not assign her another technical prompt.
+
+## 10. Final privacy and safety review
+
+Review the existing redacted evidence.
+
+Sanitize any newly captured screenshots and logs before publication.
+
+Do not expose local paths, session identifiers, credentials or reusable links unnecessarily.
+
+Preserve original factual evidence.
+
+Do not rewrite public Git history without explicit authorization.
+
+Update the answers to the lecturer's three safety questions using the newly observed behavior.
+
+Distinguish actual tested controls from proposed safeguards.
+
+## 11. Update the lecturer compliance matrix
+
+Reassess all 18 numbered steps and step 7b.
+
+For every requirement, identify:
+
+- Exact lecturer requirement.
+- Actual evidence.
+- Completed activity.
+- Documented adaptation.
+- Remaining limitation.
+- Whether lecturer approval remains necessary.
+
+Do not classify Codex adaptations as lecturer-approved without actual approval.
+
+Close each requirement only when supported by genuine evidence.
+
+Prioritize the previously identified gaps in steps 4, 7b, 8, 9, 10, 11, 12, 15, 16 and 18.
+
+## 12. Final documentation
+
+Update all relevant existing files, including:
+
+- README.md
+- PRD.md
+- PROMPTS.md
+- COLLABORATION.md
+- measure.md
+- tokens.md
+- reflection.md
+- kg-b/combined-answer.md
+- integration/FINAL_REQUIREMENTS_MATRIX.md
+- integration/FINAL_QUALITY_REVIEW.md
+- integration/SAFETY_PREPARATION.md
+- SUBMISSION_CHECKLIST.md
+
+Preserve the lecturer's shortlist result: Sweden leads with 3.2006 laureates per million.
+
+Preserve Saint Lucia as the expanded research result.
+
+Do not change validated research results without supporting evidence.
+
+Make the required submission artifacts easy to locate.
+
+Save this authentic prompt under:
+
+`prompts/liat/09_final_independent_gap_closure.txt`
+
+Mark any necessary privacy redactions.
+
+## 13. Independent final verification
+
+Perform a focused independent review of the newly completed activities.
+
+Rerun relevant deterministic tests.
+
+Verify actual new measurements, agent invocations, screenshots and construction telemetry.
+
+Check documentation consistency and Markdown links.
+
+Preserve original artifact hashes.
+
+Correct feasible findings.
+
+Do not hide failures or unsupported requirements.
+
+Avoid unnecessary repeated testing of unchanged components.
+
+## 14. GitHub publication
+
+The user authorizes publishing Liat's final reviewed technical contribution.
+
+Preserve both students' authentic commit histories.
+
+Verify Git identity.
+
+Inspect the complete diff.
+
+Commit only reviewed changes.
+
+Push to:
+
+`liat/final-integration`
+
+Update existing PR #3.
+
+Verify publication and remote commit hashes.
+
+Do not create duplicate Pull Requests.
+
+Do not force-push.
+
+Do not modify Livnat's branch.
+
+Do not merge into main without separate explicit final approval.
+
+## 15. Final report
+
+Return:
+
+A. Lecturer requirements closed during this execution.
+
+B. Actual context measurement results and limitations.
+
+C. Genuine live 25-candidate agent relay evidence.
+
+D. Actual Remote Control capabilities and demonstration outcome.
+
+E. Construction cost and break-even findings.
+
+F. Excel verification results.
+
+G. Reflection inputs still required.
+
+H. Final safety and privacy findings.
+
+I. Independent review and test results.
+
+J. Updated lecturer compliance matrix.
+
+K. GitHub commits and verified publication.
+
+L. Exact remaining manual actions for Liat.
+
+M. Any literal lecturer requirements that cannot be fulfilled using Codex.
+
+N. Whether the assignment is ready for final approval and submission.
+
+Do not assign Livnat additional technical work.
+
+Return an accurate GO, PARTIAL or NO-GO decision.
+
+Execute all feasible activities now. Do not stop after presenting a plan.

@@ -38,3 +38,7 @@
 ## חלק 3 — עקיבות ואיכות סופית
 
 ההנחיה המקורית נשמרה מתוך הודעת המשתמשת [בקובץ 08](prompts/liat/08_final_consolidation_and_qa.txt). הבדיקה כללה את המצגת המקורית, שחזור מספרי, סקירה עצמאית וסינון פרטי מכונה ומזהי סשן מעותקי ההגשה. [מעקב](integration/PART3_PROGRESS.md).
+
+## סגירת הפערים הסופית
+
+[ההנחיה המקורית, קובץ 09](prompts/liat/09_final_independent_gap_closure.txt) ו[מעקב הביצוע](integration/FINAL_GAP_CLOSURE_PROGRESS.md).

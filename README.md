@@ -16,7 +16,7 @@
 
 [רשימת הגשה](SUBMISSION_CHECKLIST.md) · [כל 18 השלבים](integration/FINAL_REQUIREMENTS_MATRIX.md) · [שלוש שאלות בטיחות](integration/SAFETY_PREPARATION.md) · [רפלקציה](reflection.md) · [סקירת איכות סופית](integration/FINAL_QUALITY_REVIEW.md) · [בדיקת פרטיות](integration/PRIVACY_REVIEW.md).
 
-בזוג המדידה המשולבת התקין נצפה חיסכון של 0.21% בצריכת תור Codex. מדידות תפוסת ההקשר לפי המצגת ועלות בנייה תואמת אינן זמינות; אין נקודת איזון מספרית מבוססת. נדרש קלט רפלקציה אישי. הדגמות התקשורת וה־Remote Control הקיימות מתועדות עם הבדלי ההיקף מול המצגת. [מדידות](measure.md) · [ניתוח](tokens.md).
+בזוג המדידה המשולבת התקין נצפה חיסכון של 0.21% בצריכת תור Codex. בזוג תפוסה נפרד לשאלת המצגת, העלייה הייתה 1,115 ישירות ו־1,129 דרך הגרפים לפי מונה Codex. מדד Claude /context ועלות בנייה תואמת אינם זמינים; אין נקודת איזון מספרית מבוססת. נדרש קלט רפלקציה אישי. הדגמות התקשורת וה־Remote Control הקיימות מתועדות עם הבדלי ההיקף מול המצגת. [מדידות](measure.md) · [ניתוח](tokens.md).
 
 ## Step 2 — מערך נתוני המדינות
 
@@ -62,3 +62,7 @@ Chrome שימש לשליחת שאלת Canada לסשן Claude Desktop. בדריש
 ![Chrome מציג את שאלת Canada ותשובתה](screenshots/livnat/02_remote_control_sanitized.png)
 
 ![תיעוד חילופי PING/PONG ובקשת India](screenshots/livnat/03_agent_communication_sanitized.png)
+
+## אימות לקראת הגשה
+
+Excel 16.0 פתח את שתי חוברות המקור לקריאה בלבד ושמות, טווחי וכותרות הטבלאות אומתו מתוך Excel. [אימות החוברות](integration/EXCEL_FINAL_VALIDATION.md). בדיקת Remote Control מצאה תמיכה בחיבור Windows עם לקוח ChatGPT מזווג. לא בוצעה הדגמת Codex מרחוק. [מעקב](integration/FINAL_GAP_CLOSURE_PROGRESS.md) · [רשימת הגשה](SUBMISSION_CHECKLIST.md).

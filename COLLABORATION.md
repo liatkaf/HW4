@@ -47,3 +47,7 @@ Liat הכינה בענף שלה את Country Expert Agent A, חוזה JSON לא�
 ## סגירה לקראת הגשה
 
 Liat הובילה את אימות הדירוג והשוואות המדידה; Livnat הפיקה את KG-B ואת ראיות Claude ו־Remote Control. היסטוריית שני ענפי המקור נשמרת ב־PR #3. פרטי המיסוך מתועדים בדוח הפרטיות. קלט רפלקציה אישי משתי המשתתפות עדיין דרוש. [ביקורת התרומה](integration/LIVNAT_CONTRIBUTION_AUDIT.md) · [רפלקציה](reflection.md) · [בדיקות להגשה](SUBMISSION_CHECKLIST.md).
+
+## השלמה טכנית עצמאית
+
+Liat אחראית לפערים הטכניים שנותרו. עבודת Livnat המקורית, חמשת ה־commits והראיות נשמרים. אין משימה טכנית נוספת ל־Livnat. קלט רפלקציה אותנטי נשאר מובחן מן העבודה הטכנית. [מעקב ההשלמה](integration/FINAL_GAP_CLOSURE_PROGRESS.md).
