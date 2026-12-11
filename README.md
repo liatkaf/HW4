@@ -57,7 +57,7 @@ Livnat בנתה את הגרף מנתוני Nobel. בגרף 548 צמתים, 1,552
 
 ## ראיות הדגמה מושחרות
 
-Chrome שימש לשליחת שאלת Canada לסשן Claude Desktop. בדרישה המקורית הטרמינל והתוכן שונים. בהדגמה נפרדת, תהליכי Claude החליפו PING/PONG ובקשת India באמצעות `claude -p` ומתווך מקומי. העברת ה־shortlist המלא לסוכן חי לא אומתה. [תמצית חילופי הודעות](integration/evidence/claude-relay-sanitized.txt).
+Chrome שימש לשליחת שאלת Canada לסשן Claude Desktop. בדרישה המקורית הטרמינל והתוכן שונים. בהדגמה נפרדת, תהליכי Claude החליפו PING/PONG ובקשת India באמצעות `claude -p` ומתווך מקומי. בסגירה נפרדת נבדק ממסר חי Codex-to-Codex לרשימת 25 המועמדות, עם 24 תשובות אוכלוסייה והחרגה אחת. [תיעוד הממסר](integration/LIVE_RELAY_VALIDATION.md). [תמצית חילופי הודעות](integration/evidence/claude-relay-sanitized.txt).
 
 ![Chrome מציג את שאלת Canada ותשובתה](screenshots/livnat/02_remote_control_sanitized.png)
 

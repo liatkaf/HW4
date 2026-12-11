@@ -8,7 +8,7 @@
 | שתי תיקיות Graphify ותצלומים | [KG-A](kg-a/graphify-out/) · [KG-B](kg-b/graphify-out/) · [תצלום A](screenshots/liat/01_kg_a_graph.png) · [תצלום B](screenshots/livnat/01_kg_b_graph.png) | קיימים. פער עלות הבנייה מפורט במדידות. |
 | תמונת Chrome של סשן A | [הדגמה מושחרת](screenshots/livnat/02_remote_control_sanitized.png) | ראיית Canada ב־Desktop. השלמת שאלת השקף בטרמינל A או קבלת ההתאמה. |
 | תיעוד ההשוואה והעלות | [measure.md](measure.md) · [tokens.md](tokens.md) | נמדדו צריכה ותפוסה לפני ואחרי ב־Codex. נותרו קבלת התאמת Codex ל־Claude ועלות בנייה תואמת. |
-| תשובת מחקר עם מקורות | [combined-answer.md](kg-b/combined-answer.md) | דירוג מועמדות ודירוג מלא אומתו. העברה חיה מלאה לשלב 15 ממתינה. |
+| תשובת מחקר עם מקורות | [combined-answer.md](kg-b/combined-answer.md) | אומתו שני הדירוגים וממסר Codex של 25 המועמדות עם 24 תשובות והחרגה אחת. נותר לקבל את התאמת Codex למסלול Claude. [ראיות](integration/LIVE_RELAY_VALIDATION.md). |
 | בטיחות ורפלקציה | [בטיחות](integration/SAFETY_PREPARATION.md#שלב-17--שאלות-הבטיחות-מהמצגת) · [reflection.md](reflection.md) | שלוש תשובות טכניות קיימות. תשובות אותנטיות או אישור נוסח משותף עדיין דרושים. השקף מבקש רפלקציה זוגית. |
 
 - לבדוק את [מטריצת הדרישות](integration/FINAL_REQUIREMENTS_MATRIX.md), ולהשלים את הפעולות החסרות או לקבל מהמרצה אישור מפורש להתאמות.
