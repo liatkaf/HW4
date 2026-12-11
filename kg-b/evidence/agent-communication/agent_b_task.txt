@@ -1,0 +1,7 @@
+You are Agent B (Nobel Expert and Coordinator). Follow CLAUDE.md in this folder.
+Step 1: Contact Agent A with the exact message PING (use the relay script from CLAUDE.md). Report Agent A's raw reply verbatim.
+Step 2: Send Agent A this JSON request as the message, verbatim:
+{"request_id":"B-2026-12-09-001","from":"Agent B (Nobel Expert)","to":"Agent A (Country Expert)","country":"India","field":"population","question":"What is the population of India and its reference date in KG-A?"}
+Report Agent A's raw reply verbatim.
+Step 3: Using only your own KG-B (graphify query --seed "India" --depth 1 --budget 20000 in this folder), report the number of Nobel laureates for India in ByCountry.
+Final output: a short report with three labelled sections PING, INDIA_REQUEST, KG_B_INDIA, quoting raw replies. Do not invent anything; if a step fails, say so.

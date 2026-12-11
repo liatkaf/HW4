@@ -1,0 +1,35 @@
+{
+  "cli_version": "0.175.0",
+  "graphify_version": "0.9.129",
+  "shell": "Windows PowerShell 5.1",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "flags": [
+    "exec",
+    "--json",
+    "--ephemeral",
+    "--sandbox read-only",
+    "--ignore-user-config",
+    "--skip-git-repo-check"
+  ],
+  "approvals_reviewer": "auto_review",
+  "calibration_prompt": "Reply with the single word CALIBRATED. Do not use tools.",
+  "retrieval_prompt": "According to the supplied project data, what was India's population and its population reference date, and what were the total areas of Canada and Vatican City in square kilometres? Return the exact values and their provenance.\nUse only the supplied source through its read-only retrieval helper. Call the lookup MCP tool\nretrieve exactly once. Do not use shell commands or inspect any other files, directories,\ntools or web sources. Do not delegate. Return exactly\nthree concise lines, one per country, with the exact requested number(s), unit, date where requested,\nand the workbook sheet and row provenance furnished by the tool. Preserve uncertainty if a field\nor its provenance is unavailable. Do not rely on memory.\n",
+  "tool": {
+    "server": "lookup",
+    "name": "retrieve",
+    "arguments": {},
+    "direct": "openpyxl.load_workbook(read_only=True); search exact country names in Population/Area; emit only three rows and their workbook sheet/row identifiers.",
+    "graph": [
+      "graphify query 'population' --seed 'India' --depth 1 --budget 650",
+      "graphify query 'area' --seed 'Canada' --depth 1 --budget 650",
+      "graphify query 'area' --seed 'Vatican City' --depth 1 --budget 650"
+    ]
+  },
+  "trial_count": {
+    "direct": 3,
+    "graph": 3
+  },
+  "source_isolation": "A separate fresh temp directory per run outside the repository; direct copied only the workbook as factual input, graph copied only graph.json as factual input. Local tool exposed no arbitrary file-selection arguments. The read-only Codex command sandbox prevented writes, while avoiding out-of-scope reads was also an instruction. The retained events showed one successful lookup and no shell execution per valid run.",
+  "redactions": "Session IDs and nonessential event types were omitted. Final answers, measurement fields and successful tool observations were retained verbatim in selected events."
+}

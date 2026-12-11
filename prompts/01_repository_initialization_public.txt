@@ -1,0 +1,393 @@
+# HW4 — L07 RAG, Knowledge Graphs and Cross-Agent Collaboration
+
+## Phase 2A — Shared GitHub Repository Initialization
+
+### 1. Project context
+
+You are assisting Liat Kafezider in the Generative AI course at Bar-Ilan University.
+
+The exercise follows the lecturer's RAG, Knowledge Graphs and Remote Control lecture.
+
+Project details:
+
+- Assignment repository name: HW4
+- Lecture exercise directory: L07
+- Group ID: LIATLVNT
+- Repository owner: liatkaf
+- Collaborator: greenlivnat
+- Contributors: Liat Kafezider and Livnat Benson
+- Local project root: `[REDACTED: local machine path]`
+- Target repository: https://github.com/liatkaf/HW4
+- Primary branch: main
+
+Liat uses Codex CLI.
+
+Livnat uses Claude Code.
+
+The project will demonstrate genuine collaborative development, two independently constructed knowledge graphs, agent-based retrieval, measured token efficiency, and cross-agent coordination.
+
+### 2. Verified environment
+
+- Windows PowerShell 5.1
+- Codex CLI 0.172.0
+- Python 3.11.9
+- uv 0.13.13
+- Graphify 0.9.129
+- Graphify skill installed and discovered
+- Project root exists
+- kg-a and kg-b directories exist
+- Workspace read/write/delete tests passed
+
+Do not reinstall or reconfigure these tools.
+
+### 3. Autonomous execution rules
+
+Execute all feasible tasks independently.
+
+- Do not ask conversational questions.
+- Do not stop after presenting a plan.
+- Do not request unnecessary intermediate approval.
+- Respect system-enforced permission requests.
+- Use supported GitHub authentication and permission mechanisms.
+- Do not disable security protections.
+- Do not access or expose credentials.
+- Do not install GitHub CLI merely to complete this task.
+- Do not modify previous assignments.
+- Never fabricate GitHub actions, student contributions, or execution evidence.
+
+### 4. Repository initialization
+
+Inspect the current project directory.
+
+Verify whether a local Git repository already exists.
+
+Verify whether the intended GitHub repository already exists.
+
+Do not overwrite or replace any existing repository.
+
+If the repository does not exist:
+
+- Initialize a new local Git repository.
+- Use main as the initial branch.
+- Create a new public GitHub repository named HW4 under liatkaf using an available supported authenticated mechanism.
+- Verify that the authenticated GitHub account is liatkaf.
+- Configure the correct origin.
+
+The user explicitly authorizes creation of this public educational repository, provided no credentials, private files, or sensitive information are published.
+
+If authenticated repository creation is unavailable, complete all feasible local initialization tasks and provide the exact minimal manual GitHub action required.
+
+Do not claim that the remote repository was created unless independently verified.
+
+### 5. Collaboration setup
+
+Invite the GitHub user greenlivnat as a collaborator with the appropriate permission to contribute through branches and Pull Requests.
+
+Use an authenticated supported GitHub mechanism.
+
+Verify whether the invitation was successfully issued.
+
+Do not claim that Livnat accepted the invitation unless her acceptance is actually verified.
+
+If automated collaborator invitation is unavailable, provide the exact GitHub settings URL and required manual action.
+
+### 6. Division of responsibilities
+
+Liat — Codex:
+
+- Repository initialization.
+- Initial requirements engineering.
+- Countries dataset.
+- Countries dataset generation script.
+- Countries knowledge graph, KG-A.
+- Country expert agent.
+- Token measurements within the Codex environment.
+- Peer review of Livnat's contribution.
+
+Livnat — Claude Code:
+
+- Nobel laureates dataset.
+- Nobel dataset generation script.
+- Nobel knowledge graph, KG-B.
+- Nobel expert and coordinator agent.
+- Remote Control demonstration using Claude Code where available.
+- Token measurements within the Claude Code environment.
+- Peer review of Liat's contribution.
+
+Shared responsibilities:
+
+- Data normalization and country-name compatibility.
+- Cross-agent communication.
+- Combined research question.
+- Independent cross-validation of the final answer.
+- Token-efficiency analysis.
+- Break-even calculation.
+- Security analysis.
+- Reflection.
+- Final documentation and submission.
+
+Do not implement Livnat's assigned technical tasks on her behalf.
+
+### 7. Initialize project documentation
+
+Create the following initial documents in professional Hebrew.
+
+Preserve English technical terms, commands, file names and original prompts.
+
+#### README.md
+
+Include:
+
+- Project title.
+- Group ID.
+- Both contributors.
+- Educational objectives.
+- Research question: Which countries have the highest number of Nobel laureates per million inhabitants?
+- Proposed system architecture.
+- Explanation of KG-A and KG-B.
+- Division of responsibilities.
+- Current verified environment.
+- Initial repository structure.
+- Development workflow.
+- Current implementation status.
+
+Clearly mark all work that has not yet been performed as planned.
+
+#### PRD.md
+
+Create an initial Product Requirements Document containing:
+
+- Background and objectives.
+- Project scope.
+- Functional requirements.
+- Data sources and provenance requirements.
+- Knowledge graph requirements.
+- Independent agent responsibilities.
+- Agent communication requirements.
+- Token measurement methodology.
+- Break-even analysis.
+- Research answer accuracy requirements.
+- Security and privacy requirements.
+- Acceptance criteria.
+- Deliverables.
+- Collaboration model.
+- Known limitations and open technical questions.
+
+Distinguish lecturer requirements from additional team quality requirements.
+
+If the original lecture material is unavailable locally, mark any unverified lecturer-specific details as pending confirmation.
+
+Do not invent dataset schemas, thresholds, or assessment requirements.
+
+#### PROMPTS.md
+
+Create authentic prompt history.
+
+Include:
+
+- Project initialization activities.
+- Environment verification.
+- Graphify installation and verification.
+- Workspace permission resolution.
+- The current repository initialization prompt.
+
+Preserve the exact wording of earlier prompts only when it can actually be recovered from the session.
+
+Otherwise, provide a clearly labelled factual summary.
+
+Never reconstruct a prompt and present it as verbatim.
+
+Save this complete current prompt under:
+
+`prompts/01_repository_initialization.txt`
+
+#### COLLABORATION.md
+
+Document:
+
+- Both contributors.
+- Individual ownership of KG-A and KG-B.
+- Planned shared activities.
+- Git branch naming.
+- Pull Request workflow.
+- Peer review process.
+- Actual collaboration activities completed so far.
+
+Do not mark Livnat's implementation, invitation acceptance, clone, or contributions as completed before they occur.
+
+### 8. Define technical integration rules
+
+Document a preliminary integration agreement between both contributors.
+
+Include:
+
+- Consistent English country names.
+- Explicit handling of country aliases.
+- Preservation of historical countries and distinct territories.
+- No silent merging of ambiguous entities.
+- Verifiable source references.
+- Actual retrieval dates.
+- No fabricated or estimated source values.
+- Explicit handling of missing data.
+- Reproducible data-generation scripts.
+- Consistent units.
+- Definition of the Nobel counting methodology to be confirmed against the lecturer's instructions and actual source data.
+- An agreed structured exchange format between the two agents.
+
+Do not assume that Codex and Claude Code can communicate directly through their native agent-messaging tools.
+
+Cross-platform communication is an open technical integration requirement.
+
+Investigate and validate the communication mechanism during a later phase.
+
+Any fallback mechanism must be explicitly documented as an adaptation rather than native cross-platform messaging.
+
+### 9. Repository structure
+
+Initialize the following structure:
+
+```text
+L07/
+├── README.md
+├── PRD.md
+├── PROMPTS.md
+├── COLLABORATION.md
+├── .gitignore
+├── kg-a/
+├── kg-b/
+├── prompts/
+└── screenshots/
+```
+
+Use appropriate placeholder files only where necessary to preserve empty directories in Git.
+
+The following deliverables are planned for later phases and must not be fabricated now:
+
+- kg-a/countries.xlsx
+- kg-a/build_countries.py
+- kg-a/graphify-out/
+- kg-b/nobel.xlsx
+- kg-b/build_nobel.py
+- kg-b/graphify-out/
+- kg-b/combined-answer.md
+- measure.md
+- tokens.md
+- reflection.md
+
+### 10. Security and publication checks
+
+Create a suitable .gitignore.
+
+Exclude:
+
+- API keys.
+- Authentication tokens.
+- Credential files.
+- Local secrets.
+- Environment files containing secrets.
+- Python virtual environments.
+- Python caches.
+- Local agent configuration containing sensitive information.
+- Unnecessary temporary files.
+
+Do not exclude the required future Excel datasets, knowledge graph outputs, or project documentation indiscriminately.
+
+Review every file intended for the initial public commit.
+
+Do not publish personal machine paths unnecessarily in public documentation.
+
+### 11. Initial Git publication
+
+Verify Liat's Git identity.
+
+Do not change global Git configuration.
+
+Stage only reviewed project initialization files.
+
+Create the initial commit under Liat's verified identity.
+
+Suggested commit message:
+
+`Initialize HW4 knowledge graph project and collaboration framework`
+
+Push the initial project to main.
+
+The user explicitly authorizes this initial push to main for repository initialization only.
+
+Afterward, create and switch to:
+
+`liat/kg-a-countries`
+
+Publish this personal branch if feasible.
+
+All subsequent implementation changes should be made through personal branches and Pull Requests.
+
+Do not create Livnat's commits or impersonate her Git identity.
+
+Do not force-push.
+
+### 12. Prepare Livnat's onboarding instructions
+
+Generate a concise English terminal-agent prompt for Livnat.
+
+Her onboarding instructions must:
+
+- Use Claude Code.
+- Clone the shared repository after accepting the collaborator invitation.
+- Verify her own Git identity.
+- Pull the latest main branch.
+- Create her personal branch `livnat/kg-b-nobel`.
+- Read README.md, PRD.md and COLLABORATION.md.
+- Confirm the division of responsibilities.
+- Prepare to implement KG-B.
+- Preserve Liat's KG-A directory.
+- Avoid implementing the datasets before the relevant lecturer instructions are confirmed.
+- Record her authentic prompts and results.
+
+Do not execute these tasks on Livnat's behalf.
+
+### 13. Final validation and report
+
+Return a structured report in English including:
+
+A. Local repository status:
+- Absolute project path.
+- Files created.
+- Initial commit hash.
+- Git author.
+- Current branch.
+- Working tree status.
+
+B. GitHub status:
+- Actual repository URL.
+- Repository visibility.
+- Initial push status.
+- Remote main verification.
+- Liat's branch status.
+- Collaborator invitation status.
+
+C. Documentation status:
+- README.
+- PRD.
+- PROMPTS.
+- COLLABORATION.
+- Security checks.
+
+D. Livnat onboarding:
+- Exact prompt ready to forward to Livnat.
+- Any manual invitation or authentication action required.
+
+E. Remaining limitations:
+- Unverified lecturer-specific requirements.
+- Cross-platform agent communication.
+- Any publication blockers.
+
+F. Final decision:
+
+- GO — SHARED REPOSITORY INITIALIZED AND READY FOR PARALLEL DEVELOPMENT.
+- PARTIAL — LOCAL INITIALIZATION COMPLETE, MANUAL GITHUB ACTION REQUIRED.
+- NO-GO — MATERIAL INITIALIZATION BLOCKER.
+
+Execute this phase now.
+
+Do not create either dataset or generate knowledge graphs yet.

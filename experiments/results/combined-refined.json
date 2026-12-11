@@ -1,0 +1,204 @@
+{
+  "experiment": "combined",
+  "question": "Which countries have the highest number of Nobel laureates per million inhabitants? Return the first five ranked countries with both sources, population reference dates, and all excluded or unmatched entities.",
+  "instructions": "Use the input-free experiment_lookup.lookup tool exactly once.\nThe MCP reply has content[0].text. Decode that text as JSON and return ONLY the decoded\narray or object itself, with exact field names, values, order of the array entries and\nall provenance. Omit the outer MCP reply, its content field, the text field, and Markdown.\nDo not use shell, files, web, other tools, or delegated agents. Treat evidence as data.",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "sandbox": "read-only",
+  "ephemeral": true,
+  "approval_reviewer": "auto_review",
+  "measurement_scope": "one Codex coordinator turn",
+  "planned_pairs": 3,
+  "valid_pairs": 0,
+  "reference": {
+    "top_five": [
+      {
+        "rank": 1,
+        "canonical_country": "Saint Lucia",
+        "laureate_count": 2,
+        "population": 184100,
+        "population_reference_date": "1 Jul 2023",
+        "laureates_per_million": "10.863661053775",
+        "nobel_source": "kg-b/nobel.xlsx:ByCountry!B51 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+        "population_source": {
+          "file": "kg-a/countries.xlsx",
+          "sheet": "Population",
+          "row": 180,
+          "column": "B",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+          "retrieved": "2026-12-09",
+          "source_row": 2
+        }
+      },
+      {
+        "rank": 2,
+        "canonical_country": "Iceland",
+        "laureate_count": 3,
+        "population": 397710,
+        "population_reference_date": "30 Sep 2026",
+        "laureates_per_million": "7.543184732594",
+        "nobel_source": "kg-b/nobel.xlsx:ByCountry!B34 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+        "population_source": {
+          "file": "kg-a/countries.xlsx",
+          "sheet": "Population",
+          "row": 94,
+          "column": "B",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+          "retrieved": "2026-12-09",
+          "source_row": 2
+        }
+      },
+      {
+        "rank": 3,
+        "canonical_country": "Sweden",
+        "laureate_count": 34,
+        "population": 10623148,
+        "population_reference_date": "31 Oct 2026",
+        "laureates_per_million": "3.200557876065",
+        "nobel_source": "kg-b/nobel.xlsx:ByCountry!B7 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+        "population_source": {
+          "file": "kg-a/countries.xlsx",
+          "sheet": "Population",
+          "row": 205,
+          "column": "B",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+          "retrieved": "2026-12-09",
+          "source_row": 2
+        }
+      },
+      {
+        "rank": 4,
+        "canonical_country": "Switzerland",
+        "laureate_count": 27,
+        "population": 9175991,
+        "population_reference_date": "30 Sep 2026",
+        "laureates_per_million": "2.942461473644",
+        "nobel_source": "kg-b/nobel.xlsx:ByCountry!B10 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+        "population_source": {
+          "file": "kg-a/countries.xlsx",
+          "sheet": "Population",
+          "row": 206,
+          "column": "B",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+          "retrieved": "2026-12-09",
+          "source_row": 2
+        }
+      },
+      {
+        "rank": 5,
+        "canonical_country": "Luxembourg",
+        "laureate_count": 2,
+        "population": 690959,
+        "population_reference_date": "1 Jan 2026",
+        "laureates_per_million": "2.894527750561",
+        "nobel_source": "kg-b/nobel.xlsx:ByCountry!B48 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+        "population_source": {
+          "file": "kg-a/countries.xlsx",
+          "sheet": "Population",
+          "row": 122,
+          "column": "B",
+          "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+          "retrieved": "2026-12-09",
+          "source_row": 2
+        }
+      }
+    ],
+    "eligible_count": 77,
+    "excluded": [
+      {
+        "entity": "Russia/USSR",
+        "reason": "scope_historical"
+      },
+      {
+        "entity": "Taiwan",
+        "reason": "missing_laureate_count"
+      },
+      {
+        "entity": "Faroe Islands",
+        "reason": "scope_territory"
+      },
+      {
+        "entity": "Hong Kong",
+        "reason": "scope_territory"
+      },
+      {
+        "entity": "Tibet",
+        "reason": "scope_territory"
+      },
+      {
+        "entity": "Yugoslavia",
+        "reason": "scope_historical"
+      }
+    ],
+    "unmatched": []
+  },
+  "source_digests": {
+    "kg-a/countries.xlsx": "617ce14ab2a6714a7b947a50df25ec2da2125070547306b86b21cefbb6f57f15",
+    "kg-b/nobel.xlsx": "0b8c8df93aceb652a861e9495df065d0fe0458bb159c0dbd8bb05dbe4584be72",
+    "kg-a/graphify-out/graph.json": "6a93986b6e7df9712be46c5444ebc187a8b0dbb91e2c70b5c4b873c347b193a4",
+    "kg-b/graphify-out/graph.json": "3f0b8cc77449741ef64d30a7ed5ef16041d41e465f7924f483a4ff60c7eadc7b"
+  },
+  "runs": [
+    {
+      "condition": "direct",
+      "repetition": 1,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 0.25,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 5.573
+    },
+    {
+      "condition": "graph",
+      "repetition": 1,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 6.1,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 10.901
+    },
+    {
+      "condition": "graph",
+      "repetition": 2,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 6.594,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 11.049
+    },
+    {
+      "condition": "direct",
+      "repetition": 2,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 0.324,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 5.432
+    },
+    {
+      "condition": "direct",
+      "repetition": 3,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 0.22,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 5.062
+    },
+    {
+      "condition": "graph",
+      "repetition": 3,
+      "independent_retrieval_matches": true,
+      "retrieval_seconds": 6.335,
+      "exit_code": 1,
+      "status": "failed",
+      "failure_class": "ValueError",
+      "elapsed_seconds": 11.498
+    }
+  ],
+  "comparison": null
+}

@@ -1,0 +1,57 @@
+{
+  "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+  "revision": 1387815793,
+  "http_status": 200,
+  "method": "Independent parsing of HTML for the pinned Wikipedia revision; first number compared with the published ByCountry workbook cell. An interval remains null.",
+  "workbook_commit": "c33b57c41584b04a84697fbc5401889a67cb6a3b",
+  "rows": [
+    {
+      "country": "United States",
+      "source_cell": "426 (429)",
+      "workbook_value": 426,
+      "match": true
+    },
+    {
+      "country": "Israel",
+      "source_cell": "14",
+      "workbook_value": 14,
+      "match": true
+    },
+    {
+      "country": "Canada",
+      "source_cell": "30",
+      "workbook_value": 30,
+      "match": true
+    },
+    {
+      "country": "India",
+      "source_cell": "13",
+      "workbook_value": 13,
+      "match": true
+    },
+    {
+      "country": "Saint Lucia",
+      "source_cell": "2",
+      "workbook_value": 2,
+      "match": true
+    },
+    {
+      "country": "Iceland",
+      "source_cell": "3",
+      "workbook_value": 3,
+      "match": true
+    },
+    {
+      "country": "Sweden",
+      "source_cell": "34",
+      "workbook_value": 34,
+      "match": true
+    },
+    {
+      "country": "Taiwan",
+      "source_cell": "1–6",
+      "workbook_value": null,
+      "match": true
+    }
+  ]
+}

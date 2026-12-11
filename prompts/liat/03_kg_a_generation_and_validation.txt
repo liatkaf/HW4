@@ -1,0 +1,300 @@
+# HW4 — L07 — Countries Dataset Quality Gate and Knowledge Graph A
+
+## 1. Project context
+
+- Group ID: LIATLVNT
+- Repository: https://github.com/liatkaf/HW4
+- Contributor: Liat Kafezider (liatkaf)
+- Partner: Livnat Benson (greenlivnat)
+- Agent: Codex CLI
+- Personal branch: `liat/kg-a-countries`
+- Existing Pull Request: https://github.com/liatkaf/HW4/pull/1
+- Project root: `[REDACTED: local machine path]`
+
+Step 2 has been completed and the countries dataset has been published.
+
+The verified workbook commit is:
+
+`9c202e8e9ec326cd5e002b91e2e8af06778f419c`
+
+Livnat has not yet implemented the Nobel dataset.
+
+Liat will continue independently with the countries portion of Step 4 and Step 7 of the lecturer's exercise.
+
+The exercise order is being adapted to enable parallel student collaboration without omitting any required activity.
+
+## 2. Verify the baseline
+
+Verify:
+
+- Current repository.
+- Remote origin.
+- Active branch.
+- Actual Git author identity.
+- Working tree status.
+- Existing Pull Request status.
+- Countries workbook integrity.
+- Graphify version and skill availability.
+
+Preserve existing work and the published countries workbook.
+
+Do not rerun the Wikipedia downloader unnecessarily.
+
+## 3. Countries dataset quality gate
+
+Inspect the existing `kg-a/countries.xlsx` workbook.
+
+Verify the previously reported row counts:
+
+- Population: 239.
+- Area: 275.
+- Info: 296.
+- Sources: 4.
+
+Investigate:
+
+- Duplicate country names within each worksheet.
+- Country-name consistency between worksheets.
+- Population entries without corresponding Info entries.
+- Area entries without corresponding Info entries.
+- Distinct territories and overlapping geographic entities.
+- Metropolitan France and other potentially overlapping entries.
+- The two Congo entities.
+- The 20 missing Continent values.
+- The 42 missing Capital values.
+- Population and area units.
+- Invalid, zero, or negative population values.
+- Potential country-name ambiguities affecting the future Nobel dataset.
+
+Distinguish genuinely missing source values from possible extraction or normalization issues.
+
+Do not invent missing information.
+
+Do not silently modify the published workbook.
+
+If a material issue is identified, document the exact finding and proposed correction before proceeding. Preserve the pinned workbook already supplied for Livnat's handoff.
+
+Create:
+
+`kg-a/DATA_VALIDATION.md`
+
+Write the document in Hebrew and record actual findings, evidence and limitations.
+
+## 4. Build Knowledge Graph A using Graphify
+
+Explicitly invoke the installed Graphify skill.
+
+Read and follow its current SKILL.md instructions.
+
+Use Graphify to build the countries knowledge graph from the existing Excel dataset.
+
+Work within `kg-a/`.
+
+Translate Bash commands into compatible PowerShell 5.1 commands where necessary.
+
+Use the actual available Codex subagent interface.
+
+Do not assume unsupported `agent_type` or `close_agent` arguments.
+
+If the installed skill supports excluding files or selecting inputs, ensure that the countries workbook is the intended knowledge source.
+
+Avoid indexing:
+
+- Git internals.
+- Credentials or local configuration.
+- Previous graph outputs.
+- Unrelated prompts.
+- The future Nobel dataset.
+- Other course assignments.
+
+Do not implement a custom graph generator and falsely present its output as Graphify output.
+
+Produce the actual Graphify-generated artifacts, including the lecturer's expected files where supported:
+
+- `kg-a/graphify-out/graph.json`
+- `kg-a/graphify-out/GRAPH_REPORT.md`
+- `kg-a/graphify-out/graph.html`
+- `kg-a/graphify-out/cost.json`
+
+If the installed Graphify version uses different filenames, document the actual output format.
+
+Never fabricate a missing cost file or token measurement.
+
+## 5. Knowledge graph validation
+
+Inspect the actual generated graph.
+
+Verify:
+
+- Successful graph generation.
+- Graph JSON validity.
+- Node and edge counts.
+- Actual node types.
+- Actual relationship types.
+- Population coverage.
+- Country identity consistency.
+- Area coverage.
+- Continent and capital coverage.
+- Source references and provenance where supported.
+- Treatment of missing values.
+- Potential duplicated or disconnected entities.
+
+Check whether exact numerical values from the workbook can be recovered through the graph.
+
+Use at least three known numerical values from the workbook.
+
+Include India population and Canada and Vatican City area values where retrievable.
+
+Do not silently substitute direct Excel retrieval for graph retrieval.
+
+Distinguish:
+
+- Facts retrieved through the graph.
+- Facts verified against the workbook.
+- Facts missing from the graph.
+- Facts inferred by the model.
+
+If Graphify does not preserve the required numerical facts accurately, document this as a limitation and propose an appropriate next step.
+
+Do not claim that the graph is suitable for the final Nobel-per-million calculation unless numerical retrieval has been demonstrated.
+
+## 6. Visual inspection
+
+Verify that graph.html exists and is a valid HTML document.
+
+Open the interactive graph using an available supported browser mechanism if possible.
+
+Inspect the actual visualization.
+
+Do not claim browser inspection unless it occurred.
+
+If browser access or screenshot capture is unavailable, provide the exact local file path and minimal instructions for Liat to open the graph in Chrome and capture genuine evidence.
+
+Do not generate artificial screenshots.
+
+## 7. Graph documentation
+
+Create:
+
+`kg-a/GRAPH_VALIDATION.md`
+
+Include in Hebrew:
+
+- Graphify version.
+- Actual input files.
+- Graph generation method.
+- Generated artifacts.
+- Node and edge counts.
+- Coverage findings.
+- Numerical retrieval tests.
+- Graph construction costs, if actually available.
+- Known limitations.
+- PowerShell and Codex compatibility adaptations.
+
+Preserve the distinction between graph construction costs and future query token measurements.
+
+## 8. Update project documentation
+
+Update the existing Hebrew documents:
+
+- README.md
+- PRD.md
+- PROMPTS.md
+- COLLABORATION.md
+
+Record:
+
+- Actual activities and findings.
+- Liat's independent technical contribution.
+- The adaptation of exercise ordering.
+- Graphify execution evidence.
+- Quality-gate results.
+- Unresolved findings.
+- The dependency on Livnat's future Nobel dataset.
+
+Save this authentic prompt under:
+
+`prompts/liat/03_kg_a_generation_and_validation.txt`
+
+Redact only sensitive local machine details from the public version and identify any redactions explicitly.
+
+Do not fabricate Livnat's activities.
+
+## 9. GitHub publication
+
+The user authorizes committing and pushing the reviewed KG-A artifacts and documentation to:
+
+`liat/kg-a-countries`
+
+Verify that generated public artifacts contain no credentials or private information.
+
+Inspect the actual diff and stage only authorized files.
+
+Preserve the original countries workbook unless an explicitly documented correction is separately authorized.
+
+Create a meaningful commit.
+
+Suggested commit message:
+
+`Build and validate Countries Knowledge Graph using Graphify`
+
+Push to the existing personal branch.
+
+Verify the remote commit.
+
+Update existing Pull Request #1 automatically through the branch push.
+
+Do not create a duplicate Pull Request.
+
+Do not merge the Pull Request.
+
+Do not push directly to main.
+
+Do not force-push.
+
+## 10. Constraints
+
+- Do not implement KG-B.
+- Do not create nobel.xlsx.
+- Do not modify Livnat's assigned files.
+- Do not execute the combined research query yet.
+- Do not fabricate token measurements.
+- Do not conduct the formal comparative token experiment yet.
+- Do not fabricate screenshots or graph outputs.
+- Do not reinstall working software.
+- Respect sandbox protections.
+- Use supported permission requests if necessary.
+- Execute all feasible tasks autonomously.
+- Do not ask conversational questions or stop after presenting a plan.
+
+## 11. Final report
+
+Return a structured report in English containing:
+
+A. Countries dataset validation findings.
+
+B. Actual Graphify execution method.
+
+C. Generated files and their sizes.
+
+D. Actual node and edge counts.
+
+E. Numerical retrieval verification.
+
+F. Graph construction token costs, if available.
+
+G. Visual inspection status and screenshot instructions if necessary.
+
+H. Documentation updates.
+
+I. Git commit, push verification and existing Pull Request status.
+
+J. Remaining limitations and readiness for token experiments.
+
+Return one accurate final decision:
+
+- GO — KG-A GENERATED, VALIDATED AND PUBLISHED.
+- PARTIAL — KG-A GENERATED WITH DOCUMENTED LIMITATIONS.
+- NO-GO — MATERIAL GRAPH GENERATION OR DATA QUALITY ISSUE.
+
+Execute the complete workflow now.

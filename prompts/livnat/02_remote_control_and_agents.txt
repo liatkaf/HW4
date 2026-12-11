@@ -1,0 +1,406 @@
+[Saved verbatim by Claude Code on 2026-12-09. No redactions were required: the prompt contains no local machine paths, credentials, remote-session links or personal details.]
+
+# HW4 — LIVNAT'S CONTRIBUTION — PART 2 OF 2
+
+## Remote Control, Agent Communication and Collaboration Evidence
+
+### 1. Project context
+
+- Course: Generative AI, Bar-Ilan University
+- Group ID: LIATLVNT
+- Repository: https://github.com/liatkaf/HW4
+- Contributor: Livnat Benson (greenlivnat)
+- Partner: Liat Kafezider (liatkaf)
+- Agent environment: Claude Code
+
+Livnat has independently developed the Nobel dataset and Knowledge Graph B.
+
+Liat has independently developed the countries dataset and Knowledge Graph A using Codex.
+
+Liat leads the formal token experiments, break-even analysis, final combined research answer and shared project documentation.
+
+The purpose of this second and final Livnat contribution phase is to demonstrate the Claude Code capabilities described in the lecturer's exercise, document authentic agent communication, and publish the supporting evidence.
+
+### 2. Mandatory execution rules
+
+- Execute all feasible tasks independently.
+- Do not ask conversational questions.
+- Do not stop after presenting a plan.
+- Respect system-enforced permissions.
+- Do not bypass security protections.
+- Do not expose account credentials, access tokens or remote-session links containing sensitive information.
+- Do not fabricate agent identities, communications, measurements or screenshots.
+- Preserve both students' existing implementation.
+- Write explanatory documentation in Hebrew.
+- Preserve original commands and technical terminology.
+
+### 3. Verify project readiness
+
+Verify:
+
+- Correct GitHub repository.
+- Livnat's Git identity.
+- Current branch.
+- Clean or safely understood working tree.
+- Latest available shared project commits.
+- KG-A availability.
+- KG-B availability.
+- Graphify installation and skill availability.
+- Claude Code version.
+
+Record the exact graph artifact versions or Git commits used.
+
+Do not rebuild the datasets or graphs unnecessarily.
+
+If the graphs are available only through separate unmerged branches, obtain read-only reference copies without overwriting either student's work.
+
+Do not create unrelated merges.
+
+### 4. Lecturer Step 12 — Remote Control
+
+Demonstrate Claude Code Remote Control using the actual supported workflow.
+
+Use the lecturer's command:
+
+`/remote-control`
+
+First verify that this command is supported in the installed Claude Code version and that the authenticated account is eligible.
+
+Start a session operating on the appropriate project knowledge graph.
+
+Open the remote session in Chrome using the actual supported link or interface.
+
+From the remote interface, submit a simple country-related question using KG-A, such as:
+
+"What is the total area of Canada in square kilometres according to the countries knowledge graph?"
+
+Verify that the local Claude Code session receives and processes the remote request.
+
+Verify that the answer is retrieved from KG-A.
+
+Capture authentic visual evidence showing:
+
+- The remote Claude session.
+- The actual submitted question.
+- The actual answer.
+- Evidence of the connected project session, where visible.
+
+Save sanitized screenshot evidence under:
+
+`screenshots/livnat/02_remote_control.png`
+
+Do not expose private remote-session URLs, tokens, QR codes or account details.
+
+If account authorization or an interactive browser action requires Livnat's involvement, provide the exact minimal action she must perform.
+
+If Remote Control is unsupported, report the actual limitation instead of simulating successful execution.
+
+### 5. Lecturer Step 13 — Prepare independent agents
+
+Prepare two genuine agent sessions according to the lecturer's educational architecture.
+
+Agent A — Country Expert:
+
+- Uses KG-A.
+- Retrieves country population, area, continent and capital facts.
+- Returns exact values and provenance.
+- Reports unknown or ambiguous entities.
+- Must not read Nobel source data.
+
+Agent B — Nobel Expert and Coordinator:
+
+- Uses KG-B.
+- Retrieves Nobel laureate counts and relevant affiliations.
+- Requests country information from Agent A when needed.
+- Must not directly read Agent A's workbook or graph.
+
+Use Claude Code's actual supported agent/session mechanism.
+
+Where necessary, prepare isolated working directories.
+
+Distinguish technical isolation from instruction-based restrictions.
+
+Do not claim that directory isolation is enforced if it is only requested through prompts.
+
+Document the actual session and agent identifiers in sanitized form.
+
+This is a Claude-based demonstration of the two-agent architecture using the project artifacts. It is not proof of native Codex-to-Claude communication.
+
+### 6. Lecturer Step 14 — PING-PONG communication
+
+Demonstrate actual communication between the agents.
+
+Use the lecturer's mechanisms, including ListAgents and SendMessage, only if supported in the installed Claude Code environment.
+
+Agent B must send:
+
+`PING`
+
+Agent A must receive the actual message and respond:
+
+`PONG`
+
+Agent B must receive the actual response.
+
+Capture the observed communication sequence.
+
+Record:
+
+- Actual communication mechanism.
+- Sending agent.
+- Receiving agent.
+- Request.
+- Response.
+- Actual success or failure.
+- Available timestamps.
+- Session limitations.
+
+Do not invent a PING-PONG transcript.
+
+Do not generate both sides of the conversation as text and present it as actual communication.
+
+If the native mechanism is unavailable, investigate the lecturer's supported fallback described in Step 16.
+
+Document which mechanism was actually used.
+
+### 7. Demonstrate a factual inter-agent request
+
+After successful PING-PONG, have Agent B send one real information request to Agent A.
+
+Suggested request:
+
+"Retrieve India's population and its reference date from KG-A. Return the exact value and source provenance."
+
+Agent A must use its actual knowledge graph retrieval mechanism.
+
+Agent B must receive the actual response.
+
+Where supported, use a structured exchange format containing:
+
+- Request ID.
+- Country.
+- Requested field.
+- Returned value.
+- Unit.
+- Reference date.
+- Source reference.
+- Retrieval status.
+
+Verify that the returned information agrees with the existing validated project data.
+
+Do not allow Agent B to obtain the answer by directly reading countries.xlsx or KG-A.
+
+Record whether this boundary was technically enforced.
+
+This is a limited communication demonstration, not the final combined research experiment.
+
+### 8. Lecturer Step 16 — Fallback only if necessary
+
+If direct agent messaging is unavailable, use the lecturer's alternative one-shot agent mechanism based on:
+
+`claude -p`
+
+Adapt the command to the installed version and actual operating system.
+
+Agent B must invoke an independent Agent A process in the appropriate isolated country workspace.
+
+Agent A must return the requested factual result.
+
+Record the actual command, output and communication evidence.
+
+Do not describe this fallback as native messaging between persistent sessions.
+
+Do not perform the fallback unnecessarily if the primary mechanism succeeds.
+
+### 9. Capture authentic communication evidence
+
+Where supported, capture genuine screenshots showing the observed agent communication.
+
+Save them under:
+
+`screenshots/livnat/03_agent_communication.png`
+
+Preserve sanitized execution evidence under:
+
+`kg-b/evidence/agent-communication/`
+
+Include actual requests and responses, commands, and observed outcomes.
+
+Do not publish raw session logs containing unrelated conversations or sensitive information.
+
+Do not fabricate missing screenshots.
+
+### 10. Safety and security findings
+
+Produce concise factual observations for the shared project safety analysis.
+
+Address:
+
+- Remote Control authorization.
+- Risks of exposing local files through remote sessions.
+- Agent-to-agent trust boundaries.
+- Scope of tool permissions.
+- Risks of instructions embedded in retrieved content.
+- Prevention of unauthorized access to unrelated files.
+- Differences between instruction-based restrictions and enforced isolation.
+- Risks of publishing credentials or session links.
+
+Record what was actually tested and distinguish it from recommended future safeguards.
+
+Do not perform destructive or unauthorized security tests.
+
+Liat will integrate these findings into the final project safety documentation.
+
+### 11. Livnat's personal reflection input
+
+Prepare a short factual summary for Livnat containing:
+
+- What she implemented.
+- What she learned from using Graphify.
+- What she observed during Remote Control.
+- What she observed during agent communication.
+- Any unexpected behavior.
+- Actual difficulties and limitations.
+
+Do not invent personal feelings or learning experiences.
+
+Do not write the final reflection on behalf of the students.
+
+Provide three short questions Livnat can answer herself to contribute her own personal insights to the shared reflection.
+
+### 12. Documentation
+
+Create:
+
+`kg-b/REMOTE_CONTROL_AND_AGENTS.md`
+
+Write in Hebrew.
+
+Include:
+
+- Actual Claude Code version.
+- Demonstration scope.
+- Remote Control outcome.
+- Agent architecture.
+- Communication mechanism.
+- PING-PONG results.
+- Actual factual request and response.
+- Screenshot references.
+- Security findings.
+- Limitations.
+- Fallback mechanism, if used.
+- Distinction between Claude-to-Claude demonstration and actual cross-platform communication.
+
+Update:
+
+`kg-b/CONTRIBUTION.md`
+
+Record only activities actually performed.
+
+Save the complete current prompt under:
+
+`prompts/livnat/02_remote_control_and_agents.txt`
+
+Mark any privacy-related redactions.
+
+Do not modify shared README.md, PRD.md, PROMPTS.md or COLLABORATION.md unnecessarily.
+
+Liat will perform the final integration of the shared documentation.
+
+### 13. GitHub publication
+
+Livnat authorizes publication of her own demonstration evidence and documentation.
+
+Check whether the original personal branch and Pull Request remain open.
+
+If the original PR remains open:
+
+- Commit the additional contribution to the existing branch.
+- Push and verify that the existing Pull Request includes the changes.
+
+If the original PR has already been merged:
+
+- Create a new branch from the current main:
+  `livnat/remote-control-agent-demo`
+- Commit the reviewed contribution.
+- Push the branch.
+- Create a concise follow-up Pull Request.
+
+Verify the actual Git author identity.
+
+Inspect all changes before staging.
+
+Ensure that no credentials, private account information or sensitive remote-session details are published.
+
+Suggested commit message:
+
+`Demonstrate Claude Remote Control and genuine agent communication`
+
+Request review from liatkaf where supported.
+
+Do not force-push.
+
+Do not push directly to main.
+
+Do not merge the Pull Request.
+
+### 14. Scope boundaries
+
+Do not:
+
+- Reimplement Liat's KG-A.
+- Modify the published countries workbook.
+- Modify the original knowledge graphs.
+- Conduct the formal token comparison.
+- Calculate the final break-even threshold.
+- Produce the final combined research answer.
+- Claim native Codex-to-Claude communication was demonstrated unless it actually occurred.
+- Complete the final shared reflection on behalf of the students.
+- Claim that unverified lecturer requirements were satisfied.
+
+Liat will complete these remaining shared project responsibilities.
+
+### 15. Final report
+
+Return a structured report in English containing:
+
+A. Verified workspace and graph versions.
+
+B. Remote Control:
+- Actual method.
+- Successful or failed connection.
+- Actual remote question and response.
+- Screenshot URL.
+- Any limitations.
+
+C. Agent communication:
+- Actual agent architecture.
+- Communication mechanism.
+- PING-PONG result.
+- Factual request and response.
+- Source verification.
+- Technical isolation status.
+- Fallback usage, if applicable.
+
+D. Security findings.
+
+E. Factual reflection input and three questions for Livnat.
+
+F. Documentation and evidence created.
+
+G. GitHub publication:
+- Commit hash.
+- Actual author.
+- Branch.
+- Push verification.
+- Pull Request URL.
+
+H. Remaining limitations and handoff instructions for Liat.
+
+Return one accurate final decision:
+
+- GO — REMOTE CONTROL AND AGENT COMMUNICATION DEMONSTRATED AND PUBLISHED.
+- PARTIAL — DEMONSTRATION COMPLETED WITH DOCUMENTED LIMITATIONS.
+- NO-GO — MATERIAL DEMONSTRATION OR PUBLICATION BLOCKER.
+
+Execute all feasible tasks now. Do not stop after presenting a plan.

@@ -1,0 +1,20 @@
+$ graphify query "How many Nobel laureates does Israel have according to ByCountry?" --seed "Israel" --depth 1 --budget 20000
+Graph: graphify-out/graph.json (548 nodes) | Traversal: BFS depth=1 | Start (given): ['Israel'] | 11 nodes found
+NODE Israel: 14 Nobel laureates (ByCountry, 1901 to source update) [src=graphify-out/converted/nobel_622da880.md loc=ByCountry row 16 community=Chemistry laureates, Japan]
+EDGE Israel: 14 Nobel laureates (ByCountry, 1901 to source update) --references [EXTRACTED]--> Israel at=graphify-out/converted/nobel_622da880.md:ByCountry row 16
+
+$ graphify query "How many Nobel laureates does United States have according to ByCountry?" --seed "United States" --depth 1 --budget 20000
+Graph: graphify-out/graph.json (548 nodes) | Traversal: BFS depth=1 | Start (given): ['United States'] | 174 nodes found
+NODE United States: 426 Nobel laureates (ByCountry, 1901 to source update) [src=graphify-out/converted/nobel_622da880.md loc=ByCountry row 1 community=ByCountry sheet hub]
+EDGE United States: 426 Nobel laureates (ByCountry, 1901 to source update) --references [EXTRACTED]--> United States at=graphify-out/converted/nobel_622da880.md:ByCountry row 1
+
+$ graphify query "How many Nobel laureates does Canada have according to ByCountry?" --seed "Canada" --depth 1 --budget 20000
+Graph: graphify-out/graph.json (548 nodes) | Traversal: BFS depth=1 | Start (given): ['Canada'] | 13 nodes found
+NODE Canada: 30 Nobel laureates (ByCountry, 1901 to source update) [src=graphify-out/converted/nobel_622da880.md loc=ByCountry row 8 community=Canada and 2026 laureates]
+EDGE Canada: 30 Nobel laureates (ByCountry, 1901 to source update) --references [EXTRACTED]--> Canada at=graphify-out/converted/nobel_622da880.md:ByCountry row 8
+
+$ graphify query "How many Nobel laureates does India have according to ByCountry?" --seed "India" --depth 1 --budget 20000
+Graph: graphify-out/graph.json (548 nodes) | Traversal: BFS depth=1 | Start (given): ['India'] | 3 nodes found
+NODE India: 13 Nobel laureates (ByCountry, 1901 to source update) [src=graphify-out/converted/nobel_622da880.md loc=ByCountry row 19 community=Peace laureates and small countries]
+EDGE India: 13 Nobel laureates (ByCountry, 1901 to source update) --references [EXTRACTED]--> India at=graphify-out/converted/nobel_622da880.md:ByCountry row 19
+

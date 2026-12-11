@@ -1,0 +1,240 @@
+{
+  "label": "representative_agent_a_only",
+  "runtime_seconds": 49.98582390000229,
+  "request": {
+    "protocol_version": "1.0",
+    "request_id": "formal-agent-a-01",
+    "operation": "lookup",
+    "countries": [
+      "Saint Lucia",
+      "Iceland",
+      "Sweden"
+    ],
+    "fields": [
+      "population",
+      "population_reference_date"
+    ]
+  },
+  "response": {
+    "protocol_version": "1.0",
+    "request_id": "formal-agent-a-01",
+    "agent_id": "country-expert-a",
+    "operation": "lookup",
+    "requested_country": null,
+    "canonical_country": null,
+    "entity_scope": null,
+    "status": "ok",
+    "facts": {},
+    "provenance": [],
+    "warnings": [],
+    "candidates": [],
+    "results": [
+      {
+        "protocol_version": "1.0",
+        "request_id": "formal-agent-a-01",
+        "agent_id": "country-expert-a",
+        "operation": "lookup",
+        "requested_country": "Saint Lucia",
+        "canonical_country": "Saint Lucia",
+        "entity_scope": "unknown",
+        "status": "ok",
+        "facts": {
+          "population": {
+            "value": 184100,
+            "unit": "people",
+            "reference_date": "1 Jul 2023",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 180,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          },
+          "population_reference_date": {
+            "value": "1 Jul 2023",
+            "unit": null,
+            "reference_date": "1 Jul 2023",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 180,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          }
+        },
+        "provenance": [
+          {
+            "graph": "kg-a/graphify-out/graph.json",
+            "workbook": "countries.xlsx",
+            "sheet": "Population",
+            "row": 180,
+            "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "source_row": 2,
+            "retrieved": "2026-12-09"
+          }
+        ],
+        "warnings": [
+          "entity_scope_not_verified"
+        ],
+        "candidates": []
+      },
+      {
+        "protocol_version": "1.0",
+        "request_id": "formal-agent-a-01",
+        "agent_id": "country-expert-a",
+        "operation": "lookup",
+        "requested_country": "Iceland",
+        "canonical_country": "Iceland",
+        "entity_scope": "unknown",
+        "status": "ok",
+        "facts": {
+          "population": {
+            "value": 397710,
+            "unit": "people",
+            "reference_date": "30 Sep 2026",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 94,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          },
+          "population_reference_date": {
+            "value": "30 Sep 2026",
+            "unit": null,
+            "reference_date": "30 Sep 2026",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 94,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          }
+        },
+        "provenance": [
+          {
+            "graph": "kg-a/graphify-out/graph.json",
+            "workbook": "countries.xlsx",
+            "sheet": "Population",
+            "row": 94,
+            "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "source_row": 2,
+            "retrieved": "2026-12-09"
+          }
+        ],
+        "warnings": [
+          "entity_scope_not_verified"
+        ],
+        "candidates": []
+      },
+      {
+        "protocol_version": "1.0",
+        "request_id": "formal-agent-a-01",
+        "agent_id": "country-expert-a",
+        "operation": "lookup",
+        "requested_country": "Sweden",
+        "canonical_country": "Sweden",
+        "entity_scope": "unknown",
+        "status": "ok",
+        "facts": {
+          "population": {
+            "value": 10623148,
+            "unit": "people",
+            "reference_date": "31 Oct 2026",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 205,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          },
+          "population_reference_date": {
+            "value": "31 Oct 2026",
+            "unit": null,
+            "reference_date": "31 Oct 2026",
+            "source": {
+              "graph": "kg-a/graphify-out/graph.json",
+              "workbook": "countries.xlsx",
+              "sheet": "Population",
+              "row": 205,
+              "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+              "source_row": 2,
+              "retrieved": "2026-12-09"
+            }
+          }
+        },
+        "provenance": [
+          {
+            "graph": "kg-a/graphify-out/graph.json",
+            "workbook": "countries.xlsx",
+            "sheet": "Population",
+            "row": 205,
+            "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "source_row": 2,
+            "retrieved": "2026-12-09"
+          }
+        ],
+        "warnings": [
+          "entity_scope_not_verified"
+        ],
+        "candidates": []
+      }
+    ]
+  },
+  "telemetry": {
+    "run_kind": "independent_codex_cli",
+    "request_id": "formal-agent-a-01",
+    "request": {
+      "protocol_version": "1.0",
+      "request_id": "formal-agent-a-01",
+      "operation": "lookup",
+      "fields": [
+        "population",
+        "population_reference_date"
+      ],
+      "countries": [
+        "Saint Lucia",
+        "Iceland",
+        "Sweden"
+      ]
+    },
+    "status": "ok",
+    "observed_events": [
+      "thread.started",
+      "turn.completed"
+    ],
+    "observed_tool": {
+      "server": "country_graph_a",
+      "name": "lookup",
+      "status": "completed"
+    },
+    "observed_response": "{\n  \"protocol_version\": \"1.0\",\n  \"request_id\": \"formal-agent-a-01\",\n  \"agent_id\": \"country-expert-a\",\n  \"operation\": \"lookup\",\n  \"requested_country\": null,\n  \"canonical_country\": null,\n  \"entity_scope\": null,\n  \"status\": \"ok\",\n  \"facts\": {},\n  \"provenance\": [],\n  \"warnings\": [],\n  \"candidates\": [],\n  \"results\": [\n    {\n      \"protocol_version\": \"1.0\",\n      \"request_id\": \"formal-agent-a-01\",\n      \"agent_id\": \"country-expert-a\",\n      \"operation\": \"lookup\",\n      \"requested_country\": \"Saint Lucia\",\n      \"canonical_country\": \"Saint Lucia\",\n      \"entity_scope\": \"unknown\",\n      \"status\": \"ok\",\n      \"facts\": {\n        \"population\": {\n          \"value\": 184100,\n          \"unit\": \"people\",\n          \"reference_date\": \"1 Jul 2023\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 180,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        },\n        \"population_reference_date\": {\n          \"value\": \"1 Jul 2023\",\n          \"unit\": null,\n          \"reference_date\": \"1 Jul 2023\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 180,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        }\n      },\n      \"provenance\": [\n        {\n          \"graph\": \"kg-a/graphify-out/graph.json\",\n          \"workbook\": \"countries.xlsx\",\n          \"sheet\": \"Population\",\n          \"row\": 180,\n          \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n          \"source_row\": 2,\n          \"retrieved\": \"2026-12-09\"\n        }\n      ],\n      \"warnings\": [\"entity_scope_not_verified\"],\n      \"candidates\": []\n    },\n    {\n      \"protocol_version\": \"1.0\",\n      \"request_id\": \"formal-agent-a-01\",\n      \"agent_id\": \"country-expert-a\",\n      \"operation\": \"lookup\",\n      \"requested_country\": \"Iceland\",\n      \"canonical_country\": \"Iceland\",\n      \"entity_scope\": \"unknown\",\n      \"status\": \"ok\",\n      \"facts\": {\n        \"population\": {\n          \"value\": 397710,\n          \"unit\": \"people\",\n          \"reference_date\": \"30 Sep 2026\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 94,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        },\n        \"population_reference_date\": {\n          \"value\": \"30 Sep 2026\",\n          \"unit\": null,\n          \"reference_date\": \"30 Sep 2026\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 94,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        }\n      },\n      \"provenance\": [\n        {\n          \"graph\": \"kg-a/graphify-out/graph.json\",\n          \"workbook\": \"countries.xlsx\",\n          \"sheet\": \"Population\",\n          \"row\": 94,\n          \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n          \"source_row\": 2,\n          \"retrieved\": \"2026-12-09\"\n        }\n      ],\n      \"warnings\": [\"entity_scope_not_verified\"],\n      \"candidates\": []\n    },\n    {\n      \"protocol_version\": \"1.0\",\n      \"request_id\": \"formal-agent-a-01\",\n      \"agent_id\": \"country-expert-a\",\n      \"operation\": \"lookup\",\n      \"requested_country\": \"Sweden\",\n      \"canonical_country\": \"Sweden\",\n      \"entity_scope\": \"unknown\",\n      \"status\": \"ok\",\n      \"facts\": {\n        \"population\": {\n          \"value\": 10623148,\n          \"unit\": \"people\",\n          \"reference_date\": \"31 Oct 2026\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 205,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        },\n        \"population_reference_date\": {\n          \"value\": \"31 Oct 2026\",\n          \"unit\": null,\n          \"reference_date\": \"31 Oct 2026\",\n          \"source\": {\n            \"graph\": \"kg-a/graphify-out/graph.json\",\n            \"workbook\": \"countries.xlsx\",\n            \"sheet\": \"Population\",\n            \"row\": 205,\n            \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n            \"source_row\": 2,\n            \"retrieved\": \"2026-12-09\"\n          }\n        }\n      },\n      \"provenance\": [\n        {\n          \"graph\": \"kg-a/graphify-out/graph.json\",\n          \"workbook\": \"countries.xlsx\",\n          \"sheet\": \"Population\",\n          \"row\": 205,\n          \"source_url\": \"https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population\",\n          \"source_row\": 2,\n          \"retrieved\": \"2026-12-09\"\n        }\n      ],\n      \"warnings\": [\"entity_scope_not_verified\"],\n      \"candidates\": []\n    }\n  ]\n}",
+    "usage": {
+      "input_tokens": 35757,
+      "cached_input_tokens": 31232,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1469,
+      "reasoning_output_tokens": 0
+    },
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "low",
+    "sandbox": "read-only",
+    "ephemeral": true,
+    "approval_reviewer": "auto_review"
+  }
+}

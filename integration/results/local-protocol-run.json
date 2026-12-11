@@ -1,0 +1,100 @@
+{
+  "command": "python -B integration/research.py integrated",
+  "request_id": "ce77108593334268adc05b1bd9e24f1b",
+  "status": "partial",
+  "agent_a_mode": "deterministic",
+  "methodology": "Wikipedia ByCountry Summary (oldid 1387815793), 1901–last update; laureates, not prizes",
+  "ranked_count": 77,
+  "excluded": [
+    {
+      "entity": "Russia/USSR",
+      "reason": "scope_historical"
+    },
+    {
+      "entity": "Taiwan",
+      "reason": "missing_laureate_count"
+    },
+    {
+      "entity": "Faroe Islands",
+      "reason": "scope_territory"
+    },
+    {
+      "entity": "Hong Kong",
+      "reason": "scope_territory"
+    },
+    {
+      "entity": "Tibet",
+      "reason": "scope_territory"
+    },
+    {
+      "entity": "Yugoslavia",
+      "reason": "scope_historical"
+    }
+  ],
+  "unmatched": [],
+  "verified_matches_reference": true,
+  "compared": [
+    "all 77 ranks, counts, populations, dates, rates and Nobel references",
+    "all 77 population sheet, row, source URL, source row and retrieval dates",
+    "all six exclusions and their reasons"
+  ],
+  "exchanges": {
+    "kg_b": {
+      "request_id": "9af1ee9791214120b4a30d397b618bee",
+      "status": "received",
+      "elapsed_ms": 3360
+    },
+    "agent_a": [
+      {
+        "request_id": "4452dca28c4e439187fb550eb70afa2a",
+        "status": "received",
+        "elapsed_ms": 22406
+      },
+      {
+        "request_id": "ea9733d6d8cd4dc2a5f90fa3b5d0f856",
+        "status": "received",
+        "elapsed_ms": 22891
+      },
+      {
+        "request_id": "039fbc3c4e0e478e8f404b09aafde694",
+        "status": "received",
+        "elapsed_ms": 22922
+      },
+      {
+        "request_id": "a4aa8d6876224500bc58e2539d1c18fc",
+        "status": "received",
+        "elapsed_ms": 31015
+      },
+      {
+        "request_id": "ee3d09e5f229454da0c500c8b444cadd",
+        "status": "received",
+        "elapsed_ms": 35329
+      },
+      {
+        "request_id": "ed392f770ada464283dc2132b3a25670",
+        "status": "received",
+        "elapsed_ms": 30609
+      },
+      {
+        "request_id": "25a8f89e587143a0b263f3a3f325ac8d",
+        "status": "received",
+        "elapsed_ms": 25859
+      },
+      {
+        "request_id": "f52df1295aec44f8a26697b0f226db91",
+        "status": "received",
+        "elapsed_ms": 27000
+      },
+      {
+        "request_id": "d5dabe6007d347209197972ffcc22af3",
+        "status": "received",
+        "elapsed_ms": 23657
+      },
+      {
+        "request_id": "257872a213214edb869f382f26686ec5",
+        "status": "received",
+        "elapsed_ms": 14063
+      }
+    ]
+  }
+}

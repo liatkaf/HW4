@@ -1,0 +1,38 @@
+PASS sheets = ['ByCountry', 'Laureates', 'ByCategory', 'Sources']
+PASS ByCountry header ['Country', 'Laureates']
+PASS ByCountry table ['tblByCountry'] A1:B84
+     ByCountry: 83 data rows
+PASS Laureates header ['Name', 'Year', 'Category', 'Country']
+PASS Laureates table ['tblLaureates'] A1:D378
+     Laureates: 377 data rows
+PASS ByCategory header ['Category', 'Count']
+PASS ByCategory table ['tblByCategory'] A1:B7
+     ByCategory: 6 data rows
+PASS Sources header ['Sheet', 'URL', 'Retrieved']
+PASS Sources table ['tblSources'] A1:C9
+     Sources: 8 data rows
+PASS ByCountry.Laureates int or empty
+     empty ByCountry values: ['Taiwan']
+PASS Laureates.Year int
+PASS ByCategory.Count int
+PASS Laureates years 2000-2026 complete
+     multi-country laureate awards: 44; e.g. [(('Francis Halzen', 2026, 'Physics'), ['Belgium', 'United States']), (('Anne Carson', 2026, 'Literature'), ['Canada', 'Iceland']), (('Omar M. Yaghi', 2025, 'Chemistry'), ['Jordan', 'Saudi Arabia', 'United States'])]
+     distinct laureate awards 2000+: 330; rows with empty Country: 10
+PASS Israel and United States in ByCountry
+PASS ByCountry equals pinned source table (all rows)
+     source row 'Israel': '14' -> workbook 14
+     source row 'United States': '426 (429)' -> workbook 426
+     source row 'Germany': '116' -> workbook 116
+     source listing (Israel): Joel Mokyr, born in the Netherlands, Economics, 2025
+     source listing (Israel): Joshua Angrist, born in the United States, Economics, 2021
+     source listing (Israel): Arieh Warshel, Chemistry, 2013
+     ByCountry: 83 names, 3 without exact tblInfo match
+       - Russia/USSR: Historical state (Russian Empire / Soviet Union / Russia combined in source)
+       - Tibet: Distinct territory (no tblInfo entry)
+       - Yugoslavia: Historical state
+     Laureates: 49 names, 2 without exact tblInfo match
+       - China, Republic of: Ambiguous affiliation (pre-1949 Republic of China vs. Taiwan)
+       - Russia/USSR: Historical state (Russian Empire / Soviet Union / Russia combined in source)
+     aliases applied: {'Czechia': 'Czech Republic', 'East Timor': 'Timor-Leste', 'Myanmar (Burma)': 'Myanmar', 'Congo, Democratic Republic': 'Democratic Republic of the Congo', "China, People's Republic of": 'China', 'Russia/ USSR': 'Russia/USSR', 'Russia and Soviet Union': 'Russia/USSR'}
+PASS countries.xlsx unchanged, SHA-256 617ce14ab2a6714a7b947a50df25ec2da2125070547306b86b21cefbb6f57f15
+RESULT: ALL CHECKS PASSED

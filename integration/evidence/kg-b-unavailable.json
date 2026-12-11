@@ -1,0 +1,1 @@
+{"protocol_version": "1.0", "request_id": "91fa248f2e774b88a4f9ca086c14de11", "synthetic": false, "ranking": [], "excluded": [], "unmatched": [], "warnings": [], "status": "kg_b_unavailable", "missing": ["kg-b/nobel.xlsx", "kg-b/build_nobel.py", "kg-b/graphify-out/graph.json", "reviewed_counting_methodology", "configured_kg_b_adapter"], "exchange_log": []}

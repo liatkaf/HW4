@@ -1,0 +1,11 @@
+Independent read-only ranking and exact direct vs Graphify checks.
+Command-equivalent: python -B integration/verify_research.py
+Exit: 0
+
+test_exact_primary_ranking_from_both_artifact_paths (verify_research.CombinedResearchTests.test_exact_primary_ranking_from_both_artifact_paths) ... ok
+test_published_territory_sensitivity_matches_independent_reference (verify_research.CombinedResearchTests.test_published_territory_sensitivity_matches_independent_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 13.158s
+
+OK

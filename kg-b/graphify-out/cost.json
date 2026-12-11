@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-09T16:02:32.642420+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 1,
+      "telemetry_note": "Graphify's input/output fields are 0 because the Claude Code Agent tool reported only a total token figure per extraction subagent, not an input/output split. Measured totals are below.",
+      "measured_subagent_total_tokens": {
+        "chunk_01": 80252,
+        "chunk_02": 67601,
+        "chunk_03": 79293,
+        "sum": 227146,
+        "scope": "3 parallel general-purpose extraction subagents (Claude Code Agent tool usage.subagent_tokens), excludes the orchestrating session",
+        "cached_tokens": "not reported",
+        "model": "inherited from orchestrating session (Claude Opus 5.5)"
+      }
+    }
+  ],
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "discarded_runs": [
+    {
+      "description": "first single-agent extraction with the unmodified prompt; produced 25 nodes, discarded before build",
+      "measured_subagent_total_tokens": 85657
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+# HW4 — Capture and Publish Authentic KG-A Visual Evidence
+
+Repository: https://github.com/liatkaf/HW4
+
+Project root: `[REDACTED: local machine path]`
+
+Branch: `liat/kg-a-countries`
+
+Existing Pull Request: https://github.com/liatkaf/HW4/pull/1
+
+## Objective
+
+Independently capture an authentic screenshot of the existing KG-A interactive knowledge graph and publish it as visual evidence in the shared GitHub project.
+
+Do not require Liat to manually save or upload an image.
+
+## Tasks
+
+1. Verify the current repository, branch, Git identity and working tree.
+
+2. Open the existing interactive graph:
+
+`kg-a/graphify-out/graph.html`
+
+3. Use an available browser automation or screenshot capture mechanism to capture the actual rendered graph in Chrome.
+
+4. Ensure the screenshot clearly displays:
+   - The complete knowledge graph.
+   - Nodes and relationships.
+   - The interactive sidebar.
+   - The graph statistics.
+   - Dark mode, preferably.
+   - 1,344 nodes.
+   - 2,364 edges.
+   - 276 communities.
+
+5. Save the authentic screenshot as:
+
+`screenshots/liat/01_kg_a_graph.png`
+
+6. Inspect the captured image and verify that it is readable, correctly rendered and contains no private information.
+
+7. Update README.md in Hebrew and embed the screenshot in the KG-A section using a relative Markdown image link.
+
+Use the following caption:
+
+**גרף הידע KG-A – מאגר המדינות**
+
+גרף הידע שנוצר באמצעות Graphify מתוך countries.xlsx כולל 1,344 צמתים, 2,364 קשרים ו־276 קהילות. צילום המסך מציג את הגרף האינטראקטיבי כפי שהוצג בפועל בדפדפן.
+
+8. Update:
+   - `kg-a/GRAPH_VALIDATION.md`
+   - `PROMPTS.md`
+   - `COLLABORATION.md`
+   - `PRD.md`, where relevant to visual evidence acceptance criteria.
+
+9. Preserve this prompt in `prompts/liat/04_kg_a_visual_evidence.txt`, marking any privacy-related redactions.
+
+10. Verify all new documentation links and screenshot references.
+
+11. Commit the reviewed changes under Liat's verified Git identity.
+
+Suggested commit message:
+
+`Capture and publish authentic KG-A visualization evidence`
+
+12. Push to `liat/kg-a-countries`.
+
+13. Verify that existing Pull Request #1 includes the new commit and that the screenshot appears in the published README.
+
+## Constraints
+
+- Execute all feasible tasks autonomously.
+- Do not ask conversational questions.
+- Do not request manual screenshot capture unless all supported automated capture mechanisms fail.
+- Do not regenerate or modify the knowledge graph.
+- Do not modify the Excel dataset.
+- Do not generate artificial screenshots.
+- Do not modify Livnat's files or KG-B.
+- Do not install unnecessary software.
+- Do not bypass security protections.
+- Respect system-enforced permission requests.
+- Do not create a duplicate Pull Request.
+- Do not merge the Pull Request.
+- Do not push directly to main.
+
+## Final report
+
+Provide:
+
+- Actual screenshot capture method.
+- Screenshot path and file size.
+- Visual verification results.
+- Updated documentation files.
+- Actual commit hash.
+- Verified push status.
+- Published screenshot URL.
+- Updated README URL.
+- Pull Request status.
+- Any remaining limitations.
+
+Execute the complete workflow now. Do not stop after presenting a plan.

@@ -1,0 +1,112 @@
+{
+  "calibration": {
+    "condition": "calibration",
+    "run": 1,
+    "input_tokens": 18620,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 18628
+  },
+  "runs": [
+    {
+      "condition": "direct",
+      "run": 1,
+      "input_tokens": 52572,
+      "cached_input_tokens": 45184,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 152,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 52724,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "condition": "graph",
+      "run": 1,
+      "input_tokens": 53615,
+      "cached_input_tokens": 48768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 163,
+      "reasoning_output_tokens": 16,
+      "total_tokens": 53778,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "condition": "direct",
+      "run": 2,
+      "input_tokens": 52568,
+      "cached_input_tokens": 48768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 146,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 52714,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "condition": "graph",
+      "run": 2,
+      "input_tokens": 53575,
+      "cached_input_tokens": 48768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 152,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 53727,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "condition": "direct",
+      "run": 3,
+      "input_tokens": 52570,
+      "cached_input_tokens": 38528,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 148,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 52718,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "condition": "graph",
+      "run": 3,
+      "input_tokens": 53579,
+      "cached_input_tokens": 48768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 145,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 53724,
+      "exact_checks": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "means": {
+    "direct": 52718.666666666664,
+    "graph": 53743
+  },
+  "saving_tokens": -1024.3333333333358,
+  "saving_percent": -1.943018285743195,
+  "workbook_sha256": "617ce14ab2a6714a7b947a50df25ec2da2125070547306b86b21cefbb6f57f15",
+  "graph_sha256": "6a93986b6e7df9712be46c5444ebc187a8b0dbb91e2c70b5c4b873c347b193a4"
+}

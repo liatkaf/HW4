@@ -1,0 +1,14 @@
+nodes=548 edges=1552 communities=49 components=1 isolates=0
+node kinds: {'source': 8, 'award': 330, 'category': 6, 'country': 84, 'year': 27, 'bycountry': 83, 'sheet': 4, 'bycategory': 6}
+file_type: {'concept': 544, 'document': 4}
+relations: {'cites': 9, 'references': 1543}
+confidence: {'EXTRACTED': 1550, 'INFERRED': 2}
+top degree: [('Sheet: Laureates', 334), ('United States', 173), ('Sheet: ByCountry', 86), ('Physics', 73), ('Chemistry', 71), ('Physiology or Medicine', 67), ('Economic Sciences', 58), ('United Kingdom', 43)]
+ByCountry: workbook 83 vs graph 83 value nodes; mismatches: {}
+awards: workbook 330 vs graph 330; missing in graph: []; extra: []
+laureate-country rows: workbook 377 vs graph 377; diff wb-g=[] g-wb=[]
+multi-country awards in graph: 44
+years covered: 2000 - 2026 count 27
+categories: {'Peace': 38, 'Economic Sciences': 57, 'Chemistry': 70, 'Physiology or Medicine': 66, 'Physics': 72, 'Literature': 27}
+source nodes with URL: 8 of 8
+2000+ awards per country (graph): Israel 9 United States 172 Canada 11

@@ -1,0 +1,1582 @@
+{
+  "methodology": "Wikipedia ByCountry Summary (oldid 1387815793), 1901–last update; laureates, not prizes",
+  "records": [
+    {
+      "nobel_entity": "United States",
+      "canonical_population_entity": "United States",
+      "scope": "country",
+      "count": 426,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B2 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 229,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 15,
+      "territory_sensitivity_rank": 16,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "United Kingdom",
+      "canonical_population_entity": "United Kingdom",
+      "scope": "country",
+      "count": 143,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B3 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 228,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 9,
+      "territory_sensitivity_rank": 10,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Germany",
+      "canonical_population_entity": "Germany",
+      "scope": "country",
+      "count": 116,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B4 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 78,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 13,
+      "territory_sensitivity_rank": 14,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "France",
+      "canonical_population_entity": "France",
+      "scope": "country",
+      "count": 78,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B5 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 73,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 17,
+      "territory_sensitivity_rank": 18,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Japan",
+      "canonical_population_entity": "Japan",
+      "scope": "country",
+      "count": 34,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B6 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 105,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 33,
+      "territory_sensitivity_rank": 34,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Sweden",
+      "canonical_population_entity": "Sweden",
+      "scope": "country",
+      "count": 34,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B7 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 205,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 3,
+      "territory_sensitivity_rank": 4,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Russia/USSR",
+      "canonical_population_entity": null,
+      "scope": "historical",
+      "count": 30,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B8 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": null,
+      "primary_rank": null,
+      "territory_sensitivity_rank": null,
+      "exclusion": {
+        "entity": "Russia/USSR",
+        "reason": "scope_historical",
+        "detail": "Historical mixed entity; no compatible population denominator"
+      }
+    },
+    {
+      "nobel_entity": "Canada",
+      "canonical_population_entity": "Canada",
+      "scope": "country",
+      "count": 30,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B9 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 39,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 23,
+      "territory_sensitivity_rank": 24,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Switzerland",
+      "canonical_population_entity": "Switzerland",
+      "scope": "country",
+      "count": 27,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B10 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 206,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 4,
+      "territory_sensitivity_rank": 5,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Austria",
+      "canonical_population_entity": "Austria",
+      "scope": "country",
+      "count": 25,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B11 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 15,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 6,
+      "territory_sensitivity_rank": 7,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Netherlands",
+      "canonical_population_entity": "Netherlands",
+      "scope": "country",
+      "count": 22,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B12 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 146,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 16,
+      "territory_sensitivity_rank": 17,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Italy",
+      "canonical_population_entity": "Italy",
+      "scope": "country",
+      "count": 21,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B13 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 102,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 32,
+      "territory_sensitivity_rank": 33,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Poland",
+      "canonical_population_entity": "Poland",
+      "scope": "country",
+      "count": 19,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B14 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 169,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 30,
+      "territory_sensitivity_rank": 31,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Hungary",
+      "canonical_population_entity": "Hungary",
+      "scope": "country",
+      "count": 16,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B15 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 93,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 11,
+      "territory_sensitivity_rank": 12,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Australia",
+      "canonical_population_entity": "Australia",
+      "scope": "country",
+      "count": 15,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B16 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 14,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 29,
+      "territory_sensitivity_rank": 30,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Israel",
+      "canonical_population_entity": "Israel",
+      "scope": "country",
+      "count": 14,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B17 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 101,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 14,
+      "territory_sensitivity_rank": 15,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Denmark",
+      "canonical_population_entity": "Denmark",
+      "scope": "country",
+      "count": 14,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B18 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 57,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 8,
+      "territory_sensitivity_rank": 9,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Norway",
+      "canonical_population_entity": "Norway",
+      "scope": "country",
+      "count": 14,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B19 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 158,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 7,
+      "territory_sensitivity_rank": 8,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "India",
+      "canonical_population_entity": "India",
+      "scope": "country",
+      "count": 13,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B20 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 95,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 69,
+      "territory_sensitivity_rank": 71,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Belgium",
+      "canonical_population_entity": "Belgium",
+      "scope": "country",
+      "count": 12,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B21 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 22,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 19,
+      "territory_sensitivity_rank": 20,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "South Africa",
+      "canonical_population_entity": "South Africa",
+      "scope": "country",
+      "count": 12,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B22 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 197,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 38,
+      "territory_sensitivity_rank": 39,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Ireland",
+      "canonical_population_entity": "Ireland",
+      "scope": "country",
+      "count": 11,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B23 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 99,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 10,
+      "territory_sensitivity_rank": 11,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Spain",
+      "canonical_population_entity": "Spain",
+      "scope": "country",
+      "count": 8,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B24 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 201,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 43,
+      "territory_sensitivity_rank": 44,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Ukraine",
+      "canonical_population_entity": "Ukraine",
+      "scope": "country",
+      "count": 7,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B25 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 226,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 34,
+      "territory_sensitivity_rank": 35,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Belarus",
+      "canonical_population_entity": "Belarus",
+      "scope": "country",
+      "count": 6,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B26 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 21,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 24,
+      "territory_sensitivity_rank": 25,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Czech Republic",
+      "canonical_population_entity": "Czech Republic",
+      "scope": "country",
+      "count": 6,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B27 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 55,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 26,
+      "territory_sensitivity_rank": 27,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Egypt",
+      "canonical_population_entity": "Egypt",
+      "scope": "country",
+      "count": 6,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B28 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 62,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 53,
+      "territory_sensitivity_rank": 55,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Taiwan",
+      "canonical_population_entity": "Taiwan",
+      "scope": "country",
+      "count": null,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B29 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 209,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": null,
+      "territory_sensitivity_rank": null,
+      "exclusion": {
+        "entity": "Taiwan",
+        "reason": "missing_laureate_count",
+        "detail": "The original source provides a range (1–6), not an exact laureate count"
+      }
+    },
+    {
+      "nobel_entity": "Argentina",
+      "canonical_population_entity": "Argentina",
+      "scope": "country",
+      "count": 5,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B30 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 11,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 46,
+      "territory_sensitivity_rank": 48,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Finland",
+      "canonical_population_entity": "Finland",
+      "scope": "country",
+      "count": 5,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B31 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 72,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 21,
+      "territory_sensitivity_rank": 22,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Romania",
+      "canonical_population_entity": "Romania",
+      "scope": "country",
+      "count": 4,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B32 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 174,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 35,
+      "territory_sensitivity_rank": 36,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "China",
+      "canonical_population_entity": "China",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B33 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 44,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 77,
+      "territory_sensitivity_rank": 79,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Iceland",
+      "canonical_population_entity": "Iceland",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B34 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 94,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 2,
+      "territory_sensitivity_rank": 3,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Lithuania",
+      "canonical_population_entity": "Lithuania",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B35 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 121,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 18,
+      "territory_sensitivity_rank": 19,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Mexico",
+      "canonical_population_entity": "Mexico",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B36 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 133,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 63,
+      "territory_sensitivity_rank": 65,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "New Zealand",
+      "canonical_population_entity": "New Zealand",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B37 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 148,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 25,
+      "territory_sensitivity_rank": 26,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "South Korea",
+      "canonical_population_entity": "South Korea",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B38 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 198,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 52,
+      "territory_sensitivity_rank": 54,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Turkey",
+      "canonical_population_entity": "Turkey",
+      "scope": "country",
+      "count": 3,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B39 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 220,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 56,
+      "territory_sensitivity_rank": 58,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Algeria",
+      "canonical_population_entity": "Algeria",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B40 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 5,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 54,
+      "territory_sensitivity_rank": 56,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Chile",
+      "canonical_population_entity": "Chile",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B41 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 43,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 47,
+      "territory_sensitivity_rank": 49,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Colombia",
+      "canonical_population_entity": "Colombia",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B42 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 47,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 55,
+      "territory_sensitivity_rank": 57,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Timor-Leste",
+      "canonical_population_entity": "Timor-Leste",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B43 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 213,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 12,
+      "territory_sensitivity_rank": 13,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Iran",
+      "canonical_population_entity": "Iran",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B44 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 97,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 62,
+      "territory_sensitivity_rank": 64,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Greece",
+      "canonical_population_entity": "Greece",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B45 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 81,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 36,
+      "territory_sensitivity_rank": 37,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Guatemala",
+      "canonical_population_entity": "Guatemala",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B46 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 85,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 45,
+      "territory_sensitivity_rank": 47,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Liberia",
+      "canonical_population_entity": "Liberia",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B47 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 118,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 31,
+      "territory_sensitivity_rank": 32,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Luxembourg",
+      "canonical_population_entity": "Luxembourg",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B48 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 122,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 5,
+      "territory_sensitivity_rank": 6,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Pakistan",
+      "canonical_population_entity": "Pakistan",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B49 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 160,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 73,
+      "territory_sensitivity_rank": 75,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Portugal",
+      "canonical_population_entity": "Portugal",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B50 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 170,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 40,
+      "territory_sensitivity_rank": 41,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Saint Lucia",
+      "canonical_population_entity": "Saint Lucia",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B51 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 180,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 1,
+      "territory_sensitivity_rank": 2,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Tunisia",
+      "canonical_population_entity": "Tunisia",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B52 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 219,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 42,
+      "territory_sensitivity_rank": 43,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Venezuela",
+      "canonical_population_entity": "Venezuela",
+      "scope": "country",
+      "count": 2,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B53 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 234,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 50,
+      "territory_sensitivity_rank": 52,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Azerbaijan",
+      "canonical_population_entity": "Azerbaijan",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B54 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 16,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 48,
+      "territory_sensitivity_rank": 50,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Bangladesh",
+      "canonical_population_entity": "Bangladesh",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B55 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 19,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 74,
+      "territory_sensitivity_rank": 76,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Brazil",
+      "canonical_population_entity": "Brazil",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B56 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 30,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 75,
+      "territory_sensitivity_rank": 77,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Bulgaria",
+      "canonical_population_entity": "Bulgaria",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B57 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 33,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 44,
+      "territory_sensitivity_rank": 45,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Costa Rica",
+      "canonical_population_entity": "Costa Rica",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B58 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 50,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 37,
+      "territory_sensitivity_rank": 38,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Democratic Republic of the Congo",
+      "canonical_population_entity": "Democratic Republic of the Congo",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B59 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 56,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 72,
+      "territory_sensitivity_rank": 74,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Cyprus",
+      "canonical_population_entity": "Cyprus",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B60 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 54,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 20,
+      "territory_sensitivity_rank": 21,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Ethiopia",
+      "canonical_population_entity": "Ethiopia",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B61 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 68,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 70,
+      "territory_sensitivity_rank": 72,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Faroe Islands",
+      "canonical_population_entity": "Faroe Islands",
+      "scope": "territory",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B62 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 70,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": null,
+      "territory_sensitivity_rank": 1,
+      "exclusion": {
+        "entity": "Faroe Islands",
+        "reason": "scope_territory",
+        "detail": "Separate territory; excluded from the countries-only primary ranking"
+      }
+    },
+    {
+      "nobel_entity": "Ghana",
+      "canonical_population_entity": "Ghana",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B63 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 79,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 59,
+      "territory_sensitivity_rank": 61,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Hong Kong",
+      "canonical_population_entity": "Hong Kong",
+      "scope": "territory",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B64 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 92,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": null,
+      "territory_sensitivity_rank": 46,
+      "exclusion": {
+        "entity": "Hong Kong",
+        "reason": "scope_territory",
+        "detail": "Separate territory; excluded from the countries-only primary ranking"
+      }
+    },
+    {
+      "nobel_entity": "Iraq",
+      "canonical_population_entity": "Iraq",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B65 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 98,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 64,
+      "territory_sensitivity_rank": 66,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Jordan",
+      "canonical_population_entity": "Jordan",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B66 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 107,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 49,
+      "territory_sensitivity_rank": 51,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Kenya",
+      "canonical_population_entity": "Kenya",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B67 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 109,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 66,
+      "territory_sensitivity_rank": 68,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Latvia",
+      "canonical_population_entity": "Latvia",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B68 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 115,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 28,
+      "territory_sensitivity_rank": 29,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Lebanon",
+      "canonical_population_entity": "Lebanon",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B69 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 116,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 41,
+      "territory_sensitivity_rank": 42,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "North Macedonia",
+      "canonical_population_entity": "North Macedonia",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B70 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 155,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 27,
+      "territory_sensitivity_rank": 28,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Morocco",
+      "canonical_population_entity": "Morocco",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B71 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 140,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 61,
+      "territory_sensitivity_rank": 63,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Myanmar",
+      "canonical_population_entity": "Myanmar",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B72 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 142,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 65,
+      "territory_sensitivity_rank": 67,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Nigeria",
+      "canonical_population_entity": "Nigeria",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B73 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 151,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 76,
+      "territory_sensitivity_rank": 78,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Palestine",
+      "canonical_population_entity": "Palestine",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B74 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 162,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 39,
+      "territory_sensitivity_rank": 40,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Peru",
+      "canonical_population_entity": "Peru",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B75 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 166,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 58,
+      "territory_sensitivity_rank": 60,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Philippines",
+      "canonical_population_entity": "Philippines",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B76 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 167,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 71,
+      "territory_sensitivity_rank": 73,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Saudi Arabia",
+      "canonical_population_entity": "Saudi Arabia",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B77 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 186,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 60,
+      "territory_sensitivity_rank": 62,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Tanzania",
+      "canonical_population_entity": "Tanzania",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B78 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 211,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 67,
+      "territory_sensitivity_rank": 69,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Tibet",
+      "canonical_population_entity": null,
+      "scope": "territory",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B79 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": null,
+      "primary_rank": null,
+      "territory_sensitivity_rank": null,
+      "exclusion": {
+        "entity": "Tibet",
+        "reason": "scope_territory",
+        "detail": "Territory with no separate KG-A population record"
+      }
+    },
+    {
+      "nobel_entity": "Trinidad and Tobago",
+      "canonical_population_entity": "Trinidad and Tobago",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B80 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 218,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 22,
+      "territory_sensitivity_rank": 23,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Vietnam",
+      "canonical_population_entity": "Vietnam",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B81 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 235,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 68,
+      "territory_sensitivity_rank": 70,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Yemen",
+      "canonical_population_entity": "Yemen",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B82 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 238,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 57,
+      "territory_sensitivity_rank": 59,
+      "exclusion": null
+    },
+    {
+      "nobel_entity": "Yugoslavia",
+      "canonical_population_entity": null,
+      "scope": "historical",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B83 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": null,
+      "primary_rank": null,
+      "territory_sensitivity_rank": null,
+      "exclusion": {
+        "entity": "Yugoslavia",
+        "reason": "scope_historical",
+        "detail": "Historical entity; no compatible population denominator"
+      }
+    },
+    {
+      "nobel_entity": "Zimbabwe",
+      "canonical_population_entity": "Zimbabwe",
+      "scope": "country",
+      "count": 1,
+      "nobel_provenance": "kg-b/nobel.xlsx:ByCountry!B84 | https://en.wikipedia.org/w/index.php?title=List_of_Nobel_laureates_by_country&oldid=1387815793#Summary",
+      "population_provenance": {
+        "file": "kg-a/countries.xlsx",
+        "sheet": "Population",
+        "row": 240,
+        "column": "B",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+        "retrieved": "2026-12-09",
+        "source_row": 2
+      },
+      "primary_rank": 51,
+      "territory_sensitivity_rank": 53,
+      "exclusion": null
+    }
+  ]
+}
