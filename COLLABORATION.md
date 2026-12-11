@@ -43,3 +43,7 @@ Liat הכינה בענף שלה את Country Expert Agent A, חוזה JSON לא�
 ## חלק 2 — סקירת עמיתים ושילוב
 
 נבדקו חמשת ה־commits המקוריים של Livnat בענף `livnat/kg-b-nobel`. היא פרסמה ביקורת על KG-A, וליאת פרסמה ביקורת על KG-B שהצביעה על היסט שורה באסמכתאות, פער בתיאור ספירות הקטגוריה ופרטים מקומיים בראיות המקור. השילוב שומר על ייחוס המחברות דרך merge בענף נפרד. [ביקורת Livnat](https://github.com/liatkaf/HW4/pull/1#issuecomment-7562042307) · [ביקורת Liat](https://github.com/liatkaf/HW4/pull/2#issuecomment-7592172351).
+
+## סגירה לקראת הגשה
+
+Liat הובילה את אימות הדירוג והשוואות המדידה; Livnat הפיקה את KG-B ואת ראיות Claude ו־Remote Control. היסטוריית שני ענפי המקור נשמרת ב־PR #3. פרטי המיסוך מתועדים בדוח הפרטיות. קלט רפלקציה אישי משתי המשתתפות עדיין דרוש. [ביקורת התרומה](integration/LIVNAT_CONTRIBUTION_AUDIT.md) · [רפלקציה](reflection.md) · [בדיקות להגשה](SUBMISSION_CHECKLIST.md).

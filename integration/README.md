@@ -46,3 +46,7 @@ py -3.11 -B -m unittest discover -s integration -v
 ## שילוב התוצרים שפורסמו
 
 דוח הביקורת מזהה את גרסאות המקור ואת מגבלות הנתונים. מדיניות ההתאמה ושקיפות הדירוג מתוארות בקובצי התוצאות. הפרוטוקול הקיים בודק קורלציה וזהות ושומר אסמכתאות. ראיות Livnat מתעדות את החלופה המקומית `claude -p` בין שני תהליכים עצמאיים של Claude. תאימות בזמן ריצה בין Claude ל־Codex נשארת פתוחה. [ביקורת](LIVNAT_CONTRIBUTION_AUDIT.md) · [התאמה](COUNTRY_RECONCILIATION.md) · [תוצאה](../kg-b/combined-answer.md).
+
+## ניווט לתוצר הסופי
+
+[דירוג ההרצאה והרחבת המחקר](../kg-b/combined-answer.md) · [מטריצת דרישות](FINAL_REQUIREMENTS_MATRIX.md) · [בדיקות להגשה](../SUBMISSION_CHECKLIST.md) · [בדיקת פרטיות](PRIVACY_REVIEW.md).

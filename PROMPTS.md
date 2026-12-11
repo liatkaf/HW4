@@ -34,3 +34,7 @@
 ## חלק 2 — ביקורת ושילוב
 
 [ה־prompt המקורי של חלק 2](prompts/liat/07_consolidated_integration_and_experiments.txt) נשמר עם השחרה מסומנת אחת של נתיב המחשב. Livnat פרסמה את [בקשת יצירת מערך Nobel ו־KG-B](prompts/livnat/01_nobel_dataset_and_kg_b.txt) ואת [בקשת Remote Control וה־agents](prompts/livnat/02_remote_control_and_agents.txt) בתרומה המקורית. תוצאות ההרצות וההסתייגויות נשמרו לצד המדידות והאימות, ללא שחזור prompts חסרים. [ממצאי האימות](integration/LIVNAT_CONTRIBUTION_AUDIT.md).
+
+## חלק 3 — עקיבות ואיכות סופית
+
+ההנחיה המקורית נשמרה מתוך הודעת המשתמשת [בקובץ 08](prompts/liat/08_final_consolidation_and_qa.txt). הבדיקה כללה את המצגת המקורית, שחזור מספרי, סקירה עצמאית וסינון פרטי מכונה ומזהי סשן מעותקי ההגשה. [מעקב](integration/PART3_PROGRESS.md).

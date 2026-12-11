@@ -1,0 +1,37 @@
+# מטריצת עקיבות סופית מול הרצאת L07
+
+המיפוי נערך מול קובץ ההרצאה המקורי `L08-RAG-KG-Remote_slides.html` מתוך הארכיון המקומי `L08-RAG-KG-Remote_slides.zip`. כותרת השיעור בתוך הקובץ מסומנת L07. שקף 22 פותח את התרגיל בזוגות. שלבים 1–18 מופיעים בשקפים 23–41, וביניהם שלב 7ב בשקף 30. אין ראיה לאישור מרצה להתאמות. בעמודה האחרונה מצוין מתי נדרשת קבלת התאמה במקום השלמת הדרישה המקורית.
+
+| שלב ושקף | דרישת המרצה | מימוש וראיות | סטטוס | פער והצורך באישור |
+|---|---|---|---|---|
+| 1 · 23 | ליצור `L07/kg-a` ו־`L07/kg-b` ולהפעיל סוכן בתיקיית המדינות. ההדגמה משתמשת ב־PowerShell 7 וב־`claude`. | שתי התיקיות קיימות. עבודת Liat בוצעה ב־Codex וב־PowerShell 5.1. [תיעוד עבודה](../COLLABORATION.md) | COMPLETE WITH DOCUMENTED ADAPTATION | אישור נדרש אם כלי ההפעלה והעבודה בזוגות לפי תור נאכפים כלשונם. |
+| 2 · 24 | לבנות `countries.xlsx` מוויקיפדיה באמצעות Python, ‏`uv` ו־User-Agent. טבלאות `tblPopulation`, ‏`tblArea`, ‏`tblInfo` ו־`tblSources`, שמות אחידים וערכים חסרים ריקים. | [קובץ מדינות](../kg-a/countries.xlsx) · [מחולל](../kg-a/build_countries.py) · [בדיקת נתונים](../kg-a/DATA_VALIDATION.md) | COMPLETE | אין פער מימוש מתועד. |
+| 3 · 25 | לבנות `nobel.xlsx` מוויקיפדיה עם `tblByCountry`, ‏`tblLaureates`, ‏`tblByCategory` ו־`tblSources`, ולדווח על שמות ללא התאמה. | [קובץ נובל](../kg-b/nobel.xlsx) · [ביקורת תרומה](LIVNAT_CONTRIBUTION_AUDIT.md) · [התאמת שמות](COUNTRY_RECONCILIATION.md) | COMPLETE | החרגות ושיטות הספירה מתועדות. |
+| 4 · 26 | לפתוח שני קבצים ב־Excel ולבדוק שמות באמצעות Table Design. להשוות שלושה מספרים לוויקיפדיה ולבקש רשימת מדינות ללא התאמה מדויקת ל־Info. | אימות אוטומטי של מבנה ומספרים וניתוח התאמות. [מדינות](../kg-a/DATA_VALIDATION.md) · [נובל](LIVNAT_CONTRIBUTION_AUDIT.md) · [התאמת שמות](COUNTRY_RECONCILIATION.md) | PARTIAL | בדיקת Table Design חזותית בשני הקבצים מול המרצה דורשת אימות סטודנטיות או קבלת הבדיקה האוטומטית. |
+| 5 · 27 | להתקין `uv tool install "graphifyy[office]"`, להריץ `graphify install` ולהפעיל Claude מחדש כדי שהסקיל יופיע. | בנייה באמצעות Graphify עם תמיכת Excel בשתי הסביבות. [KG-A](../kg-a/GRAPH_VALIDATION.md) · [KG-B](LIVNAT_CONTRIBUTION_AUDIT.md) | COMPLETE WITH DOCUMENTED ADAPTATION | בצד Liat נעשה שימוש בסקיל Codex. השקף מציין תמיכה ב־Codex, ללא אישור גורף להחלפות בשלבים אחרים. |
+| 6 · 28 | להריץ `/graphify .` ב־`kg-b` ולהפיק `graph.json`, ‏`GRAPH_REPORT.md`, ‏`graph.html`; ‏`cost.json` מיועד לשלב 11. | [תוצרי KG-B](../kg-b/graphify-out/) · [ביקורת התרומה](LIVNAT_CONTRIBUTION_AUDIT.md) | COMPLETE | תוצרי הגרף קיימים. עלות החילוץ החלקית נידונה בשלב 11. |
+| 7 · 29 | לבנות KG-A, לפתוח `graph.html` ב־Chrome, לגרור צומת, לבדוק שכנים ולאתר את Israel. | [תוצרי KG-A](../kg-a/graphify-out/) · [אימות KG-A](../kg-a/GRAPH_VALIDATION.md) · [ראיה חזותית](../screenshots/liat/01_kg_a_graph.png) | COMPLETE WITH DOCUMENTED ADAPTATION | Codex שימש בהפעלת Graphify. צילום סטטי אינו מתעד את כל מחוות הבקרה החזותיות. |
+| 7ב · 30 | להשוות את אותה שאלה בשני מסלולים ולתעד לפני, אחרי והפרש ב־`measure.md`. במסלול הגרפים: `graphify query "Nobel laureates by country" --graph kg-b/graphify-out/graph.json` וגם `graphify query "population by country" --graph kg-a/graphify-out/graph.json`. | [מדידות משולבות](../measure.md) · [ראיות](../experiments/results/) | PARTIAL | קיים זוג תקף בסדרת הצריכה המקורית. נדרשת מדידת תפוסה בפועל או אישור המרצה למדד החלופי. |
+| 8 · 31 | לפתוח שיחה נקייה ב־`/clear` ולקרוא מונה לפני ואחרי. ב־Claude Code הכלי הוא `/context`. | שיחות טריות ו־JSONL של Codex למדידת צריכת תור. [שיטת מדידה](../measure.md) | PARTIAL | תפוסת הקשר וצריכה מצטברת של תור הן מדדים שונים. נדרש זוג קריאות לפני ואחרי בכל מסלול או קבלת ההתאמה. |
+| 9 · 32 | לענות ישירות משני קובצי Excel על שאלת top 5, ללא גישה לגרפים, ולתעד את המדידה. | [מסלול Excel ותשובה](../measure.md) | PARTIAL | יש תוצאות ואימות תשובה. חסרות קריאות התפוסה המקוריות. |
+| 10 · 33 | לענות על אותה שאלה באמצעות שני הגרפים בלבד ולתעד את המדידה. | [מסלול גרפים ותשובה](../measure.md) | PARTIAL | מדידת תור קיימת. חסרות קריאות תפוסה, והסדרה המשולבת המעודנת לא הניבה זוג תקף. |
+| 11 · 34 | ליצור `tokens.md` עם עלות לשאלה ושלמות תשובה. להשתמש בעלות הבנייה משני קובצי `cost.json` או באומדן מסומן המבוסס על `GRAPH_REPORT.md`, לחשב break-even ולסכם מתי כדאי לבנות גרף. | [השוואה וניתוח](../tokens.md) | PARTIAL | המדידה ההיסטורית של KG-A אינה מבודדת. 227,146 הטוקנים של KG-B מכסים חילוץ בלבד. דרושה עלות תואמת או קבלת מגבלת החישוב. |
+| 12 · 35 | להפעיל `/remote-control` בסשן A ב־`kg-a`. לפתוח את אותו סשן ב־Chrome, לשלוח את שאלת הגיליונות והתיקייה, לראות את הבקשה והתשובה בשני הצדדים ולהשאיר את A פתוח. | הודגמה פנייה מ־Chrome ל־Claude Desktop על Canada. [ביקורת ראיות](LIVNAT_CONTRIBUTION_AUDIT.md) | PARTIAL | נדרשת הדגמת טרמינל A עם השאלה המקורית וראיה משוחררת, או אישור המרצה למנגנון ולשאלה שנבחרו. |
+| 13 · 36 | לפתוח טרמינל B ב־`kg-b` לצד A. לייעד את B לתיאום ולשמור גישה מקומית לכל סוכן לפי תפקידו. | מתאם, Agent A ותהליכי Claude חד־פעמיים. [ארכיטקטורה](README.md) · [ביקורת ראיות](LIVNAT_CONTRIBUTION_AUDIT.md) | COMPLETE WITH DOCUMENTED ADAPTATION | יש הפרדת תפקידים. רצף A פתוח ב־Chrome מול B לא הוכח ויש לקבל את ההתאמה אם נדרש הרצף המקורי. |
+| 14 · 37 | לשלוח PING מ־B אל A ולראות PONG. אם חיבור עמיתים אינו נגיש, לעבור לשלב 16. | PING/PONG אמיתי בין תהליכי Claude דרך `claude -p`. [ביקורת ראיות](LIVNAT_CONTRIBUTION_AUDIT.md) | COMPLETE WITH DOCUMENTED ADAPTATION | חלופת שלב 16 מופיעה במצגת. הראיה אינה PING לסשן A מתמשך וגם אינה Claude-to-Codex. |
+| 15 · 38 | B שולף 25 מועמדות לפי ספירה באמצעות `/graphify query "Top 25 countries by number of Nobel laureates" --budget 1500`. B מבקש מ־A את האוכלוסיות, מחשב top 10 לפי שיעור ומפרט מקור לכל מספר וחוסרים ב־`combined-answer.md`. | [תשובה משולבת](../kg-b/combined-answer.md) · [דירוג ותוצאות אימות](results/) | PARTIAL | הדירוג וה־shortlist חושבו בחישוב ניתן לשחזור. אין ראיה להעברת רשימת 25 המדינות לסוכן A חי או לחלופה חד־פעמית מלאה. הדרישה מחייבת השלמה או קבלת התזמור הקיים. |
+| 16 · 39 | כשחיבור עמיתים נכשל, להפעיל ב־`kg-a` סוכן זמני באמצעות `claude -p` ו־`--allowedTools "Read,Grep,Glob,Bash"`, לבקש אוכלוסיות מהגרף ולהשלים את החישוב. | הפעלה חד־פעמית אמיתית לבקשת India. [ביקורת ראיות](LIVNAT_CONTRIBUTION_AUDIT.md) | PARTIAL | החלופה עצמה מותרת במצגת. ההדגמה הנקודתית אינה מכסה את מלוא בקשת האוכלוסיות של שלב 15. |
+| 17 · 40 | לענות בזוג ובכתב על שלוש שאלות הבטיחות של השקף. | נוסח השאלות ותשובות מבוססות ראיות. [בטיחות](SAFETY_PREPARATION.md) | COMPLETE | הסטודנטיות צריכות לעיין בנוסח המוגש. אין טענה לבקרות שלא נבדקו. |
+| 18 · 41 | להגיש `reflection.md`, שני קובצי Excel עם Sources, שתי תיקיות גרף וצילומי מסך, `measure.md`, ‏`tokens.md`, ‏`combined-answer.md` וצילום A ב־Chrome. כיבוי באמצעות `/exit`. הגשה במודל לפי הנחיות שיפורסמו, ללא קישורי Remote Control. | [מדידה](../measure.md) · [השוואת טוקנים](../tokens.md) · [תשובה משולבת](../kg-b/combined-answer.md) · [מסירת חלק 3](PART3_HANDOFF.md) | PARTIAL | נדרשים קלט רפלקציה אותנטי, בירור הוראות Moodle וראיית A לפי הדרישה או לפי התאמה שאושרה. |
+
+## שאלות מקומיות מדויקות
+
+שקפים 30, 32 ו־33 משתמשים באותה שאלה לשני מסלולי השליפה.
+
+> Which 5 countries have the most Nobel laureates per million inhabitants? Show the 5 numbers.
+
+שקף 35 מבקש להזין ב־Chrome את השאלה הבאה בסשן A.
+
+> How many sheets and rows does countries.xlsx have? Which folder are you running in?
+
+הדרישה בשקף 38 מדרגת לפי שיעור לאחר בחירת 25 מועמדות לפי מספר זוכים. הדירוג של כלל 77 המדינות בפרויקט מוצג כהרחבה. אין בשקף דרישה לחיבור בין ספקים שונים. חיבור Claude-to-Codex הוא יעד צוותי, והיעדרו כשלעצמו אינו פער נפרד בדרישות ההרצאה.

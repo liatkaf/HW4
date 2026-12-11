@@ -4,33 +4,19 @@
 
 **משתתפות** — Liat Kafezider (`liatkaf`, Codex CLI) ו־Livnat Benson (`greenlivnat`, Claude Code).
 
-## מטרות ושאלת המחקר
-
-הפרויקט נועד לתרגל בנייה עצמאית של שני Knowledge Graphs, אחזור מידע מבוסס RAG, תיאום בין agents, אימות עצמאי של תוצאות והשוואת צריכת tokens בין דרכי אחזור.
+## שאלת המחקר והמערכת
 
 > Which countries have the highest number of Nobel laureates per million inhabitants?
 
-## ארכיטקטורה מתוכננת
+שני גרפי Graphify נבנו בנפרד ממקורות Wikipedia מתועדים: KG-A מנתוני אוכלוסייה, שטח ומידע על מדינות, ו־KG-B מספירות Nobel, שיוכי זוכים, קטגוריות ומקורות. מתאם מקומי מחבר ספירות לאוכלוסייה באמצעות מיפוי שמות והיקפים ומדרג את היחס למיליון תושבים. [סכמות ומקורות](PRD.md) · [מערך האינטגרציה](integration/README.md) · [תרומות וביקורת עמיתות](COLLABORATION.md).
 
-1. **KG-A** ייבנה מנתוני מדינות ואוכלוסייה. ה־Country Expert יאחזר אוכלוסייה, שנת ייחוס והפניות למקורות. באחריות Liat נמצאים גם סקריפט ההפקה, מדידות Codex וסקירת התרומה של Livnat.
-2. **KG-B** ייבנה מנתוני זוכי Nobel. ה־Nobel Expert וה־Coordinator יאחזרו ספירות לפי השיטה שתאושר, יתאמו את החיבור בין הממצאים וירכזו את התשובה. באחריות Livnat נמצאים גם סקריפט ההפקה, מדידות Claude Code, הדגמת Remote Control אם זמינה וסקירת התרומה של Liat.
-3. שתי המשתתפות יגדירו התאמה בין ישויות, יאמתו את הדירוג באופן עצמאי ויתעדו מדידות, חישוב break-even, אבטחה ו־reflection. מנגנון התקשורת בין הסביבות ייבדק בשלב מאוחר יותר.
+ב־25 המועמדות לפי ספירת זוכים, Sweden מובילה עם 3.2006 למיליון. בדירוג המורחב של 77 מדינות Saint Lucia מובילה עם 10.8637. תוצאות Excel והגרפים תואמות. [תשובה ושחזור](kg-b/combined-answer.md).
 
-## סביבת העבודה
+## הגשה ומצב הדרישות
 
-סביבת Liat שאומתה לקראת האתחול כוללת Windows PowerShell 5.1, Codex CLI 0.172.0, Python 3.11.9, uv 0.13.13 ו־Graphify 0.9.129. ה־Graphify skill זמין, ובדיקות יצירה, קריאה ומחיקה ב־`kg-a/` וב־`kg-b/` עברו. סביבת Livnat תתועד לאחר בדיקה מצדה.
+[רשימת הגשה](SUBMISSION_CHECKLIST.md) · [כל 18 השלבים](integration/FINAL_REQUIREMENTS_MATRIX.md) · [שלוש שאלות בטיחות](integration/SAFETY_PREPARATION.md) · [רפלקציה](reflection.md) · [סקירת איכות סופית](integration/FINAL_QUALITY_REVIEW.md) · [בדיקת פרטיות](integration/PRIVACY_REVIEW.md).
 
-| נתיב | תוכן |
-|---|---|
-| `PRD.md` | דרישות, מתודולוגיה ותנאי קבלה |
-| `COLLABORATION.md` | אחריות, סקירת קוד וטיוטת הסכם אינטגרציה |
-| `PROMPTS.md`, `prompts/` | תיעוד prompts ופעולות |
-| `kg-a/`, `kg-b/` | תיקיות לשני הגרפים ומקורותיהם |
-| `screenshots/` | מקום לתיעוד חזותי לאחר ביצוע |
-
-## תהליך עבודה וסטטוס
-
-ענף הבסיס הוא `main`. העבודה מתבצעת בענפים אישיים באמצעות Pull Requests וסקירה הדדית.
+בזוג המדידה המשולבת התקין נצפה חיסכון של 0.21% בצריכת תור Codex. מדידות תפוסת ההקשר לפי המצגת ועלות בנייה תואמת אינן זמינות; אין נקודת איזון מספרית מבוססת. נדרש קלט רפלקציה אישי. הדגמות התקשורת וה־Remote Control הקיימות מתועדות עם הבדלי ההיקף מול המצגת. [מדידות](measure.md) · [ניתוח](tokens.md).
 
 ## Step 2 — מערך נתוני המדינות
 
@@ -39,7 +25,7 @@ Liat הפיקה את `kg-a/countries.xlsx` באמצעות `kg-a/build_countries.
 
 ## KG-A — בדיקת איכות וגרף המדינות
 
-Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפשר עבודה מקבילה. קובץ המדינות שכבר נמסר נשמר ללא שינוי. בדיקת האיכות אישרה שכל השמות בגיליונות הכמויות מופיעים ב־Info, ללא כפילויות, ותיעדה חוסרים והיקפים גאוגרפיים חופפים. Graphify 0.9.129 בנה 1,344 צמתים ו־2,364 קשתות. שלוש בדיקות אחזור מספרי תאמו לתאים בקובץ. החיבור לנתוני Nobel והניסוי הפורמלי ממתינים לשלבים הבאים. [אימות הנתונים](kg-a/DATA_VALIDATION.md) · [אימות הגרף](kg-a/GRAPH_VALIDATION.md).
+Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפשר עבודה מקבילה. קובץ המדינות שכבר נמסר נשמר ללא שינוי. בדיקת האיכות אישרה שכל השמות בגיליונות הכמויות מופיעים ב־Info, ללא כפילויות, ותיעדה חוסרים והיקפים גאוגרפיים חופפים. Graphify 0.9.129 בנה 1,344 צמתים ו־2,364 קשתות. שלוש בדיקות אחזור מספרי תאמו לתאים בקובץ. [אימות הנתונים](kg-a/DATA_VALIDATION.md) · [אימות הגרף](kg-a/GRAPH_VALIDATION.md).
 
 **גרף הידע KG-A – מאגר המדינות**
 
@@ -49,11 +35,11 @@ Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפ�
 
 ## ניסוי מקדים למדידת tokens ב־KG-A
 
-שלוש ריצות ישירות ושלוש ריצות דרך Graphify החזירו אותן שלוש עובדות מדויקות ואת מיקומן בקובץ. בממוצע, הגרף צרך 53,743 tokens לעומת 52,718.67 באחזור ממוקד מ־Excel, עלייה של 1.94% בתנאי הניסוי. תועדו טלמטריית Codex לבנייה ודרישות Agent A. ההשוואה המשולבת מול KG-B עדיין פתוחה. [מדידה והכנה ל־Agent A](kg-a/TOKEN_MEASUREMENT_READINESS.md).
+שלוש ריצות ישירות ושלוש ריצות דרך Graphify החזירו אותן שלוש עובדות מדויקות ואת מיקומן בקובץ. בממוצע, הגרף צרך 53,743 tokens לעומת 52,718.67 באחזור ממוקד מ־Excel, עלייה של 1.94% בתנאי הניסוי. תועדו טלמטריית Codex לבנייה ודרישות Agent A. [מדידה והכנה ל־Agent A](kg-a/TOKEN_MEASUREMENT_READINESS.md).
 
 ## תשתית Agent A ואינטגרציה
 
-[Country Expert Agent A](kg-a/agent-a/README.md) משתמש ב־KG-A דרך Graphify. בקשות ותשובות מתועדות ב־[פרוטוקול JSON גרסה 1.0](kg-a/agent-a/PROTOCOL.md). [תשתית האינטגרציה](integration/README.md) מכינה את החיבור בין ספירות Nobel לאוכלוסייה, ואת [הניסוי ההשוואתי](experiments/README.md) ניתן להריץ לאחר אימות KG-B. הדירוג, ההשוואה המשולבת והדגמת התקשורת בין שתי הסביבות ממתינים לנתוני השותפה ולבדיקה משותפת.
+[Country Expert Agent A](kg-a/agent-a/README.md) משתמש ב־KG-A דרך Graphify. בקשות ותשובות מתועדות ב־[פרוטוקול JSON גרסה 1.0](kg-a/agent-a/PROTOCOL.md). [תשתית האינטגרציה](integration/README.md) מחברת בין ספירות Nobel לאוכלוסייה. [תשתית הניסויים](experiments/README.md) מתעדת שחזור של שתי שיטות האחזור.
 
 בסביבת הבדיקה הנוכחית אומתו Codex CLI 0.175.0 ו־Graphify 0.9.129 תחת PowerShell 5.1. ‏Claude Code לא הופיע ב־PATH בסביבה זו. [בדיקות Agent A](kg-a/agent-a/TEST_REPORT.md) · [הכנת אבטחה](integration/SAFETY_PREPARATION.md) · [סקירת איכות עצמאית](integration/QUALITY_REVIEW.md).
 
@@ -62,3 +48,17 @@ Liat הקדימה את חלק המדינות בשלבים 4 ו־7 כדי לאפ�
 העבודה המשולבת נעשתה בענף `liat/final-integration`, על בסיס התרומה ש־Livnat פרסמה ב־PR #2, עם שימור היסטוריית שתי המשתתפות. דירוג המחקר מדווח על ספירת Nobel מצטברת מול אוכלוסייה בתאריך הייחוס של כל מדינה. הדירוג, ההחרגות ובדיקת השחזור מתועדים בתוצר המשולב. [תשובת המחקר](kg-b/combined-answer.md) · [התאמת ישויות](integration/COUNTRY_RECONCILIATION.md).
 
 בקשת India ו־PING/PONG נצפו בין שני תהליכי Claude. הדגמת Remote Control שנבדקה הייתה שאילתת השטח של Canada. אלה שתי פעולות נפרדות. הראיות וההסתייגויות מתוארות בדוח התרומה. [ביקורת התרומה](integration/LIVNAT_CONTRIBUTION_AUDIT.md) · [מדידות](measure.md) · [ניתוח tokens](tokens.md).
+
+## KG-B — נתוני Nobel
+
+Livnat בנתה את הגרף מנתוני Nobel. בגרף 548 צמתים, 1,552 קשתות ו־49 קהילות. בדיקת האינטגרציה אימתה 83 ספירות ומסלולי מקור. [בדיקת KG-B](kg-b/GRAPH_VALIDATION.md) · [מתודולוגיית נתונים](kg-b/DATA_VALIDATION.md).
+
+![גרף הידע KG-B](screenshots/livnat/01_kg_b_graph.png)
+
+## ראיות הדגמה מושחרות
+
+Chrome שימש לשליחת שאלת Canada לסשן Claude Desktop. בדרישה המקורית הטרמינל והתוכן שונים. בהדגמה נפרדת, תהליכי Claude החליפו PING/PONG ובקשת India באמצעות `claude -p` ומתווך מקומי. העברת ה־shortlist המלא לסוכן חי לא אומתה. [תמצית חילופי הודעות](integration/evidence/claude-relay-sanitized.txt).
+
+![Chrome מציג את שאלת Canada ותשובתה](screenshots/livnat/02_remote_control_sanitized.png)
+
+![תיעוד חילופי PING/PONG ובקשת India](screenshots/livnat/03_agent_communication_sanitized.png)
